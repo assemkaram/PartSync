@@ -1,4 +1,3 @@
-// TEAM P01 | STEP P01-011 | Review this file, then remove this marker only.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { once } from 'node:events';

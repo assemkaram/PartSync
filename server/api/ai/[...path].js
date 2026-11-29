@@ -1,17 +1,6 @@
-// TEAM P01 | STEP P01-003 | Review this file, then remove this marker only.
-/**
- * Web Standard handler for the Gemini API. The standalone Node backend calls this same handler.
- *
- * The Node API server invokes `default.fetch(request)` for this route. Keeping the
- * function in the Web Request/Response contract avoids mixing Node's
- * IncomingMessage/ServerResponse with Web handlers (the old default export did
- * exactly that and could throw before reaching Gemini).
- *
- * The middleware rewrites deep `/api/ai/*` requests to `/api/ai?path=...` so
- * every depth is handled by this one function.
- */
 import { handleAiRoute, readGeminiConfig, splitRoute } from '../../lib/geminiProxy.js';
 import { readSupabaseConfig, supabaseApiKeyHeaders } from '../../lib/supabaseEnv.js';
+
 const MAX_BODY_BYTES = 2 * 1024 * 1024;
 const AUTH_RATE_LIMIT = 60;
 const GUEST_RATE_LIMIT = 30;
@@ -145,8 +134,8 @@ async function handleRequest(request) {
             headers: { 'Cache-Control': 'no-store', Allow: 'GET, POST, OPTIONS' },
         });
     }
-    // The app and API are same-origin. Reject cross-origin callers instead of
-    // publishing a wildcard-CORS endpoint backed by a paid/quota-limited API key.
+
+
     const origin = request.headers.get('origin');
     if (origin) {
         try {
@@ -214,8 +203,8 @@ async function handleRequest(request) {
     const authFailure = await verifyUserAndConsumeQuota(request);
     if (authFailure)
         return authFailure;
-    // Tie the upstream call to both client cancellation and the backend request time
-    // budget. The remaining five seconds let the function flush a clean response.
+
+
     const timeoutSignal = AbortSignal.timeout(UPSTREAM_TIMEOUT_MS);
     const signal = AbortSignal.any([request.signal, timeoutSignal]);
     try {
@@ -240,7 +229,8 @@ async function handleRequest(request) {
         });
     }
 }
-/** Web Standard handler mounted by the standalone Node API server. */
+
+
 export default {
     fetch(request) {
         return handleRequest(request);
