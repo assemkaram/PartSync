@@ -10,7 +10,9 @@ export default {
         try {
             projectRef = new URL(supabaseUrl).hostname.split('.')[0] ?? null;
         }
-        catch { /* invalid/missing URL */ }
+        catch {
+            // Ignore invalid/missing URL
+        }
         return Response.json({
             ok: Boolean(supabaseUrl && publishableKey && secretKey),
             release: '1.2.1',
