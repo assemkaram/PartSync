@@ -1,4 +1,3 @@
-// TEAM P01 | STEP P01-005 | Review this file, then remove this marker only.
 import { readSupabaseConfig, supabaseApiKeyHeaders } from '../../lib/supabaseEnv.js';
 const USERNAME_PATTERN = /^[a-z0-9][a-z0-9_.-]{2,23}$/;
 function json(status, payload) {

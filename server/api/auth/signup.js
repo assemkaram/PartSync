@@ -1,4 +1,3 @@
-// TEAM P01 | STEP P01-006 | Review this file, then remove this marker only.
 import { readSupabaseConfig, supabaseApiKeyHeaders } from '../../lib/supabaseEnv.js';
 const USERNAME_PATTERN = /^[a-z0-9][a-z0-9_.-]{2,23}$/;
 const MAX_BODY_BYTES = 8 * 1024;
@@ -36,7 +35,7 @@ function checkLocalRateLimit(ip) {
     }
     attempts.push(now);
     localAttempts.set(ip, attempts);
-    // Bound memory in warm serverless instances.
+
     if (localAttempts.size > 2_000) {
         for (const [key, values] of localAttempts) {
             const fresh = values.filter((time) => time > windowStart);
@@ -94,10 +93,8 @@ async function handleSignup(request) {
     const clientIp = forwarded || request.headers.get('x-real-ip') || 'unknown-client';
     if (!checkLocalRateLimit(clientIp))
         return json(429, { error: 'تم الوصول للحد المؤقت لإنشاء الحسابات. حاول مرة أخرى بعد ساعة.' });
-    // The distributed quota RPC was removed from the critical signup path. It
-    // added a third network dependency before account creation and could consume
-    // most of the standalone API request time budget. A durable limiter belongs in an
-    // edge/WAF or a dedicated atomic database function, not in this transaction.
+
+    
     const requestId = crypto.randomUUID();
     const startedAt = Date.now();
     const logStage = (stage, details = {}) => {
@@ -136,9 +133,8 @@ async function handleSignup(request) {
         logStage('create_user_timeout');
         return json(504, { requestId, stage: 'create_user', error: 'انتهت مهلة الاتصال بخدمة الحسابات. قد يكون الحساب أُنشئ بالفعل؛ جرّب تسجيل الدخول بنفس البيانات قبل إعادة المحاولة.' });
     }
-    // Authenticate immediately and return a regular Supabase session. This also
-    // makes retries idempotent: if the prior request created the user but timed
-    // out before responding, the same username/password can recover the session.
+
+
     try {
         const login = await fetchJson(`${supabaseUrl}/auth/v1/token?grant_type=password`, {
             method: 'POST',
@@ -175,7 +171,8 @@ async function handleSignup(request) {
         return json(504, { requestId, stage: 'create_session', error: 'تم إنشاء الحساب، لكن انتهت مهلة فتح جلسة الدخول. لا تنشئ حسابًا جديدًا؛ جرّب تسجيل الدخول بنفس البيانات.' });
     }
 }
-/** Web Standard API handler shared by the Node backend (same contract as api/ai/[...path].js). */
+
+
 export default {
     async fetch(request) {
         try {

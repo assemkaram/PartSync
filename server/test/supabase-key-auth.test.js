@@ -1,4 +1,3 @@
-// TEAM P01 | STEP P01-014 | Review this file, then remove this marker only.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { isSupabaseApiKeyAuthorized } from '../lib/supabaseKeyAuth.js';

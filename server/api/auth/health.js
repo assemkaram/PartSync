@@ -1,6 +1,6 @@
-// TEAM P01 | STEP P01-004 | Review this file, then remove this marker only.
 import { readSupabaseConfig } from '../../lib/supabaseEnv.js';
-/** Safe deployment diagnostics: reports configuration presence, never secrets. */
+
+
 export default {
     fetch(request) {
         if (request.method !== 'GET')
