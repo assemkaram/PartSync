@@ -94,7 +94,6 @@ export async function handleAiRoute(req, config, apiKey, fallbackApiKeys = []) {
         status: upstream.status,
         headers: {
             'Content-Type': contentType,
-            // SSE must not be buffered or compressed away by a CDN or a proxy.
             'Cache-Control': isStream ? 'no-cache, no-transform' : NO_STORE,
             'X-AI-Upstream': 'google',
             ...(upstream.headers.get('retry-after') ? { 'Retry-After': upstream.headers.get('retry-after') } : {}),
