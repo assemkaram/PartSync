@@ -372,20 +372,20 @@ Desktop.ini
 # /client/index.html
 # /client/postcss.config.js
 # /client/public/404.html
-/client/src/App.jsx
-/client/src/components/layout/AppShell.jsx
-/client/src/components/layout/BottomNav.jsx
-/client/src/components/layout/LanguageSwitcher.jsx
-/client/src/components/layout/Logo.jsx
-/client/src/components/layout/PageHeader.jsx
-/client/src/components/layout/Sidebar.jsx
+# /client/src/App.jsx
+# /client/src/components/layout/AppShell.jsx
+# /client/src/components/layout/BottomNav.jsx
+# /client/src/components/layout/LanguageSwitcher.jsx
+# /client/src/components/layout/Logo.jsx
+# /client/src/components/layout/PageHeader.jsx
+# /client/src/components/layout/Sidebar.jsx
 /client/src/components/layout/Topbar.jsx
 /client/src/components/scene/Hero3DScene.jsx
 /client/src/components/scene/HeroSceneStatic.jsx
 /client/src/components/scene/SceneErrorBoundary.jsx
 /client/src/components/shared/AIThinkingPanel.jsx
 /client/src/components/shared/AnimatedNumber.jsx
-/client/src/components/shared/ComponentName.jsx
+/client/src/components/shared/ComponentName.jsxca
 /client/src/components/shared/EmptyState.jsx
 /client/src/components/shared/ErrorBoundary.jsx
 /client/src/components/shared/GradientMesh.jsx
