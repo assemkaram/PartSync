@@ -400,11 +400,11 @@ Desktop.ini
 # /client/src/components/ui/dropdown-menu.jsx
 # /client/src/components/ui/input.jsx
 # /client/src/components/ui/label.jsx
-/client/src/components/ui/select.jsx
-/client/src/components/ui/skeleton.jsx
-/client/src/components/ui/tooltip.jsx
-/client/src/hooks/useCardTilt.js
-/client/src/hooks/useSceneCapability.js
+# /client/src/components/ui/select.jsx
+# /client/src/components/ui/skeleton.jsx
+# /client/src/components/ui/tooltip.jsx
+# /client/src/hooks/useCardTilt.js
+# /client/src/hooks/useSceneCapability.js
 /client/src/i18n/fonts.js
 /client/src/i18n/index.js
 /client/src/lib/__tests__/appUrl.test.js
