@@ -391,11 +391,11 @@ Desktop.ini
 # /client/src/components/shared/GradientMesh.jsx
 # /client/src/components/shared/LoadingSkeleton.jsx
 # /client/src/components/shared/Magnetic.jsx
-/client/src/components/shared/PageTransition.jsx
-/client/src/components/shared/PriceTag.jsx
-/client/src/components/shared/StreamingMessage.jsx
-/client/src/components/ui/badge.jsx
-/client/src/components/ui/button.jsx
+# /client/src/components/shared/PageTransition.jsx
+# /client/src/components/shared/PriceTag.jsx
+# /client/src/components/shared/StreamingMessage.jsx
+# /client/src/components/ui/badge.jsx
+# /client/src/components/ui/button.jsx
 /client/src/components/ui/card.jsx
 /client/src/components/ui/dropdown-menu.jsx
 /client/src/components/ui/input.jsx
