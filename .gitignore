@@ -448,10 +448,10 @@ Desktop.ini
 # /client/public/media/hero-scene.webp
 # /client/src/i18n/locales/ar/ai.json
 # /client/src/i18n/locales/ar/builder.json
-/client/src/i18n/locales/ar/common.json
-/client/src/i18n/locales/ar/pages.json
-/client/src/i18n/locales/en/ai.json
-/client/src/i18n/locales/en/builder.json
+# /client/src/i18n/locales/ar/common.json
+# /client/src/i18n/locales/ar/pages.json
+# /client/src/i18n/locales/en/ai.json
+# /client/src/i18n/locales/en/builder.json
 /client/src/i18n/locales/en/common.json
 /client/src/i18n/locales/en/pages.json
 /client/vercel.json
