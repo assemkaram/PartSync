@@ -419,11 +419,11 @@ Desktop.ini
 # /client/src/lib/brand.js
 # /client/src/lib/constants.js
 # /client/src/lib/displayText.js
-/client/src/lib/i18nCompatibility.js
-/client/src/lib/i18nContent.js
-/client/src/lib/lazyWithRetry.js
-/client/src/lib/moduleRecovery.js
-/client/src/lib/motion.js
+# /client/src/lib/i18nCompatibility.js
+# /client/src/lib/i18nContent.js
+# /client/src/lib/lazyWithRetry.js
+# /client/src/lib/moduleRecovery.js
+# /client/src/lib/motion.js
 /client/src/lib/navigation.js
 /client/src/lib/share.js
 /client/src/main.jsx
