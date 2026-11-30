@@ -432,11 +432,11 @@ Desktop.ini
 # /client/src/router.jsx
 # /client/src/store/useUIStore.js
 # /client/src/styles/arabicFontBundle.js
-/client/src/styles/globals.css
-/client/tailwind.config.js
-/client/vite.config.js
-/client/vitest.config.js
-/docs/JAVASCRIPT_GUIDE_AR.md
+# /client/src/styles/globals.css
+# /client/tailwind.config.js
+# /client/vite.config.js
+# /client/vitest.config.js
+# /docs/JAVASCRIPT_GUIDE_AR.md
 /client/README.md
 /client/.prettierrc.json
 /client/public/.htaccess
