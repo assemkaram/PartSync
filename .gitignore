@@ -410,7 +410,7 @@ Desktop.ini
 # /client/src/lib/__tests__/appUrl.test.js
 # /client/src/lib/__tests__/displayText.test.js
 # /client/src/lib/__tests__/i18nCompatibility.test.js
-/client/src/lib/apiBase.js
+# /client/src/lib/apiBase.js
 
 
 
