@@ -437,11 +437,11 @@ Desktop.ini
 # /client/vite.config.js
 # /client/vitest.config.js
 # /docs/JAVASCRIPT_GUIDE_AR.md
-/client/README.md
-/client/.prettierrc.json
-/client/public/.htaccess
-/client/public/_headers
-/client/public/_redirects
+# /client/README.md
+# /client/.prettierrc.json
+# /client/public/.htaccess
+# /client/public/_headers
+# /client/public/_redirects
 /client/public/_routes.json
 /client/public/favicon.svg
 /client/public/media/hero-scene.png
