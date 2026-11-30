@@ -442,12 +442,12 @@ Desktop.ini
 # /client/public/.htaccess
 # /client/public/_headers
 # /client/public/_redirects
-/client/public/_routes.json
-/client/public/favicon.svg
-/client/public/media/hero-scene.png
-/client/public/media/hero-scene.webp
-/client/src/i18n/locales/ar/ai.json
-/client/src/i18n/locales/ar/builder.json
+# /client/public/_routes.json
+# /client/public/favicon.svg
+# /client/public/media/hero-scene.png
+# /client/public/media/hero-scene.webp
+# /client/src/i18n/locales/ar/ai.json
+# /client/src/i18n/locales/ar/builder.json
 /client/src/i18n/locales/ar/common.json
 /client/src/i18n/locales/ar/pages.json
 /client/src/i18n/locales/en/ai.json
