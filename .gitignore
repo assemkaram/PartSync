@@ -412,13 +412,13 @@ Desktop.ini
 # /client/src/lib/__tests__/i18nCompatibility.test.js
 # /client/src/lib/apiBase.js
 
+# ==========================================================
 
-
-/client/src/lib/appUrl.js
-/client/src/lib/assets.js
-/client/src/lib/brand.js
-/client/src/lib/constants.js
-/client/src/lib/displayText.js
+# /client/src/lib/appUrl.js
+# /client/src/lib/assets.js
+# /client/src/lib/brand.js
+# /client/src/lib/constants.js
+# /client/src/lib/displayText.js
 /client/src/lib/i18nCompatibility.js
 /client/src/lib/i18nContent.js
 /client/src/lib/lazyWithRetry.js
