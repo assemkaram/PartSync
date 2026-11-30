@@ -452,6 +452,6 @@ Desktop.ini
 # /client/src/i18n/locales/ar/pages.json
 # /client/src/i18n/locales/en/ai.json
 # /client/src/i18n/locales/en/builder.json
-/client/src/i18n/locales/en/common.json
-/client/src/i18n/locales/en/pages.json
-/client/vercel.json
+# /client/src/i18n/locales/en/common.json
+# /client/src/i18n/locales/en/pages.json
+# /client/vercel.json
