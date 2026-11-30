@@ -387,10 +387,10 @@ Desktop.ini
 # /client/src/components/shared/AnimatedNumber.jsx
 # /client/src/components/shared/ComponentName.jsxca
 # /client/src/components/shared/EmptyState.jsx
-/client/src/components/shared/ErrorBoundary.jsx
-/client/src/components/shared/GradientMesh.jsx
-/client/src/components/shared/LoadingSkeleton.jsx
-/client/src/components/shared/Magnetic.jsx
+# /client/src/components/shared/ErrorBoundary.jsx
+# /client/src/components/shared/GradientMesh.jsx
+# /client/src/components/shared/LoadingSkeleton.jsx
+# /client/src/components/shared/Magnetic.jsx
 /client/src/components/shared/PageTransition.jsx
 /client/src/components/shared/PriceTag.jsx
 /client/src/components/shared/StreamingMessage.jsx
