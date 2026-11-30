@@ -379,14 +379,14 @@ Desktop.ini
 # /client/src/components/layout/Logo.jsx
 # /client/src/components/layout/PageHeader.jsx
 # /client/src/components/layout/Sidebar.jsx
-/client/src/components/layout/Topbar.jsx
-/client/src/components/scene/Hero3DScene.jsx
-/client/src/components/scene/HeroSceneStatic.jsx
-/client/src/components/scene/SceneErrorBoundary.jsx
-/client/src/components/shared/AIThinkingPanel.jsx
-/client/src/components/shared/AnimatedNumber.jsx
-/client/src/components/shared/ComponentName.jsxca
-/client/src/components/shared/EmptyState.jsx
+# /client/src/components/layout/Topbar.jsx
+# /client/src/components/scene/Hero3DScene.jsx
+# /client/src/components/scene/HeroSceneStatic.jsx
+# /client/src/components/scene/SceneErrorBoundary.jsx
+# /client/src/components/shared/AIThinkingPanel.jsx
+# /client/src/components/shared/AnimatedNumber.jsx
+# /client/src/components/shared/ComponentName.jsxca
+# /client/src/components/shared/EmptyState.jsx
 /client/src/components/shared/ErrorBoundary.jsx
 /client/src/components/shared/GradientMesh.jsx
 /client/src/components/shared/LoadingSkeleton.jsx
@@ -411,6 +411,9 @@ Desktop.ini
 /client/src/lib/__tests__/displayText.test.js
 /client/src/lib/__tests__/i18nCompatibility.test.js
 /client/src/lib/apiBase.js
+
+
+
 /client/src/lib/appUrl.js
 /client/src/lib/assets.js
 /client/src/lib/brand.js
