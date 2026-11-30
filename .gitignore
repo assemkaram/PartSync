@@ -396,10 +396,10 @@ Desktop.ini
 # /client/src/components/shared/StreamingMessage.jsx
 # /client/src/components/ui/badge.jsx
 # /client/src/components/ui/button.jsx
-/client/src/components/ui/card.jsx
-/client/src/components/ui/dropdown-menu.jsx
-/client/src/components/ui/input.jsx
-/client/src/components/ui/label.jsx
+# /client/src/components/ui/card.jsx
+# /client/src/components/ui/dropdown-menu.jsx
+# /client/src/components/ui/input.jsx
+# /client/src/components/ui/label.jsx
 /client/src/components/ui/select.jsx
 /client/src/components/ui/skeleton.jsx
 /client/src/components/ui/tooltip.jsx
