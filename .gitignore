@@ -424,14 +424,14 @@ Desktop.ini
 # /client/src/lib/lazyWithRetry.js
 # /client/src/lib/moduleRecovery.js
 # /client/src/lib/motion.js
-/client/src/lib/navigation.js
-/client/src/lib/share.js
-/client/src/main.jsx
-/client/src/pages/Landing.jsx
-/client/src/pages/NotFound.jsx
-/client/src/router.jsx
-/client/src/store/useUIStore.js
-/client/src/styles/arabicFontBundle.js
+# /client/src/lib/navigation.js
+# /client/src/lib/share.js
+# /client/src/main.jsx
+# /client/src/pages/Landing.jsx
+# /client/src/pages/NotFound.jsx
+# /client/src/router.jsx
+# /client/src/store/useUIStore.js
+# /client/src/styles/arabicFontBundle.js
 /client/src/styles/globals.css
 /client/tailwind.config.js
 /client/vite.config.js
