@@ -405,8 +405,8 @@ Desktop.ini
 # /client/src/components/ui/tooltip.jsx
 # /client/src/hooks/useCardTilt.js
 # /client/src/hooks/useSceneCapability.js
-/client/src/i18n/fonts.js
-/client/src/i18n/index.js
+# /client/src/i18n/fonts.js
+# /client/src/i18n/index.js
 /client/src/lib/__tests__/appUrl.test.js
 /client/src/lib/__tests__/displayText.test.js
 /client/src/lib/__tests__/i18nCompatibility.test.js
