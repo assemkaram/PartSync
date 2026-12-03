@@ -97,7 +97,12 @@
     "demoNote": "These are example builds shipped with RIGPILOT. Publish your own to see real submissions here.",
     "prebuiltNote": "No community builds published yet. These are generated configurations — real parts at live Egyptian prices — not user submissions.",
     "trendingNote": "Suggested topics, not measured activity.",
-    "viewBuild": "View build"
+    "viewBuild": "View build",
+    "ratingSaved": "Rating saved",
+    "rateFailed": "Could not save your rating",
+    "signInToRate": "Sign in to rate this build",
+    "loadFailed": "Community builds could not be loaded.",
+    "anonymous": "RIGPILOT builder"
   },
   "dashboard": {
     "title": "Your build workspace",
@@ -123,7 +128,12 @@
     "alertsTab": "Alerts",
     "noAlerts": "No alerts yet",
     "partsSelected": "{{count}} parts selected · {{price}} of {{budget}}",
-    "samplesNote": "These are example builds. Save a build to your account to see it here."
+    "samplesNote": "These are example builds. Save a build to your account to see it here.",
+    "doctor": "Build Doctor",
+    "publish": "Publish",
+    "publishSuccess": "Build published to the community.",
+    "publishFailed": "Could not publish this build.",
+    "loadFailed": "Your saved builds could not be loaded."
   },
   "buildDetail": {
     "copyLink": "Copy share link",
@@ -182,7 +192,20 @@
     "optionalBody": "An account is optional. Start as a guest and keep builds locally.",
     "enterWorkspace": "Enter workspace",
     "noEmail": "No email address is required. Sign in with your username and password.",
-    "notConfigured": "Authentication is not configured."
+    "notConfigured": "Authentication is not configured.",
+    "username": "Username",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signUp": "Create account",
+    "signingIn": "Signing in…",
+    "creatingAccount": "Creating account…",
+    "switchToSignUp": "Need an account? Create one",
+    "switchToSignIn": "Already have an account? Sign in",
+    "usernameHint": "3–24 characters: lowercase letters, digits, dots, dashes or underscores.",
+    "passwordHint": "8–72 characters.",
+    "invalidCredentials": "That username and password did not match.",
+    "backHome": "Back to home",
+    "success": "You are signed in."
   },
   "notFound": {
     "title": "This slot is empty",

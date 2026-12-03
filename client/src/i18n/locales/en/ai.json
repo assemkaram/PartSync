@@ -92,7 +92,15 @@
     "emptyPreviewBody": "Every part is pulled from the catalogue and verified by the compatibility engine - the advisor cannot invent a component.",
     "fallbackTitle": "AI unavailable — rule-based build shown",
     "budgetSlider": "Budget slider",
-    "breadcrumb": "AI Build"
+    "breadcrumb": "AI Build",
+    "resultTitle": "Your generated build",
+    "preferences": {
+      "quiet": "Quiet acoustics",
+      "wifi": "Wi-Fi included",
+      "rgb": "RGB lighting",
+      "upgrade": "Easy to upgrade",
+      "compact": "Compact size"
+    }
   },
   "thinking": {
     "building": "Building your PC",
@@ -137,6 +145,7 @@
     "transport": "Transport",
     "model": "Model",
     "latency": "Last latency",
+    "latencyMs": "{{ms}} ms",
     "test": "Test connection",
     "testing": "Testing…",
     "ready": "Ready",

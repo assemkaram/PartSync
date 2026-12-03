@@ -1,0 +1,26 @@
+# PartSync Git ignore profile — PERSON 05
+# COMMON: DEPENDENCIES
+node_modules/
+**/node_modules/
+.pnpm-store/
+*.log
+
+# COMMON: REAL ENVIRONMENT FILES
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# SERVER AUDIT AND MAINTENANCE SCRIPTS
+
+# GROUP G01 — PERSON 1
+# Shared source remains tracked; only this profile's local scratch is ignored.
+
+# GROUP G02 — PERSON 2
+# Shared source remains tracked; only this profile's local scratch is ignored.
+
+# GROUP G03 — PERSON 3
+# Shared source remains tracked; only this profile's local scratch is ignored.
+
+# GROUP G04 — PERSON 4
+# Shared source remains tracked; only this profile's local scratch is ignored.

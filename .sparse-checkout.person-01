@@ -1,0 +1,8 @@
+# PartSync sparse-checkout profile — PERSON 01
+# Shared workspace roots used by every person.
+client/
+server/
+docs/
+package.json
+pnpm-lock.yaml
+pnpm-workspace.yaml

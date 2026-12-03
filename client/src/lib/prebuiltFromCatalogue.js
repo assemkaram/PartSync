@@ -4,7 +4,6 @@ import i18n from '@/i18n';
 import { fallbackBuild } from '@/lib/scoring/fallbackBuild';
 import { evaluateCompatibility } from '@/lib/compatibility/engine';
 import { calculateBuildScore } from '@/lib/scoring/buildScore';
-import { USE_CASE_MAP } from '@/lib/constants';
 /**
  * Three configurations that answer the three questions this page gets: "cheapest
  * build that games", "the balanced one", "the no-compromise one".

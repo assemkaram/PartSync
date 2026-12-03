@@ -39,35 +39,6 @@ export function useCompatibilityRules() {
         staleTime: 30 * 60 * 1000,
     });
 }
-/* -------------------------------------------------------------------------- */
-async function loadBenchmarks() {
-    if (!isSupabaseConfigured || !supabase)
-        return [];
-    try {
-        const { data, error } = await supabase.from('fps_benchmarks').select('*');
-        if (error || !data)
-            return [];
-        return data.map((r) => ({
-            gpuModel: r.gpu_model,
-            gameTitle: r.game_title,
-            resolution: r.resolution,
-            qualityPreset: r.quality_preset,
-            fpsAvg: r.fps_avg,
-            cpuTestUsed: r.cpu_test_used,
-        }));
-    }
-    catch {
-        return [];
-    }
-}
-export function useBenchmarks() {
-    return useQuery({
-        queryKey: ['fps-benchmarks'],
-        queryFn: loadBenchmarks,
-        staleTime: 60 * 60 * 1000,
-    });
-}
-/* -------------------------------------------------------------------------- */
 /**
  * REMOVED in Phase 15: `useCatalogue`.
  *

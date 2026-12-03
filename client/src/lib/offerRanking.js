@@ -7,8 +7,8 @@
  */
 export const MIN_REAL_PRICE_EGP = 100;
 
-/** Prices older than 48 hours are shown with a freshness warning, not as live quotes. */
-const PRICE_MAX_AGE_MS = 48 * 60 * 60 * 1000;
+/** Prices older than 24 hours are shown with a freshness warning, not as live quotes. */
+const PRICE_MAX_AGE_MS = 24 * 60 * 60 * 1000;
 
 /** One price rule for all Egyptian catalogue/build paths. Missing currency means EGP. */
 export function isValidComponentPrice(component, minimumEgp = MIN_REAL_PRICE_EGP) {
