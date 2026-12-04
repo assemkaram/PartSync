@@ -109,7 +109,7 @@ export function StreamingMessage({ message, streaming = false, onCitation }) {
       </div>
     </motion.div>);
 }
-function TypingDots() {
+export function TypingDots() {
     const reduce = useReducedMotion();
     const { t } = useTranslation();
     return (<span className="flex items-center gap-1" aria-label={t('common.assistantTyping')}>

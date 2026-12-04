@@ -45,7 +45,7 @@ async function createCatalogue(includeSigma, category) {
     return rows.length ? rows : BOOTSTRAP_CATALOGUE;
 }
 /** Shared in-memory catalogue cache for pages, agents and repeated chat turns. */
-async function loadCatalogue() {
+export async function loadCatalogue() {
     if (catalogueCache && Date.now() - catalogueCache.loadedAt < CATALOGUE_CACHE_MS)
         return catalogueCache.rows;
     if (catalogueInFlight)
@@ -76,6 +76,10 @@ export async function loadCatalogueForAI(category) {
         .finally(() => { aiCatalogueInFlight.delete(key); });
     aiCatalogueInFlight.set(key, pending);
     return pending;
+}
+/** Start loading only when the user asks a catalogue-dependent AI question. */
+export function warmCatalogueForAI() {
+    void loadCatalogueForAI().catch(() => undefined);
 }
 /**
  * Components of one category (or the whole catalogue).
