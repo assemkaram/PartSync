@@ -1,0 +1,46 @@
+import {
+  DRAFTABLE,
+  Immer2,
+  NOTHING,
+  applyPatches,
+  castDraft,
+  castImmutable,
+  createDraft,
+  current,
+  enableMapSet,
+  enablePatches,
+  finishDraft,
+  freeze,
+  isDraft,
+  isDraftable,
+  original,
+  produce,
+  produceWithPatches,
+  setAutoFreeze,
+  setUseStrictIteration,
+  setUseStrictShallowCopy
+} from "./chunk-V6WXFQOK.js";
+import "./chunk-WOOG5QLI.js";
+export {
+  Immer2 as Immer,
+  applyPatches,
+  castDraft,
+  castImmutable,
+  createDraft,
+  current,
+  enableMapSet,
+  enablePatches,
+  finishDraft,
+  freeze,
+  DRAFTABLE as immerable,
+  isDraft,
+  isDraftable,
+  NOTHING as nothing,
+  original,
+  produce,
+  produceWithPatches,
+  setAutoFreeze,
+  setUseStrictIteration,
+  setUseStrictShallowCopy
+};
+//# sourceMappingURL=immer.js.map

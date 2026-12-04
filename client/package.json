@@ -8,7 +8,9 @@
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0",
+
     "lint": "eslint src --ext .js,.jsx",
+
     "format": "prettier --write \"src/**/*.{js,jsx,css}\" \"*.{js,json,md}\"",
     "test": "vitest run",
     "test:watch": "vitest",
