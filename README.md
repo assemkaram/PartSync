@@ -4,6 +4,11 @@ PartSync is an AI-assisted PC builder. It helps you choose components for a cust
 
 > **Status:** Early draft. Features and setup steps below describe the planned version 0.1 and will be updated as the project develops.
 
+## Design
+
+The UI and component designs for PartSync are in Figma:
+[PartSync Figma file](https://www.figma.com/design/6zySdUWiG8AosVzqsIBjFO/Partsync?node-id=0-1&t=7uPAgI4aKY2ALhNp-1)
+
 ## Features
 
 - **Guided builds:** Enter a budget and a use case (gaming, streaming, editing, workstation, or general) and get a complete parts list.
