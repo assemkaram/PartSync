@@ -27,16 +27,151 @@ The UI and component designs for PartSync are in Figma:
 
 ## Getting Started
 
-> Setup instructions will be added once the tech stack is finalized.
+### Prerequisites
+
+- Node.js 22 or later
+- pnpm
+- Git
+- A Supabase project (for the browser and server settings below)
+- A Gemini API key (for AI features)
+
+### Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/partsync.git
+git clone https://github.com/assemkaram/partsync.git
 cd partsync
 
-# Install dependencies (to be defined)
-# Run the development server (to be defined)
+# Install workspace dependencies
+pnpm install
 ```
+
+### Environment Setup
+
+Create the two environment files from their templates and fill in your values:
+
+```bash
+cp client/.env.example client/.env.local
+cp server/.env.example server/.env
+```
+
+- `client/.env.local` holds public browser settings only (`VITE_*` variables). Leave `VITE_API_BASE_URL` blank for local development.
+- `server/.env` holds server secrets. Never copy these values into the client or commit them.
+
+### Running Locally
+
+```bash
+# Start the client and the API together
+pnpm dev
+```
+
+The two processes run independently:
+
+| Service | URL |
+| --- | --- |
+| Client | http://localhost:5173 |
+| API | http://localhost:3001 |
+| Health check | http://localhost:3001/api/health |
+
+To run one side alone:
+
+```bash
+pnpm dev:client   # frontend only
+pnpm dev:server   # backend only
+```
+
+You can also start either side from its own directory with `pnpm dev`.
+
+### Available Commands
+
+| Command | Where | Description |
+| --- | --- | --- |
+| `pnpm install` | Root | Install all workspace dependencies |
+| `pnpm dev` | Root | Start the client and the API together |
+| `pnpm dev:client` | Root | Start only the client |
+| `pnpm dev:server` | Root | Start only the API |
+| `pnpm start` | `server/` | Start the API in production mode |
+
+## Repository Layout
+
+```
+partsync/
+├── client/
+│   ├── public/                 # Static catalogue, images, fonts and browser assets
+│   ├── src/                    # React application, UI, state, services and domain logic
+│   ├── index.html
+│   ├── vite.config.js          # Proxies /api to the Node backend in development
+│   ├── package.json            # Frontend dependencies and Vite/Vitest commands
+│   ├── .env.example            # Public VITE_* variables only
+│   └── vercel.json             # Static SPA fallback for frontend hosting
+├── server/
+│   ├── api/                    # Web Request/Response handlers for auth and AI
+│   ├── lib/geminiProxy.js      # Gemini transport shared by API routes
+│   ├── supabase/functions/     # Supabase Edge Functions (Deno)
+│   ├── supabase/migrations/    # Database schema and RLS migrations
+│   ├── scripts/                # QA, catalogue and maintenance tools
+│   ├── test/                   # Node backend tests
+│   ├── index.js                # Standalone Node HTTP API server
+│   ├── package.json            # Backend-only runtime scripts
+│   └── .env.example            # Server secrets; never expose to Vite
+├── docs/                       # Technical documentation
+├── dev.js                      # Starts client and server together
+├── package.json                # Workspace-level commands
+├── pnpm-workspace.yaml
+└── pnpm-lock.yaml
+```
+
+## Architecture
+
+### Client
+
+The client is a standalone React 18 and Vite single-page app. All UI pages, components, browser state, compatibility calculations, catalogue presentation, and user interactions live under `client/src`. Static catalogue JSON and browser assets live under `client/public`.
+
+The client calls only the `/api` contract for backend features. `client/src/lib/apiBase.js` builds API URLs from `VITE_API_BASE_URL`. When that setting is empty, the browser calls same-origin `/api`. In local development, Vite proxies `/api` to `http://127.0.0.1:3001`.
+
+### Server
+
+`server/index.js` is an independent Node.js 22+ HTTP service. It routes:
+
+- `GET /api/health`: process health and release metadata
+- `/api/auth/signup`, `/api/auth/login`, `/api/auth/health`: username and password account API
+- `/api/ai/*`: model configuration, usage quota checks, and the Gemini REST and SSE proxy
+
+The server uses Node's built-in `http` module and Web Request/Response handlers. No Express dependency is required. The AI handler streams upstream response bodies, so streaming generation is not buffered.
+
+The backend checks the browser `Origin` against `CLIENT_ORIGIN` and `CLIENT_ORIGINS`, and returns a matching CORS origin only for allowed client domains. It does not use a wildcard CORS policy.
+
+### Environment Separation
+
+**`client/.env.local`**
+
+- `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`: public browser settings, protected by Row Level Security (RLS)
+- `VITE_API_BASE_URL`: blank in local development; set only when the API is hosted on another origin
+- `VITE_APP_URL`: optional canonical share URL
+
+**`server/.env`**
+
+- `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`
+- `GEMINI_API_KEY` and optional `GEMINI_API_KEY_FALLBACK`
+- `AI_RATE_LIMIT_SALT`, `CLIENT_ORIGIN`, optional `CLIENT_ORIGINS`, `PORT`, `HOST`, `NODE_ENV`
+
+Node accepts the legacy `SUPABASE_ANON_KEY` and `SUPABASE_SERVICE_ROLE_KEY` only as migration fallbacks. New deployments use `sb_publishable_...` and `sb_secret_...` keys. Supabase Edge Functions receive the managed `SUPABASE_SECRET_KEYS` JSON map.
+
+> Never send a secret key or Gemini key to the browser.
+
+## Deployment
+
+**Frontend (`client/`):** Deploy to a static host such as Vercel, Netlify, or Cloudflare Pages. Set `VITE_API_BASE_URL` to the backend's public URL at build time.
+
+**Backend (`server/`):** Deploy to a Node.js 22+ host such as Render, Railway, or a VPS. Start it with `pnpm start`.
+
+**CORS:** Set `CLIENT_ORIGIN` on the backend to the exact frontend origin. For several hostnames, use `CLIENT_ORIGINS` with comma-separated origins.
+
+**Database:** Point the browser and server environments at the same Supabase project, and apply the migrations in `server/supabase/migrations/`.
+
+## Database and Edge Functions
+
+Supabase Edge Functions are separate Deno functions. They are not part of the Vite client or the Node API process. They live in `server/supabase/functions/`, and schema migrations live in `server/supabase/migrations/`. Run Supabase CLI commands from the `server/` directory.
 
 ## Usage
 
@@ -97,12 +232,10 @@ The full set of requirements and scenarios is in [docs/PartSync_Requirements.doc
 
 ## Requirements Overview
 
-The full requirements are in [docs/PartSync_Requirements.docx](docs/PartSync_Requirements.docx). In brief:
-
-- Inputs: budget (currency) and primary use case; optional CPU brand preference (Intel or AMD).
-- Outputs: a complete build (CPU, GPU, motherboard, RAM, storage, PSU, case) within budget or with a clear note on the overage.
-- Checks: CPU and motherboard socket match, RAM generation, GPU and cooler fit, and PSU headroom of at least 20 percent over estimated draw.
-- Non-functional goals: fast generation, clearly labeled estimates, WCAG 2.1 AA accessibility, responsive layout, and no account required for basic use.
+- **Inputs:** budget (currency) and primary use case; optional CPU brand preference (Intel or AMD).
+- **Outputs:** a complete build (CPU, GPU, motherboard, RAM, storage, PSU, case) within budget, or a clear note on the overage.
+- **Checks:** CPU and motherboard socket match, RAM generation, GPU and cooler fit, and PSU headroom of at least 20 percent over estimated draw.
+- **Non-functional goals:** fast generation, clearly labeled estimates, WCAG 2.1 AA accessibility, responsive layout, and no account required for basic use.
 
 ## Scope
 
@@ -112,13 +245,13 @@ The full requirements are in [docs/PartSync_Requirements.docx](docs/PartSync_Req
 
 ## Assumptions
 
-- Parts, prices, and performance data come from a catalog maintained by the project.
-- The AI selects parts only from that catalog.
+- Parts, prices, and performance data come from a catalogue maintained by the project.
+- The AI selects parts only from that catalogue.
 - Power and performance figures are estimates and are labeled as such.
 
 ## Roadmap
 
-- [ ] Finalize the parts catalog and data sources
+- [ ] Finalize the parts catalogue and data sources
 - [ ] Build the guided build generator
 - [ ] Implement compatibility and power checks
 - [ ] Add value comparison and budget suggestions
