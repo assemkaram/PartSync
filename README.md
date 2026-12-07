@@ -2,7 +2,6 @@
 
 PartSync is an AI-assisted PC builder. It helps you choose components for a custom computer, checks that the parts work together, confirms the power supply can handle the system, and balances performance against cost.
 
-> **Status:** Early draft. Features and setup steps below describe the planned version 0.1 and will be updated as the project develops.
 
 ## Design
 
