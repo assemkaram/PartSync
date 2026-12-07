@@ -303,3 +303,7 @@ The full set of requirements and scenarios is in [docs/PartSync_Requirements.doc
 3. Omar Mohamed Ahmed Ibrahim Omar
 4. Abdelmaged Ahmed Abdelmaged Hekal
 5. Ahmed Adel Fekry AbdelQader
+
+## PartSync - PCBuilder
+
+DEPI Graduation Project - Round 5
