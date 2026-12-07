@@ -257,6 +257,45 @@ The full set of requirements and scenarios is in [docs/PartSync_Requirements.doc
 - [ ] Add build saving, comparison, and export
 - [ ] Accessibility and responsive design review
 
+
+## Screens
+
+### Home
+
+![Home page](docs/screens/Home%20page.png)
+
+### Sign in
+
+![Sign in page](docs/screens/Sign%20in%20page.png)
+
+### Builder
+
+![Builder page](docs/screens/Builder%20page.png)
+
+### Search
+
+![Search page](docs/screens/Search%20page.png)
+
+### Smart Builder
+
+![Smart Builder page](docs/screens/Samrt-Bulider%20page.png)
+
+### AI Advisor
+
+![AI Advisor page](docs/screens/AI-Advisor%20page.png)
+
+### Prebuilt
+
+![Prebuilt page](docs/screens/Prebulid%20page.png)
+
+### Community
+
+![Community page](docs/screens/Commuinty%20page.png)
+
+### Dashboard
+
+![Dashboard page](docs/screens/Dashboard%20page.png)
+
 ## Team
 
 1. Assem Karam Kamel
@@ -264,41 +303,3 @@ The full set of requirements and scenarios is in [docs/PartSync_Requirements.doc
 3. Omar Mohamed Ahmed Ibrahim Omar
 4. Abdelmaged Ahmed Abdelmaged Hekal
 5. Ahmed Adel Fekry AbdelQader
-
-## Screens
-
-### Sign in
-
-![Sign in page](docs/screens/Sign%20in%20page.png)
-
-### Dashboard
-
-![Dashboard page](docs/screens/Dashboard%20page.png)
-
-### Community
-
-![Community page](docs/screens/Communiity%20page.png)
-
-### Prebuilt
-
-![Prebuilt page](docs/screens/Prebulid%20page.png)
-
-### AI Advisor
-
-![AI Advisor page](docs/screens/AI-Advisor%20page.png)
-
-### Smart Builder
-
-![Smart Builder page](docs/screens/Samrt-Bulider%20page.png)
-
-### Search
-
-![Search page](docs/screens/Search%20page.png)
-
-### Builder
-
-![Builder page](docs/screens/Builder%20page.png)
-
-### Home
-
-![Home page](docs/screens/Home%20page.png)
