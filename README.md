@@ -269,36 +269,36 @@ The full set of requirements and scenarios is in [docs/PartSync_Requirements.doc
 
 ### Sign in
 
-![Sign in page](docs/screens/Sign_in_page.png)
+![Sign in page](docs/screens/Sign%20in%20page.png)
 
 ### Dashboard
 
-![Dashboard page](docs/screens/Dashboard_page.png)
+![Dashboard page](docs/screens/Dashboard%20page.png)
 
 ### Community
 
-![Community page](docs/screens/Commuinty_page.png)
+![Community page](docs/screens/Communiity%20page.png)
 
 ### Prebuilt
 
-![Prebuilt page](docs/screens/Prebulid_page.png)
+![Prebuilt page](docs/screens/Prebulid%20page.png)
 
 ### AI Advisor
 
-![AI Advisor page](docs/screens/AI-Advisor_page.png)
+![AI Advisor page](docs/screens/AI-Advisor%20page.png)
 
 ### Smart Builder
 
-![Smart Builder page](docs/screens/Samrt-Bulider_page.png)
+![Smart Builder page](docs/screens/Samrt-Bulider%20page.png)
 
 ### Search
 
-![Search page](docs/screens/Search_page.png)
+![Search page](docs/screens/Search%20page.png)
 
 ### Builder
 
-![Builder page](docs/screens/Builder_page.png)
+![Builder page](docs/screens/Builder%20page.png)
 
 ### Home
 
-![Home page](docs/screens/Home_page.png)
+![Home page](docs/screens/Home%20page.png)
