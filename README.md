@@ -265,10 +265,40 @@ The full set of requirements and scenarios is in [docs/PartSync_Requirements.doc
 4. Abdelmaged Ahmed Abdelmaged Hekal
 5. Ahmed Adel Fekry AbdelQader
 
-## Contributing
+## Screens
 
-Contributions are welcome. Please open an issue to discuss significant changes before submitting a pull request.
+### Sign in
 
-## License
+![Sign in page](docs/screens/Sign_in_page.png)
 
-To be determined.
+### Dashboard
+
+![Dashboard page](docs/screens/Dashboard_page.png)
+
+### Community
+
+![Community page](docs/screens/Commuinty_page.png)
+
+### Prebuilt
+
+![Prebuilt page](docs/screens/Prebulid_page.png)
+
+### AI Advisor
+
+![AI Advisor page](docs/screens/AI-Advisor_page.png)
+
+### Smart Builder
+
+![Smart Builder page](docs/screens/Samrt-Bulider_page.png)
+
+### Search
+
+![Search page](docs/screens/Search_page.png)
+
+### Builder
+
+![Builder page](docs/screens/Builder_page.png)
+
+### Home
+
+![Home page](docs/screens/Home_page.png)
