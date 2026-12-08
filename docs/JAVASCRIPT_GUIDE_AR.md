@@ -1,27 +1,28 @@
 <!-- TEAM P03 | STEP P03-068 | Review this file, then remove this marker only. -->
-# RIGPILOT — دليل JavaScript وبدء التطوير
+
+# partsync — دليل JavaScript وبدء التطوير
 
 المشروع مكتوب بـ **JavaScript وJSX** ويستخدم ES Modules. لا توجد ملفات `.ts` أو `.tsx`، ولا توجد خطوة `tsc` ضمن أوامر البناء.
 
 ## هيكل المشروع
 
-| المسار | المسؤولية |
-| --- | --- |
-| `client/src/pages/` | صفحات React ومسارات العرض |
+| المسار                   | المسؤولية                                                 |
+| ------------------------ | --------------------------------------------------------- |
+| `client/src/pages/`      | صفحات React ومسارات العرض                                 |
 | `client/src/components/` | مكونات الواجهة: layout وshared وui وdomain وretail وscene |
-| `client/src/hooks/` | Hooks الخاصة بالواجهة والبيانات |
-| `client/src/services/` | خدمات AI وSupabase والبحث والمتاجر والحفظ |
-| `client/src/lib/` | قواعد التوافق والأسعار والحسابات والأدوات المشتركة |
-| `client/src/store/` | حالة التجميعة وإعدادات الواجهة |
-| `client/src/i18n/` | ملفات اللغة العربية والإنجليزية |
-| `client/public/` | الصور وملفات البيانات الثابتة ولقطات المتاجر |
-| `server/api/` | مسارات تسجيل الحسابات والـ AI |
-| `server/lib/` | منطق الخادم المشترك، ومنه وكيل Gemini |
-| `server/supabase/` | SQL migrations وSupabase Edge Functions |
-| `server/scripts/` | أدوات الفحص والصيانة وتحديث بيانات المتاجر |
-| `server/test/` | اختبارات خادم Node |
-| `docs/` | التوثيق الحالي وأرشيف المستندات السابقة |
-| `team/` | خريطة ملكية الملفات وخطة الأفراد الخمسة |
+| `client/src/hooks/`      | Hooks الخاصة بالواجهة والبيانات                           |
+| `client/src/services/`   | خدمات AI وSupabase والبحث والمتاجر والحفظ                 |
+| `client/src/lib/`        | قواعد التوافق والأسعار والحسابات والأدوات المشتركة        |
+| `client/src/store/`      | حالة التجميعة وإعدادات الواجهة                            |
+| `client/src/i18n/`       | ملفات اللغة العربية والإنجليزية                           |
+| `client/public/`         | الصور وملفات البيانات الثابتة ولقطات المتاجر              |
+| `server/api/`            | مسارات تسجيل الحسابات والـ AI                             |
+| `server/lib/`            | منطق الخادم المشترك، ومنه وكيل Gemini                     |
+| `server/supabase/`       | SQL migrations وSupabase Edge Functions                   |
+| `server/scripts/`        | أدوات الفحص والصيانة وتحديث بيانات المتاجر                |
+| `server/test/`           | اختبارات خادم Node                                        |
+| `docs/`                  | التوثيق الحالي وأرشيف المستندات السابقة                   |
+| `team/`                  | خريطة ملكية الملفات وخطة الأفراد الخمسة                   |
 
 ## المتطلبات والتثبيت
 

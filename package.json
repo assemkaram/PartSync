@@ -1,9 +1,9 @@
 {
-  "name": "rigpilot-pc-builder",
+  "name": "partsync-pc-builder",
   "private": true,
   "version": "1.2.1",
   "type": "module",
-  "description": "RIGPILOT PC Builder monorepo: separate React client and Node API server.",
+  "description": "partsync PC Builder monorepo: separate React client and Node API server.",
   "scripts": {
     "dev": "node dev.js",
     "dev:client": "pnpm --dir client dev",

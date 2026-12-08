@@ -1,5 +1,6 @@
 <!-- TEAM P01 | STEP P01-002 | Review this file, then remove this marker only. -->
-# RIGPILOT API Server
+
+# partsync API Server
 
 خدمة Node.js 22+ مستقلة. تُدار المفاتيح الخاصة داخل `server/.env` أو إعدادات استضافة الخادم فقط.
 

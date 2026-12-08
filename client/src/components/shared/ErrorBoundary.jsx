@@ -13,28 +13,30 @@ import { recoverFromModuleLoadError } from '@/lib/moduleRecovery';
  * switched to Arabic is exactly the "some strings are still English" bug.
  */
 export class ErrorBoundary extends Component {
-    state = { error: null };
-    static getDerivedStateFromError(error) {
-        return { error };
-    }
-    componentDidCatch(error, info) {
-        console.error('[RIGPILOT] Unhandled render error', error, info.componentStack);
-        const recovered = recoverFromModuleLoadError(error);
-        if (recovered)
-            return;
-    }
-    reset = () => {
-        this.setState({ error: null });
-        window.location.reload();
-    };
-    render() {
-        if (!this.state.error)
-            return this.props.children;
-        const t = i18n.t.bind(i18n);
-        return (<div className="grid min-h-[100dvh] place-items-center bg-background px-6">
-        <div role="alert" className="w-full max-w-md rounded-2xl border border-danger/25 bg-surface p-8 text-center shadow-card">
+  state = { error: null };
+  static getDerivedStateFromError(error) {
+    return { error };
+  }
+  componentDidCatch(error, info) {
+    console.error('[partsync] Unhandled render error', error, info.componentStack);
+    const recovered = recoverFromModuleLoadError(error);
+    if (recovered) return;
+  }
+  reset = () => {
+    this.setState({ error: null });
+    window.location.reload();
+  };
+  render() {
+    if (!this.state.error) return this.props.children;
+    const t = i18n.t.bind(i18n);
+    return (
+      <div className="grid min-h-[100dvh] place-items-center bg-background px-6">
+        <div
+          role="alert"
+          className="w-full max-w-md rounded-2xl border border-danger/25 bg-surface p-8 text-center shadow-card"
+        >
           <div className="mx-auto mb-5 grid size-12 place-items-center rounded-xl bg-danger/10">
-            <AlertTriangle className="size-6 text-danger"/>
+            <AlertTriangle className="size-6 text-danger" />
           </div>
           <h1 className="text-lg font-semibold">{t('errors.boundaryTitle')}</h1>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t('errors.boundaryBody')}</p>
@@ -45,6 +47,7 @@ export class ErrorBoundary extends Component {
             <RotateCcw /> {t('errors.reload')}
           </Button>
         </div>
-      </div>);
-    }
+      </div>
+    );
+  }
 }

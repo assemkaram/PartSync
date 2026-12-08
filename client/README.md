@@ -1,5 +1,6 @@
 <!-- TEAM P03 | STEP P03-087 | Review this file, then remove this marker only. -->
-# RIGPILOT Client
+
+# partsync Client
 
 واجهة React + Vite + JavaScript/JSX.
 

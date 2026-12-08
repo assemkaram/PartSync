@@ -3,7 +3,7 @@
     "badge": "Expert guidance · verified compatibility · clear decisions",
     "heroLine1": "Build with confidence.",
     "heroLine2": "Every part. Every decision.",
-    "heroBody": "RIGPILOT is your expert AI co-pilot for PC building. Choose components, validate compatibility, balance power and budget, and understand every trade-off before you buy.",
+    "heroBody": "partsync is your expert AI co-pilot for PC building. Choose components, validate compatibility, balance power and budget, and understand every trade-off before you buy.",
     "startBuilding": "Start building",
     "openAdvisor": "Open AI advisor",
     "trust1": "32 verified components",
@@ -15,14 +15,14 @@
     "floatPower": "Power headroom",
     "floatTotal": "Estimated total",
     "floatCompatible": "All 8 parts compatible",
-    "featuresEyebrow": "Why RIGPILOT",
+    "featuresEyebrow": "Why partsync",
     "featuresTitle": "Everything a first-time builder wishes they had",
     "featuresBody": "A calm, precise workspace that turns complex hardware specifications into clear decisions — with compatibility checks running as you build.",
     "features": {
       "compatTitle": "Compatibility engine",
       "compatBody": "Sockets, RAM types, GPU clearance, PSU headroom and cooler height are verified as you pick — no surprise reddit threads.",
       "aiTitle": "Gemini build advisor",
-      "aiBody": "Describe your needs and budget. RIGPILOT translates them into a balanced parts list and explains the trade-offs behind every choice.",
+      "aiBody": "Describe your needs and budget. partsync translates them into a balanced parts list and explains the trade-offs behind every choice.",
       "catalogTitle": "32 curated parts",
       "catalogBody": "A curated catalogue with real TDPs, lengths and chipset data — not scraped marketing copy.",
       "powerTitle": "Live power budget",
@@ -94,7 +94,7 @@
     "emptyHint": "Publish one of your builds to start the feed.",
     "rate": "Rate this build",
     "yourRating": "Your rating",
-    "demoNote": "These are example builds shipped with RIGPILOT. Publish your own to see real submissions here.",
+    "demoNote": "These are example builds shipped with partsync. Publish your own to see real submissions here.",
     "prebuiltNote": "No community builds published yet. These are generated configurations — real parts at live Egyptian prices — not user submissions.",
     "trendingNote": "Suggested topics, not measured activity.",
     "viewBuild": "View build",
@@ -102,7 +102,7 @@
     "rateFailed": "Could not save your rating",
     "signInToRate": "Sign in to rate this build",
     "loadFailed": "Community builds could not be loaded.",
-    "anonymous": "RIGPILOT builder"
+    "anonymous": "partsync builder"
   },
   "dashboard": {
     "title": "Your build workspace",
@@ -163,7 +163,7 @@
     "missingParts": "{{count}} saved build part(s) could not be resolved. They may have been removed from the catalogue."
   },
   "auth": {
-    "title": "Sign in to RIGPILOT",
+    "title": "Sign in to partsync",
     "body": "Optional. Sign in to sync builds across devices and publish to the community.",
     "email": "Email",
     "sendLink": "Email me a sign-in link",
@@ -180,7 +180,7 @@
     "sentToast": "Check your inbox",
     "sentToastBody": "We sent a sign-in link to {{email}}.",
     "requestFailed": "Could not complete the request",
-    "brandLabel": "RIGPILOT / BUILD SYSTEM",
+    "brandLabel": "partsync / BUILD SYSTEM",
     "heroLine1": "Every component has a purpose.",
     "heroLine2": "Every build has a goal.",
     "heroBody": "One workspace to select components, validate compatibility, and balance performance with budget before you buy.",

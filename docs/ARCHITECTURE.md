@@ -1,10 +1,11 @@
 <!-- TEAM P02 | STEP P02-016 | Review this file, then remove this marker only. -->
-# RIGPILOT — Architecture (1.2.1, separated client/server)
+
+# partsync — Architecture (1.2.1, separated client/server)
 
 ## Repository layout
 
 ```text
-RIGPILOT-PC-Builder/
+partsync-PC-Builder/
 ├── client/
 │   ├── public/                 # Static catalogue, images, fonts and browser assets
 │   ├── src/                    # React application, UI, state, services and domain logic

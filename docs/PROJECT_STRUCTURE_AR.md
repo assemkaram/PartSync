@@ -1,10 +1,11 @@
 <!-- TEAM P02 | STEP P02-018 | Review this file, then remove this marker only. -->
-# تقسيم مشروع RIGPILOT
+
+# تقسيم مشروع partsync
 
 تم تقسيم المشروع إلى ثلاث وحدات رئيسية واضحة:
 
 ```text
-RIGPILOT-PC-Builder/
+partsync-PC-Builder/
 ├── client/
 ├── docs/
 ├── server/
@@ -39,7 +40,6 @@ pnpm dev
 الواجهة تعمل على `http://localhost:5173` والباك إند على `http://localhost:3001`. لتشغيل أحدهما فقط استخدم `pnpm dev:client` أو `pnpm dev:server`.
 
 للنشر المستقل: انشر `client/` كواجهة ثابتة، وانشر `server/` على استضافة Node.js، وضع رابط الخادم في `VITE_API_BASE_URL` واضبط `CLIENT_ORIGIN` في الخادم على رابط الواجهة.
-
 
 ## تقسيم الفريق (الإصدار الحالي)
 

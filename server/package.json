@@ -1,9 +1,9 @@
 {
-  "name": "rigpilot-server",
+  "name": "partsync-server",
   "private": true,
   "version": "1.2.1",
   "type": "module",
-  "description": "RIGPILOT PC Builder API backend.",
+  "description": "partsync PC Builder API backend.",
   "scripts": {
     "dev": "node --env-file-if-exists=.env --watch index.js",
     "start": "node --env-file-if-exists=.env index.js",

@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "RIGPILOT",
+    "name": "partsync",
     "tagline": "AI PC BUILDING, MADE CLEAR",
     "subtitle": "BUILD WITH CONFIDENCE",
     "logoHome": "{{name}} — home"
@@ -61,13 +61,13 @@
     "localHint": "Saved in this browser"
   },
   "footer": {
-    "copyright": "© {{year}} RIGPILOT. Build with confidence.",
+    "copyright": "© {{year}} partsync. Build with confidence.",
     "engine": "Deterministic engines · Gemini agent"
   },
   "errors": {
     "boundaryTitle": "Something shorted out",
     "boundaryBody": "An unexpected error interrupted rendering. Your saved build is safe in local storage.",
-    "reload": "Reload RIGPILOT",
+    "reload": "Reload partsync",
     "signInToSave": "Sign in to save builds.",
     "saveFailed": "Could not save the build: {{detail}}",
     "unknown": "unknown error",

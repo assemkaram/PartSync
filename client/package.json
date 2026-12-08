@@ -1,16 +1,14 @@
 {
-  "name": "rigpilot-client",
+  "name": "partsync-client",
   "private": true,
   "version": "1.2.1",
   "type": "module",
-  "description": "RIGPILOT PC Builder frontend application.",
+  "description": "partsync PC Builder frontend application.",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0",
-
     "lint": "eslint src --ext .js,.jsx",
-
     "format": "prettier --write \"src/**/*.{js,jsx,css}\" \"*.{js,json,md}\"",
     "test": "vitest run",
     "test:watch": "vitest",

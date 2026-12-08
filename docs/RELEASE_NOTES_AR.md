@@ -1,5 +1,6 @@
 <!-- TEAM P02 | STEP P02-020 | Review this file, then remove this marker only. -->
-# RIGPILOT PC Builder — ملاحظات الإصدار والإصلاحات
+
+# partsync PC Builder — ملاحظات الإصدار والإصلاحات
 
 ## إصلاحات الصفحات والتحميل
 

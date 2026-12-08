@@ -1,19 +1,20 @@
 <!-- TEAM P02 | STEP P02-015 | Review this file, then remove this marker only. -->
-# RIGPILOT — AI Architecture
+
+# partsync — AI Architecture
 
 How the AI is wired, what it is allowed to decide, and what it must never
 decide.
 
 ## The core principle: determinism where it matters
 
-| Concern                      | Owner                                              | Why                                                                                         |
-| ---------------------------- | -------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Concern                      | Owner                                                     | Why                                                                                         |
+| ---------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | Compatibility rules          | **Deterministic engine** (`client/src/lib/compatibility`) | Must be reproducible and explainable; a model cannot be trusted to know a GPU's length      |
 | Build score                  | **Deterministic engine** (`client/src/lib/scoring`)       | Used as the agent's reward signal — if it could drift, the agent could "optimise" a fiction |
-| Base FPS                     | **Deterministic** (`fps_benchmarks`)               | Measured data beats guesses                                                                 |
-| Component selection          | **Gemini**                                         | Genuine judgement: trade-offs, budget allocation, preferences                               |
-| Reasoning & narration        | **Gemini**                                         | Explaining _why_ is what users actually read                                                |
-| FPS for unbenchmarked combos | **Gemini (cached)**                                | Better than nothing, clearly labelled and cached                                            |
+| Base FPS                     | **Deterministic** (`fps_benchmarks`)                      | Measured data beats guesses                                                                 |
+| Component selection          | **Gemini**                                                | Genuine judgement: trade-offs, budget allocation, preferences                               |
+| Reasoning & narration        | **Gemini**                                                | Explaining _why_ is what users actually read                                                |
+| FPS for unbenchmarked combos | **Gemini (cached)**                                       | Better than nothing, clearly labelled and cached                                            |
 
 The model never computes a number that the deterministic JavaScript engines can compute. Every tool
 result it sees already contains the computed price, wattage, compatibility and
@@ -107,26 +108,26 @@ Tool schemas live in `client/src/services/prompts/buildGenerator.js` and
 
 Model routing is defined in `client/src/services/ai/models.js`:
 
-| Key | Primary | Fallback chain | Use |
-| --- | --- | --- | --- |
-| `chat` | `gemini-3.5-flash-lite` | `gemini-3.1-flash-lite` → `gemini-3.6-flash` | Interactive chat and agent turns; MINIMAL thinking |
-| `quality` | `gemini-3.8-flash` | `gemini-3.6-flash` → `gemini-3.5-flash-lite` | Smart Builder and multi-step structured requests; MEDIUM thinking |
+| Key       | Primary                 | Fallback chain                               | Use                                                               |
+| --------- | ----------------------- | -------------------------------------------- | ----------------------------------------------------------------- |
+| `chat`    | `gemini-3.5-flash-lite` | `gemini-3.1-flash-lite` → `gemini-3.6-flash` | Interactive chat and agent turns; MINIMAL thinking                |
+| `quality` | `gemini-3.8-flash`      | `gemini-3.6-flash` → `gemini-3.5-flash-lite` | Smart Builder and multi-step structured requests; MEDIUM thinking |
 
 On 404, 429 or 503, the provider tries one next model and remembers the selection. Cached model IDs are validated against the current candidate list and use the `nexus:ai:model:v5` cache key. A quota response (429) is surfaced without probing every fallback model, avoiding a burst of additional quota requests. Google API quotas remain controlled by the AI Studio project tier.
 
 ## Cost controls
 
-| Control           | Implementation                                                             |
-| ----------------- | -------------------------------------------------------------------------- |
+| Control           | Implementation                                                                                         |
+| ----------------- | ------------------------------------------------------------------------------------------------------ |
 | Rate limit        | 30 requests / 60 s per guest IP hash and 60 requests / 60 s per verified user via atomic Supabase RPCs |
-| Auth              | Supabase PostgREST validates the signed access token; the RPC rejects anonymous/unverified accounts   |
-| Route validation  | Node API proxy validates the Gemini REST route shape before forwarding         |
-| Request bounds    | JSON only, 2 MiB body cap, 55 s upstream deadline                           |
-| Bounded context   | `list_components` returns ≤12 compact rows, not full specs                 |
-| Bounded rounds    | Tool loops have explicit round/call limits in the agent implementation      |
-| Caching           | `ai_fps_estimates` caches fallback FPS per (GPU, game, resolution, preset) |
-| Prompt discipline | System instructions cap answer length (~180 words for the advisor)         |
-| Token caps        | `maxOutputTokens` per action in the proxy                                  |
+| Auth              | Supabase PostgREST validates the signed access token; the RPC rejects anonymous/unverified accounts    |
+| Route validation  | Node API proxy validates the Gemini REST route shape before forwarding                                 |
+| Request bounds    | JSON only, 2 MiB body cap, 55 s upstream deadline                                                      |
+| Bounded context   | `list_components` returns ≤12 compact rows, not full specs                                             |
+| Bounded rounds    | Tool loops have explicit round/call limits in the agent implementation                                 |
+| Caching           | `ai_fps_estimates` caches fallback FPS per (GPU, game, resolution, preset)                             |
+| Prompt discipline | System instructions cap answer length (~180 words for the advisor)                                     |
+| Token caps        | `maxOutputTokens` per action in the proxy                                                              |
 
 ## Fallback ladder
 
@@ -149,14 +150,14 @@ the parser normalises it — an early version split on `\n\n` and silently
 yielded zero chunks. Smart Builder deliberately uses non-streaming requests for
 function-calling rounds to avoid partial tool-call assembly.
 
-Events: `start` → `token`* → (`tool_call`)* → `done`. `AbortController` is
+Events: `start` → `token`_ → (`tool_call`)_ → `done`. `AbortController` is
 threaded from the UI through to the upstream request, so "Stop" actually stops
 the generation.
 
 ## Prompt files
 
 | File                        | Contract                                                            |
-| --------------------------- | ------------------------------------------------------------------- |
+| --------------------------- | ------------------------------------------------------------------- | ------------------------------------------------ |
 | `prompts/buildGenerator.js` | tools, system rules, user turn, corrective re-prompt                |
 | `prompts/advisor.js`        | prose style, `[[component:id                                        | Name]]` citation markers, contextual suggestions |
 | `prompts/buildDoctor.js`    | JSON schema, "interpret, never recompute", candidate-ID restriction |

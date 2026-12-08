@@ -1,30 +1,31 @@
 <!-- TEAM P02 | STEP P02-021 | Review this file, then remove this marker only. -->
-# RIGPILOT — استراتيجية المتاجر والأسعار
+
+# partsync — استراتيجية المتاجر والأسعار
 
 هذا المستند يشرح مصادر بيانات المتاجر وتدفق تحديثها. الأعداد أدناه محسوبة من ملفات JSON المرفقة في المستودع، وليست استعلامًا لحظيًا من مواقع المتاجر.
 
 ## 1. ملفات البيانات الموجودة
 
-| المتجر | عدد الصفوف | المصدر |
-| --- | ---: | --- |
-| Elbadr | 1,775 | `client/public/data/retailer_snapshot.json` |
-| Elnekhely | 725 | `client/public/data/retailer_snapshot.json` |
-| Alfrensia | 218 | `client/public/data/retailer_snapshot.json` |
-| Sigma Computer | 247 | `client/public/data/sigma_products.json` |
-| **الإجمالي** | **2,965** | اللقطتان معًا |
+| المتجر         | عدد الصفوف | المصدر                                      |
+| -------------- | ---------: | ------------------------------------------- |
+| Elbadr         |      1,775 | `client/public/data/retailer_snapshot.json` |
+| Elnekhely      |        725 | `client/public/data/retailer_snapshot.json` |
+| Alfrensia      |        218 | `client/public/data/retailer_snapshot.json` |
+| Sigma Computer |        247 | `client/public/data/sigma_products.json`    |
+| **الإجمالي**   |  **2,965** | اللقطتان معًا                               |
 
 ملفا اللقطة يسجلان وقت التقاط في **3 نوفمبر 2026**. لذلك فهما fallback data وليسا أسعارًا لحظية. يجب إظهار حداثة السعر وحالة المخزون، وعدم الاعتماد على السعر القديم كعرض شراء مؤكد.
 
-| الفئة | الصفوف في اللقطتين |
-| --- | ---: |
-| CPU | 262 |
-| GPU | 544 |
-| Motherboard | 580 |
-| RAM | 264 |
-| Storage | 210 |
-| PSU | 263 |
-| Case | 415 |
-| Cooling | 427 |
+| الفئة       | الصفوف في اللقطتين |
+| ----------- | -----------------: |
+| CPU         |                262 |
+| GPU         |                544 |
+| Motherboard |                580 |
+| RAM         |                264 |
+| Storage     |                210 |
+| PSU         |                263 |
+| Case        |                415 |
+| Cooling     |                427 |
 
 ## 2. مسار مزامنة المتاجر
 
