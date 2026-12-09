@@ -1,15 +1,13 @@
-<!-- TEAM P01 | STEP P01-002 | Review this file, then remove this marker only. -->
-
 # partsync API Server
 
-خدمة Node.js 22+ مستقلة. تُدار المفاتيح الخاصة داخل `server/.env` أو إعدادات استضافة الخادم فقط.
+A standalone Node.js 22+ service. Private keys are managed only inside `server/.env` or in the server hosting settings.
 
-## تشغيل واختبار
+## Running and testing
 
-من جذر المشروع: `pnpm dev:server` و`pnpm test:server`.
-ومن هذا المجلد: `pnpm dev` أو `pnpm start` أو `pnpm test`.
+From the project root: `pnpm dev:server` and `pnpm test:server`.
+From this folder: `pnpm dev`, `pnpm start`, or `pnpm test`.
 
-## المسارات
+## Routes
 
 - `GET /api/health`
 - `GET /api/auth/health`
@@ -17,14 +15,14 @@
 - `POST /api/auth/login`
 - `/api/ai/*`
 
-## البيئة
+## Environment
 
-يقرأ الخادم `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`, `GEMINI_API_KEY`, `GEMINI_API_KEY_FALLBACK` (اختياري), `AI_RATE_LIMIT_SALT`, `CLIENT_ORIGIN`, `PORT`, `HOST`, `NODE_ENV`. يقبل مؤقتًا أسماء Supabase القديمة كبديل.
+The server reads `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`, `GEMINI_API_KEY`, `GEMINI_API_KEY_FALLBACK` (optional), `AI_RATE_LIMIT_SALT`, `CLIENT_ORIGIN`, `PORT`, `HOST`, and `NODE_ENV`. It temporarily accepts the older Supabase variable names as a fallback.
 
-لا تضع أي قيمة سرية في العميل أو داخل مستودع Git. راجع `docs/ENV_SETUP_AR.md`.
+Never put any secret value in the client or inside the Git repository. See `docs/ENV_SETUP_AR.md`.
 
 ## Supabase
 
 - SQL migrations: `server/supabase/migrations/`
-- Edge Function المستخدمة: `server/supabase/functions/retailer-sync/`
-- فحوص المشروع: `server/scripts/`
+- Edge Function in use: `server/supabase/functions/retailer-sync/`
+- Project checks: `server/scripts/`
