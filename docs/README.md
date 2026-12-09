@@ -1,17 +1,12 @@
-<!-- TEAM P02 | STEP P02-019 | Review this file, then remove this marker only. -->
-# دليل التوثيق
+# Documentation Guide
 
-هذه هي المراجع الحالية المعتمدة:
+These are the currently approved references:
 
-- `ARCHITECTURE.md`: حدود client/server وتدفق الطلبات.
-- `PROJECT_STRUCTURE_AR.md`: خريطة المجلدات ومسارات التشغيل.
-- `DATABASE.md`: جداول Supabase والمigrations وRLS.
-- `COMPATIBILITY_RULES.md`: قواعد توافق مكونات PC.
-- `RETAILER_STRATEGY.md`: مصادر المتاجر وتحديث الأسعار.
-- `AI_ARCHITECTURE.md`: تدفق AI والموديلات والحصص.
-- `JAVASCRIPT_GUIDE_AR.md`: أسلوب JavaScript وتنظيمه.
-- `RELEASE_NOTES_AR.md`: ملاحظات النسخة الحالية.
+- `ARCHITECTURE.md`: client/server boundaries and request flow.
+- `DATABASE.md`: Supabase tables, migrations, and RLS.
+- `COMPATIBILITY_RULES.md`: PC component compatibility rules.
+- `RETAILER_STRATEGY.md`: retailer sources and price updates.
+- `AI_ARCHITECTURE.md`: AI flow, models, and quotas.
 
-تمت إزالة الوثائق القديمة المكررة أو المنتهية من الحزمة؛ هذه القائمة هي مراجع التشغيل الحالية.
+Outdated or duplicate documents have been removed from the package. This list is the current operating reference.
 
-- `SCRIPTS_AR.md` — شرح أوامر الفحص والاختبارات والسكربتات التي تم الاحتفاظ بها.
