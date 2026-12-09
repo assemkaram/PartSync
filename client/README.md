@@ -1,14 +1,12 @@
-<!-- TEAM P03 | STEP P03-087 | Review this file, then remove this marker only. -->
-
 # partsync Client
 
-واجهة React + Vite + JavaScript/JSX.
+A React + Vite + JavaScript/JSX frontend.
 
-## التشغيل
+## Running
 
-من جذر المشروع: `pnpm dev:client`.
-من هذا المجلد: `pnpm dev`.
+From the project root: `pnpm dev:client`.
+From this folder: `pnpm dev`.
 
-الواجهة تعمل على `http://localhost:5173` وتستخدم Vite proxy لتمرير `/api` إلى Node API على المنفذ 3001.
+The frontend runs at `http://localhost:5173` and uses a Vite proxy to forward `/api` requests to the Node API on port 3001.
 
-انسخ `.env.example` إلى `.env.local` وأدخل رابط Supabase ومفتاح Publishable فقط. راجع `../docs/ENV_SETUP_AR.md`. لا تضع أسرار الخادم في هذا المجلد.
+Copy `.env.example` to `.env.local` and enter only the Supabase URL and the Publishable key. See `../docs/ENV_SETUP_AR.md`. Do not put server secrets in this folder.
