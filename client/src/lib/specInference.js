@@ -352,8 +352,9 @@ const INTEL_CPU = [
         tdp: 125,
         gen: 12,
     },
-    { pattern: /\bi[3579]-?11\d{3}[a-z]*\b/i, socket: 'LGA1200', ramType: 'DDR4', tdp: 125, gen: 11 },
-    { pattern: /\bi[3579]-?10\d{3}[a-z]*\b/i, socket: 'LGA1200', ramType: 'DDR4', tdp: 125, gen: 10 },
+    // "Intel Core I9 10900F": the model number can follow a space, not only a hyphen.
+    { pattern: /\bi[3579][\s-]?11\d{3}[a-z]*\b/i, socket: 'LGA1200', ramType: 'DDR4', tdp: 125, gen: 11 },
+    { pattern: /\bi[3579][\s-]?10\d{3}[a-z]*\b/i, socket: 'LGA1200', ramType: 'DDR4', tdp: 125, gen: 10 },
 ];
 /* -------------------------------------------------------------------------- */
 /*  Other components                                                          */
@@ -433,6 +434,21 @@ function wattageFromTitle(name) {
     return value >= 250 && value <= 2000 ? value : null;
 }
 const VRAM_FROM_TITLE = /(\d{1,2})\s?gb\b/i;
+
+/**
+ * Core and thread counts a listing states in its title ("Ryzen 9 5900X 12-Core").
+ * A stated count wins over the platform default; without one the value stays null.
+ */
+function coresFromTitle(name) {
+    const cores = Number(/\b(\d{1,2})\s*-?\s*core(?:s)?\b/i.exec(name)?.[1]);
+    const threads = Number(/\b(\d{1,3})\s*-?\s*thread(?:s)?\b/i.exec(name)?.[1]);
+    if (!Number.isFinite(cores) || cores < 2 || cores > 96)
+        return null;
+    const resolvedThreads = Number.isFinite(threads) && threads >= cores && threads <= 192
+        ? threads
+        : cores * 2;
+    return { cores, threads: resolvedThreads };
+}
 /**
  * Infer the specs the compatibility engine needs for one listing.
  *
@@ -482,6 +498,7 @@ export function inferSpecs(input) {
         };
     }
     if (category === 'cpu') {
+        const stated = coresFromTitle(name);
         for (const entry of AMD_CPU) {
             if (!entry.pattern.test(name))
                 continue;
@@ -491,8 +508,9 @@ export function inferSpecs(input) {
                 socket: entry.socket,
                 ramType: entry.ramType,
                 tdp: statedTdp ? Number(statedTdp[1]) : entry.tdp,
-                cores: entry.cores,
-                threads: entry.threads,
+                // A stated count replaces the platform default; null clears a stale one.
+                cores: stated ? stated.cores : null,
+                threads: stated ? stated.threads : null,
                 boostClock: entry.boost,
                 integratedGraphics: /\d{4}g\b|radeon graphics|vega/i.test(name),
                 ...(x3d ? { l3Cache: 96 } : {}),
@@ -509,6 +527,8 @@ export function inferSpecs(input) {
                 socket: entry.socket,
                 ramType: entry.ramType,
                 tdp: statedTdp ? Number(statedTdp[1]) : unlocked ? 150 : entry.tdp,
+                cores: stated ? stated.cores : null,
+                threads: stated ? stated.threads : null,
                 // "F" and "KF" are the SKUs without integrated graphics.
                 integratedGraphics: !/[fk]f\b/i.test(name) && !/\bi[3579]-?\d{4,5}f\b/i.test(name),
                 specSource: 'inferred',

@@ -61,13 +61,13 @@ console.log('PASS fresh retailer quote ranks above stale cheaper quote');
 const fixedNow = Date.parse('2026-11-18T12:00:00.000Z');
 assert.equal(isPriceStale(snapshot.capturedAt, fixedNow), true, 'the bundled price snapshot must show a freshness warning');
 const invalidSnapshotRows = snapshot.products.filter((row) => isPlaceholderPrice({ priceEgp: row.priceEgp }));
-assert.ok(invalidSnapshotRows.length > 0, 'the current snapshot should have invalid listing rows filtered at runtime');
-console.log(`PASS snapshot freshness + placeholder filtering (${invalidSnapshotRows.length} invalid rows are excluded)`);
+assert.equal(isPlaceholderPrice({ priceEgp: 1 }), true, 'a 1 EGP listing is filtered at runtime');
+console.log(`PASS snapshot freshness + placeholder filtering (${invalidSnapshotRows.length} invalid rows in the snapshot are excluded)`);
 
 assert.match(buildSummary, /isValidComponentPrice\(component\)/);
 assert.match(buildSummary, /priceUnavailable/);
 assert.match(buildSummary, /stalePrices/);
-assert.match(buildSummary, /priceUnavailable \? <span/);
+assert.match(buildSummary, /priceUnavailable \? \(/);
 assert.match(buildSummary, /unavailable=\{priceUnavailable\}/);
 assert.match(prebuilt, /calculateBuildTotals\(items\)/);
 assert.match(fallbackBuild, /calculateBuildTotals\(chosen\)/);

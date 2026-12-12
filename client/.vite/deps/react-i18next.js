@@ -11,10 +11,10 @@ import {
   __toESM
 } from "./chunk-WOOG5QLI.js";
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/Trans.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/Trans.js
 var import_react3 = __toESM(require_react(), 1);
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/TransWithoutContext.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/TransWithoutContext.js
 var import_react = __toESM(require_react(), 1);
 
 // ../node_modules/.pnpm/html-parse-stringify@4.0.1/node_modules/html-parse-stringify/dist/esm/html-parse-stringify.js
@@ -334,7 +334,7 @@ var index = {
   stringify
 };
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/utils.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/utils.js
 var warn = (i18n, code, msg, rest) => {
   var _a, _b, _c, _d;
   const args = [msg, {
@@ -399,7 +399,7 @@ var getDisplayName = (Component) => Component.displayName || Component.name || (
 var isString = (obj) => typeof obj === "string";
 var isObject = (obj) => typeof obj === "object" && obj !== null;
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/unescape.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/unescape.js
 var matchHtmlEntity = /&(?:amp|#38|lt|#60|gt|#62|apos|#39|quot|#34|nbsp|#160|copy|#169|reg|#174|hellip|#8230|#x2F|#47);/g;
 var htmlEntities = {
   "&amp;": "&",
@@ -426,7 +426,7 @@ var htmlEntities = {
 var unescapeHtmlEntity = (m) => htmlEntities[m];
 var unescape = (text) => text.replace(matchHtmlEntity, unescapeHtmlEntity);
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/defaults.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/defaults.js
 var defaultOptions = {
   bindI18n: "languageChanged",
   bindI18nStore: "",
@@ -446,14 +446,14 @@ var setDefaults = (options = {}) => {
 };
 var getDefaults = () => defaultOptions;
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/i18nInstance.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/i18nInstance.js
 var i18nInstance;
 var setI18n = (instance) => {
   i18nInstance = instance;
 };
 var getI18n = () => i18nInstance;
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/TransWithoutContext.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/TransWithoutContext.js
 var hasChildren = (node, checkLength) => {
   var _a;
   if (!node) return false;
@@ -871,10 +871,10 @@ function Trans({
   return useAsParent ? (0, import_react.createElement)(useAsParent, additionalProps, content) : content;
 }
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/context.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/context.js
 var import_react2 = __toESM(require_react(), 1);
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/initReactI18next.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/initReactI18next.js
 var initReactI18next = {
   type: "3rdParty",
   init(instance) {
@@ -883,7 +883,7 @@ var initReactI18next = {
   }
 };
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/context.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/context.js
 var I18nContext = (0, import_react2.createContext)();
 var ReportNamespaces = class {
   constructor() {
@@ -928,7 +928,7 @@ var getInitialProps = () => {
   return ret;
 };
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/Trans.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/Trans.js
 function Trans2({
   children,
   count,
@@ -970,13 +970,13 @@ function Trans2({
   });
 }
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/IcuTrans.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/IcuTrans.js
 var import_react6 = __toESM(require_react(), 1);
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/IcuTransWithoutContext.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/IcuTransWithoutContext.js
 var import_react5 = __toESM(require_react(), 1);
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/IcuTransUtils/TranslationParserError.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/IcuTransUtils/TranslationParserError.js
 var TranslationParserError = class _TranslationParserError extends Error {
   constructor(message, position, translationString) {
     super(message);
@@ -989,7 +989,7 @@ var TranslationParserError = class _TranslationParserError extends Error {
   }
 };
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/IcuTransUtils/htmlEntityDecoder.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/IcuTransUtils/htmlEntityDecoder.js
 var commonEntities = {
   "&nbsp;": " ",
   "&amp;": "&",
@@ -1207,7 +1207,7 @@ var decodeHtmlEntities = (text) => text.replace(entityPattern, (match, decimal, 
   return Object.prototype.hasOwnProperty.call(commonEntities, match) ? commonEntities[match] : match;
 });
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/IcuTransUtils/tokenizer.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/IcuTransUtils/tokenizer.js
 var tokenize = (translation) => {
   const tokens = [];
   let position = 0;
@@ -1260,7 +1260,7 @@ var tokenize = (translation) => {
   return tokens;
 };
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/IcuTransUtils/renderTranslation.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/IcuTransUtils/renderTranslation.js
 var import_react4 = __toESM(require_react(), 1);
 var renderDeclarationNode = (declaration, children, childDeclarations) => {
   const {
@@ -1366,7 +1366,7 @@ var renderTranslation = (translation, declarations = []) => {
   return result;
 };
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/IcuTransWithoutContext.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/IcuTransWithoutContext.js
 function IcuTransWithoutContext({
   i18nKey,
   defaultTranslation,
@@ -1409,7 +1409,7 @@ function IcuTransWithoutContext({
 }
 IcuTransWithoutContext.displayName = "IcuTransWithoutContext";
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/IcuTrans.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/IcuTrans.js
 function IcuTrans({
   i18nKey,
   defaultTranslation,
@@ -1438,7 +1438,7 @@ function IcuTrans({
 }
 IcuTrans.displayName = "IcuTrans";
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/useTranslation.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/useTranslation.js
 var import_react7 = __toESM(require_react(), 1);
 var import_shim = __toESM(require_shim(), 1);
 var notReadyT = (k, optsOrDefaultValue) => {
@@ -1632,7 +1632,7 @@ var useTranslation = (ns, props = {}) => {
   return ret;
 };
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/withTranslation.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/withTranslation.js
 var import_react8 = __toESM(require_react(), 1);
 var withTranslation = (ns, options = {}) => function Extend(WrappedComponent) {
   function I18nextWithTranslation({
@@ -1664,7 +1664,7 @@ var withTranslation = (ns, options = {}) => function Extend(WrappedComponent) {
   return options.withRef ? (0, import_react8.forwardRef)(forwardRef) : I18nextWithTranslation;
 };
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/Translation.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/Translation.js
 var Translation = ({
   ns,
   children,
@@ -1677,7 +1677,7 @@ var Translation = ({
   }, ready);
 };
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/I18nextProvider.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/I18nextProvider.js
 var import_react9 = __toESM(require_react(), 1);
 function I18nextProvider({
   i18n,
@@ -1693,10 +1693,10 @@ function I18nextProvider({
   }, children);
 }
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/withSSR.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/withSSR.js
 var import_react11 = __toESM(require_react(), 1);
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/useSSR.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/useSSR.js
 var import_react10 = __toESM(require_react(), 1);
 var useSSR = (initialI18nStore, initialLanguage, props = {}) => {
   var _a, _b;
@@ -1733,7 +1733,7 @@ var useSSR = (initialI18nStore, initialLanguage, props = {}) => {
   }
 };
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/withSSR.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/withSSR.js
 var withSSR = () => function Extend(WrappedComponent) {
   function I18nextWithSSR({
     initialI18nStore,
@@ -1751,7 +1751,7 @@ var withSSR = () => function Extend(WrappedComponent) {
   return I18nextWithSSR;
 };
 
-// ../node_modules/.pnpm/react-i18next@17.1.9_i18next@26.5.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-i18next/dist/es/index.js
+// ../node_modules/.pnpm/react-i18next@17.1.9_i18nex_a53ffb336d1402784852de689b5ba62a/node_modules/react-i18next/dist/es/index.js
 var date = () => "";
 var time = () => "";
 var number = () => "";

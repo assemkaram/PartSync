@@ -102,7 +102,6 @@ export async function diagnoseBuild({ items = {}, useCase = 'gaming', budget = 0
         try {
             const result = await geminiClient.structured({
                 tier: 'quality',
-                model: 'quality',
                 systemInstruction: buildDoctorPrompt({ score, compatibility, upgrades }),
                 contents: [{ role: 'user', parts: [{ text: 'Diagnose this build.' }] }],
                 responseSchema: BUILD_DOCTOR_SCHEMA,

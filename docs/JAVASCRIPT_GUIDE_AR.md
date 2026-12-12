@@ -1,75 +1,75 @@
 <!-- TEAM P03 | STEP P03-068 | Review this file, then remove this marker only. -->
 
-# partsync — دليل JavaScript وبدء التطوير
+# partsync — JavaScript and getting started
 
-المشروع مكتوب بـ **JavaScript وJSX** ويستخدم ES Modules. لا توجد ملفات `.ts` أو `.tsx`، ولا توجد خطوة `tsc` ضمن أوامر البناء.
+The project is written in **JavaScript and JSX** and uses ES Modules. There are no `.ts` or `.tsx` files, and no `tsc` step in the build commands.
 
-## هيكل المشروع
+## Project structure
 
-| المسار                   | المسؤولية                                                 |
-| ------------------------ | --------------------------------------------------------- |
-| `client/src/pages/`      | صفحات React ومسارات العرض                                 |
-| `client/src/components/` | مكونات الواجهة: layout وshared وui وdomain وretail وscene |
-| `client/src/hooks/`      | Hooks الخاصة بالواجهة والبيانات                           |
-| `client/src/services/`   | خدمات AI وSupabase والبحث والمتاجر والحفظ                 |
-| `client/src/lib/`        | قواعد التوافق والأسعار والحسابات والأدوات المشتركة        |
-| `client/src/store/`      | حالة التجميعة وإعدادات الواجهة                            |
-| `client/src/i18n/`       | ملفات اللغة العربية والإنجليزية                           |
-| `client/public/`         | الصور وملفات البيانات الثابتة ولقطات المتاجر              |
-| `server/api/`            | مسارات تسجيل الحسابات والـ AI                             |
-| `server/lib/`            | منطق الخادم المشترك، ومنه وكيل Gemini                     |
-| `server/supabase/`       | SQL migrations وSupabase Edge Functions                   |
-| `server/scripts/`        | أدوات الفحص والصيانة وتحديث بيانات المتاجر                |
-| `server/test/`           | اختبارات خادم Node                                        |
-| `docs/`                  | التوثيق الحالي وأرشيف المستندات السابقة                   |
-| `team/`                  | خريطة ملكية الملفات وخطة الأفراد الخمسة                   |
+| Path                     | Responsibility                                                     |
+| ------------------------ | ------------------------------------------------------------------ |
+| `client/src/pages/`      | React pages and the view routes                                    |
+| `client/src/components/` | UI components: layout, shared, ui, domain, retail and scene        |
+| `client/src/hooks/`      | Hooks for UI state and data                                        |
+| `client/src/services/`   | AI, Supabase, search, retailer and persistence services            |
+| `client/src/lib/`        | Compatibility rules, pricing, calculations and shared helpers      |
+| `client/src/store/`      | Build state and UI settings                                        |
+| `client/src/i18n/`       | Arabic and English translation files                               |
+| `client/public/`         | Images, static data files and retailer snapshots                   |
+| `server/api/`            | Account and AI API routes                                          |
+| `server/lib/`            | Shared server logic, including the Gemini proxy                    |
+| `server/supabase/`       | SQL migrations and Supabase Edge Functions                         |
+| `server/scripts/`        | Checks, maintenance tools and retailer data updates                |
+| `server/test/`           | Node server tests                                                  |
+| `docs/`                  | Current documentation and the archive of earlier documents         |
+| `team/`                  | File ownership map and the five-person split                       |
 
-## المتطلبات والتثبيت
+## Requirements and install
 
-- Node.js 22 أو أحدث.
-- pnpm متوافق مع `pnpm-lock.yaml`.
+- Node.js 22 or newer.
+- pnpm, matching `pnpm-lock.yaml`.
 
-من جذر المستودع:
+From the repository root:
 
 ```bash
 pnpm install --frozen-lockfile
 ```
 
-## إعداد ملفات البيئة
+## Environment files
 
-أنشئ ملفين محليين من القوالب ولا ترفع الملفين الناتجين إلى Git:
+Create two local files from the templates and never commit the resulting files:
 
 ```powershell
 Copy-Item client/.env.example client/.env.local
 Copy-Item server/.env.example server/.env
 ```
 
-- `client/.env.local`: متغيرات `VITE_*` العامة فقط. أي قيمة فيها يمكن أن تظهر في ملفات المتصفح.
-- `server/.env`: أسرار Supabase وGemini وإعدادات خادم Node. لا تنسخ هذا الملف إلى `client/`.
-- لا تضع `SUPABASE_SECRET_KEY` أو مفاتيح Gemini داخل أي متغير يبدأ بـ `VITE_`.
+- `client/.env.local`: public `VITE_*` variables only. Any value in it can appear in browser bundles.
+- `server/.env`: Supabase and Gemini secrets plus the Node server settings. Never copy this file into `client/`.
+- Never put `SUPABASE_SECRET_KEY` or a Gemini key inside a variable that starts with `VITE_`.
 
-## التشغيل
+## Running the app
 
-تشغيل الواجهة والخادم معًا من الجذر:
+Run the client and the server together from the root:
 
 ```bash
 pnpm dev
 ```
 
-التشغيل المستقل:
+Run them separately:
 
 ```bash
 pnpm dev:client
 pnpm dev:server
 ```
 
-العناوين الافتراضية:
+Default addresses:
 
 - Client: `http://localhost:5173`
-- API Server: `http://localhost:3001`
-- فحص الخادم: `http://localhost:3001/api/health`
+- API server: `http://localhost:3001`
+- Server health check: `http://localhost:3001/api/health`
 
-## أهم أوامر الجودة
+## Main quality commands
 
 ```bash
 pnpm lint
@@ -80,7 +80,7 @@ pnpm audit:prices
 pnpm audit:all
 ```
 
-فحوص JavaScript المباشرة التي لا تحتاج إلى تثبيت حزم الواجهة يمكن تشغيلها بـ Node، مثل:
+Plain JavaScript checks that do not need the client dependencies installed can run under Node, for example:
 
 ```bash
 node server/scripts/verify-ai-function.mjs
@@ -89,16 +89,16 @@ node server/scripts/verify-catalogue-categories.mjs
 node server/scripts/verify-price-integrity.mjs
 ```
 
-## قواعد كتابة الكود
+## Code conventions
 
-1. استخدم `.js` للمنطق والخدمات و`.jsx` لمكونات React.
-2. استخدم `import` و`export` بدل CommonJS داخل تطبيق العميل والخادم.
-3. لا تنسخ منطق الأسعار أو التوافق إلى صفحات متعددة؛ استخدم الدوال المشتركة داخل `client/src/lib/`.
-4. لا تتصل الواجهة مباشرة بمفاتيح Gemini أو بمفتاح Supabase Service Role؛ تمر طلبات الخادم عبر `/api/*`.
-5. أضف أي نص واجهة جديد إلى ملفي الترجمة العربي والإنجليزي.
-6. أضف اختبارات عند تعديل حسابات الأسعار أو التوافق أو عقود API.
-7. لا تحذف تعليقات الأمان أو الشرح. علامات `TEAM Pxx | STEP Pxx-nnn` مؤقتة للتنسيق، وتحذف فقط عند إتمام مراجعة الملف بحسب `team/FILE_OWNERSHIP.csv`.
+1. Use `.js` for logic and services and `.jsx` for React components.
+2. Use `import` and `export` rather than CommonJS inside the client and the server app.
+3. Never copy pricing or compatibility logic into several pages; use the shared functions in `client/src/lib/`.
+4. The client never talks to Gemini or to the Supabase service-role key directly; server requests go through `/api/*`.
+5. Add every new interface string to both the Arabic and the English translation files.
+6. Add tests when you change price calculations, compatibility or an API contract.
+7. Never delete security or explanatory comments. The `TEAM Pxx | STEP Pxx-nnn` markers are temporary coordination markers and are removed only when the file's review is complete according to `team/FILE_OWNERSHIP.csv`.
 
-## العمل ضمن فريق من خمسة أفراد
+## Working in a team of five
 
-راجع `team/TEAM_SPLIT_AR.md` لمعرفة مالك كل ملف، ثم استخدم ملف `.sparse-checkout.person-0N` للحصول على نطاق العمل المخصص. ملفات `.gitignore.person-0N` مساعدة لاستبعاد الملفات المحلية غير المتتبعة فقط؛ لا تمنح صلاحيات وصول ولا تخفي الملفات المتتبعة بالفعل.
+See `team/TEAM_SPLIT_AR.md` for the owner of each file, then use the matching `.sparse-checkout.person-0N` file to get the scope assigned to you. The `.gitignore.person-0N` files only help exclude local untracked files; they grant no permissions and hide no tracked files.

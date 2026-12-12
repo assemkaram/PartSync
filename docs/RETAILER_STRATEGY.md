@@ -1,49 +1,49 @@
 <!-- TEAM P02 | STEP P02-021 | Review this file, then remove this marker only. -->
 
-# partsync — استراتيجية المتاجر والأسعار
+# partsync — retailer and pricing strategy
 
-هذا المستند يشرح مصادر بيانات المتاجر وتدفق تحديثها. الأعداد أدناه محسوبة من ملفات JSON المرفقة في المستودع، وليست استعلامًا لحظيًا من مواقع المتاجر.
+This document describes where retailer data comes from and how it is refreshed. The counts below are computed from the JSON files committed to the repository, not from a live query against the stores.
 
-## 1. ملفات البيانات الموجودة
+## 1. Data files
 
-| المتجر         | عدد الصفوف | المصدر                                      |
-| -------------- | ---------: | ------------------------------------------- |
-| Elbadr         |      1,775 | `client/public/data/retailer_snapshot.json` |
-| Elnekhely      |        725 | `client/public/data/retailer_snapshot.json` |
-| Alfrensia      |        218 | `client/public/data/retailer_snapshot.json` |
-| Sigma Computer |        247 | `client/public/data/sigma_products.json`    |
-| **الإجمالي**   |  **2,965** | اللقطتان معًا                               |
+| Retailer       | Rows | Source                                      |
+| -------------- | ---: | ------------------------------------------- |
+| Elbadr         | 2,044 | `client/public/data/retailer_snapshot.json` |
+| Elnekhely      |   774 | `client/public/data/retailer_snapshot.json` |
+| Alfrensia      | 4,459 | `client/public/data/retailer_snapshot.json` |
+| Sigma Computer |   247 | `client/public/data/sigma_products.json`    |
+| **Total**      | **7,524** | both snapshots                        |
 
-ملفا اللقطة يسجلان وقت التقاط في **3 نوفمبر 2026**. لذلك فهما fallback data وليسا أسعارًا لحظية. يجب إظهار حداثة السعر وحالة المخزون، وعدم الاعتماد على السعر القديم كعرض شراء مؤكد.
+Both snapshot files carry the **12 December 2026** capture, and they are fallback data rather than live prices. They are rebuilt every two days by `server/scripts/snapshot-retailers.mjs` (scheduled on GitHub Actions in `.github/workflows/retailer-prices.yml`), and every run writes a new `capturedAt`. A snapshot older than 48 hours is shown with a price-age warning, and an old price is never treated as a confirmed purchase offer.
 
-| الفئة       | الصفوف في اللقطتين |
-| ----------- | -----------------: |
-| CPU         |                262 |
-| GPU         |                544 |
-| Motherboard |                580 |
-| RAM         |                264 |
-| Storage     |                210 |
-| PSU         |                263 |
-| Case        |                415 |
-| Cooling     |                427 |
+| Category    | Rows in both snapshots |
+| ----------- | ---------------------: |
+| CPU         |                    427 |
+| GPU         |                    778 |
+| Motherboard |                  1,160 |
+| RAM         |                    578 |
+| Storage     |                  1,036 |
+| PSU         |                    567 |
+| Case        |                  1,449 |
+| Cooling     |                  1,282 |
 
-## 2. مسار مزامنة المتاجر
+## 2. Retailer sync path
 
-تتم المزامنة من خلال Supabase Edge Function:
+The sync runs as a Supabase Edge Function:
 
-- نقطة التنفيذ: `server/supabase/functions/retailer-sync/index.js`.
-- إعدادات المتاجر والمحللات: `server/supabase/functions/retailer-sync/parsers.js`.
-- البيانات الناتجة: جدول `retailer_products`.
-- سجلات كل محاولة: جدول `retailer_sync_runs`.
-- الجدولة: إعدادات pg_cron في `server/supabase/migrations/009_retailer_cron.sql`.
+- Entry point: `server/supabase/functions/retailer-sync/index.js`.
+- Retailer settings and parsers: `server/supabase/functions/retailer-sync/parsers.js`.
+- Output data: the `retailer_products` table.
+- One log row per attempt: the `retailer_sync_runs` table.
+- Schedule: pg_cron settings in `server/supabase/migrations/009_retailer_cron.sql`.
 
-تلتزم الوظيفة بطلبات متتابعة وفواصل زمنية وحدود للصفحات والوقت. المنتج الذي لا يمكن ربطه بمنتج الكتالوج يظل في بيانات المتجر الخام، لكنه لا يُعامل كأفضل عرض مؤكد حتى يحقق شروط المطابقة.
+The function uses sequential requests with delays and page/time limits. A listing that cannot be matched to a catalogue component stays in the raw retailer data, but it is not treated as a confirmed best offer until it passes the matching rules.
 
-## 3. طريقة تحليل صفحات المتاجر
+## 3. How store pages are parsed
 
-المحللات مكتوبة بـ JavaScript في `parsers.js`. تستخدم قواعد محددة على بنية صفحات المتاجر وتُرجع بيانات منتجات قابلة للاختبار. عند تغيّر قالب المتجر، يجب أن يفشل المحلل بشكل محافظ أو يعيد عددًا أقل من المنتجات بدل تخمين بيانات غير صحيحة.
+The parsers are plain JavaScript in `parsers.js`. They use rules tied to each store's page structure and return product data that can be tested. When a store changes its template, a parser must fail conservatively or return fewer products instead of guessing wrong data.
 
-تتضمن اختبارات المحللات حالات تصنيف الفئات، وتجميع SKU، والأسعار الوهمية، والتوافر المستخرج من Schema.org:
+Parser tests cover category classification, SKU grouping, placeholder prices and stock read from Schema.org:
 
 ```bash
 pnpm --dir client test
@@ -54,9 +54,9 @@ node server/scripts/verify-retailer-stock-freshness.mjs
 
 ## 4. Sigma Computer
 
-لـ Sigma مسار منفصل يعتمد على متصفح آلي؛ العامل موجود في `server/scripts/sigma_worker.py` ويكتب `client/public/data/sigma_products.json`. التطبيق يقرأ الـ feed من `client/src/services/retailers/sigmaFeed.js`، ويستخدم `sigmaSnapshot.js` كبيانات بدء احتياطية.
+Sigma has its own browser-driven path: the worker in `server/scripts/sigma_worker.py` writes `client/public/data/sigma_products.json`. The app reads the feed through `client/src/services/retailers/sigmaFeed.js` and uses `sigmaSnapshot.js` as fallback data.
 
-تشغيل العامل يحتاج Python وPlaywright وChromium:
+Running the worker needs Python, Playwright and Chromium:
 
 ```bash
 pip install playwright
@@ -64,26 +64,26 @@ python -m playwright install chromium
 python server/scripts/sigma_worker.py
 ```
 
-لا تُعدّل ملف feed يدويًا لتوليد أسعار. عند فشل الجمع، يجب تسجيل حالة الفشل بدل اختراع صفوف أو أسعار.
+Never edit the feed file by hand to produce prices. When a capture fails, record the failure instead of inventing rows or prices.
 
-## 5. مطابقة المنتجات وتجميع العروض
+## 5. Matching products and grouping offers
 
-تُستخدم قواعد مختلفة لسؤالين مختلفين:
+Two different questions use two different rule sets:
 
-1. هل عرض متجر معين يطابق عنصرًا في كتالوج المكونات؟ تتم المطابقة داخل وظيفة `retailer-sync` مع الاحتفاظ بمعرّف المنتج والثقة.
-2. هل عرضان من متجرين مختلفين يمثلان SKU نفسه؟ يستخدم العميل `client/src/lib/skuGrouping.js` لتكوين مجموعات المقارنة.
+1. Does a store listing match a component in the catalogue? Matching runs inside the `retailer-sync` function and keeps the component id and the confidence.
+2. Do two listings from different stores represent the same SKU? The client uses `client/src/lib/skuGrouping.js` to build comparison groups.
 
-لا تدمج عرضين من المتجر نفسه في صف واحد لمجرد تشابه الاسم؛ قد يكونان إصدارين أو SKU مختلفين.
+Never merge two listings from the same store into one row just because the names look alike: they may be different revisions or different SKUs.
 
-## 6. قواعد السعر والمخزون
+## 6. Price and stock rules
 
-- السعر المقبول لتجميعة PC يجب أن يكون صالحًا وبعملة EGP، وألا يكون قيمة placeholder.
-- لا يُعامل المخزون المجهول على أنه متوفر أو غير متوفر.
-- العرض القديم لا يتقدم تلقائيًا على عرض حديث لمجرد أن رقمه أقل.
-- إذا كان سعر قطعة غير صالح أو مفقودًا، لا تُظهر الواجهة مجموعًا جزئيًا على أنه إجمالي كامل.
-- اللقطات المحلية تساعد على عرض بيانات احتياطية؛ التحقق من السعر الحالي يكون من بيانات حديثة موثوقة.
+- A price accepted for a PC build must be valid, in EGP, and not a placeholder value.
+- Unknown stock is never treated as in stock or out of stock.
+- An old offer never outranks a fresh one just because its number is lower.
+- When a part's price is invalid or missing, the UI never shows a partial sum as a complete total.
+- Local snapshots are for fallback display; current prices are verified against fresh, trusted data.
 
-المنطق المشترك موجود في `client/src/lib/buildTotals.js` و`offerRanking.js` و`stockFreshness.js`. شغّل فحص سلامة السعر بعد أي تعديل:
+The shared logic lives in `client/src/lib/buildTotals.js`, `offerRanking.js` and `stockFreshness.js`. Run the price checks after any change:
 
 ```bash
 node server/scripts/verify-price-integrity.mjs

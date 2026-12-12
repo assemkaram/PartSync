@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ArrowRight, RefreshCw, Save, Sparkles, Zap } from 'lucide-react';
@@ -20,6 +20,7 @@ import { calculateBuildTotals } from '@/lib/buildTotals';
 import { calculateBuildScore } from '@/lib/scoring/buildScore';
 import { evaluateCompatibility } from '@/lib/compatibility/engine';
 import { estimatePerformanceFromParts } from '@/lib/performance/estimator';
+import { parseBuildConstraints, unmetConstraints } from '@/lib/buildConstraints';
 import { formatWatts } from '@/lib/utils';
 import { useComponents } from '@/hooks/useComponents';
 import { useCompatibilityRules } from '@/hooks/useCatalogue';
@@ -42,6 +43,17 @@ export default function SmartBuilder() {
     const [saving, setSaving] = useState(false);
     const [narration, setNarration] = useState('');
     const [error, setError] = useState('');
+    // Seconds spent so far: a spinner with no number reads as a hang.
+    const [elapsed, setElapsed] = useState(0);
+    useEffect(() => {
+        if (!busy) {
+            setElapsed(0);
+            return undefined;
+        }
+        const startedAt = Date.now();
+        const timer = setInterval(() => setElapsed(Math.round((Date.now() - startedAt) / 1000)), 1000);
+        return () => clearInterval(timer);
+    }, [busy]);
 
     const selection = useMemo(() => {
         if (!result)
@@ -83,6 +95,12 @@ export default function SmartBuilder() {
         [selection, request],
     );
 
+    // Anything the notes asked for that the build could not deliver, shown on
+    // the result instead of being silently dropped.
+    const constraintNotes = useMemo(
+        () => (result ? unmetConstraints(parseBuildConstraints(request?.notes, catalogue), selection, catalogue) : []),
+        [result, request, catalogue, selection],
+    );
     const priceIncomplete = Boolean(result) && (totals.itemCount !== components.length || !totals.priceComplete);
     const hasErrors = compatibility.errors.length > 0;
 
@@ -129,7 +147,8 @@ export default function SmartBuilder() {
         setSaving(true);
         try {
             await saveBuild({
-                name: result?.name ?? '',
+                // A generated build is often unnamed; save the localised default.
+                name: (result?.name ?? '').trim() || t('builder.untitled'),
                 items: selection,
                 quantities,
                 useCase: request?.useCase ?? 'gaming',
@@ -138,8 +157,11 @@ export default function SmartBuilder() {
             });
             toast.success(t('smartBuilder.saved'));
         }
-        catch {
-            toast.error(t('smartBuilder.saveFailed'));
+        catch (failure) {
+            // Show the reason under the toast; a bare "could not save" is a dead end.
+            toast.error(t('smartBuilder.saveFailed'), {
+                description: failure?.message ? String(failure.message).slice(0, 200) : undefined,
+            });
         }
         finally {
             setSaving(false);
@@ -172,10 +194,14 @@ export default function SmartBuilder() {
                     {busy || narration || error ? (
                         <AIThinkingPanel
                             narration={narration}
-                            steps={busy ? [{ name: 'generate', summary: t('smartBuilder.generating'), done: false }] : []}
+                            steps={busy ? [{ name: 'generate', summary: t('smartBuilder.working', { seconds: elapsed }), done: false }] : []}
                             phase={error ? 'error' : busy ? 'thinking' : 'complete'}
                             error={error}
                         />
+                    ) : null}
+
+                    {busy ? (
+                        <p className="-mt-3 text-xs text-muted-foreground">{t('smartBuilder.workingHint')}</p>
                     ) : null}
 
                     {result ? (
@@ -201,6 +227,17 @@ export default function SmartBuilder() {
                                 </div>
                                 <BuildScoreRing score={priceIncomplete ? null : score.total} size={76} strokeWidth={5} label={t('builder.buildScore.label')} />
                             </div>
+
+                            {constraintNotes.length > 0 ? (
+                                <div className="mt-4 rounded-lg border border-warning/30 bg-warning/5 px-3 py-2">
+                                    <p className="text-[10px] uppercase tracking-[0.16em] text-warning">{t('smartBuilder.constraintNotes')}</p>
+                                    {constraintNotes.map((note) => (
+                                        <p key={`${note.code}-${JSON.stringify(note.params)}`} className="mt-1 text-xs text-muted-foreground">
+                                            {t(`smartBuilder.notes.${note.code}`, note.params)}
+                                        </p>
+                                    ))}
+                                </div>
+                            ) : null}
 
                             <div className="mt-5 space-y-2">
                                 {components.map((component) => (

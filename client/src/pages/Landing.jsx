@@ -296,7 +296,7 @@ export default function Landing() {
             {['landing.trust1', 'landing.trust2', 'landing.trust3', 'landing.trust4'].map((key) => (
               <span key={key} className="flex items-center gap-1.5">
                 <Check className="size-3.5 text-success" />
-                {t(key)}
+                {t(key, { count: catalogue.length })}
               </span>
             ))}
           </div>
@@ -344,7 +344,7 @@ export default function Landing() {
                 <span className="relative grid size-10 place-items-center rounded-lg border border-primary/20 bg-primary/10 text-primary-glow">
                   <feature.icon className="size-5" />
                 </span>
-                <h3 className="relative mt-5 text-sm font-semibold">{t(feature.titleKey)}</h3>
+                <h3 className="relative mt-5 text-sm font-semibold">{t(feature.titleKey, { count: catalogue.length })}</h3>
                 <p className="relative mt-2 text-sm leading-relaxed text-muted-foreground">
                   {t(feature.bodyKey)}
                 </p>

@@ -7,8 +7,13 @@
  */
 export const MODEL_ROUTES = {
     chat: ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3.6-flash'],
-    quality: ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.5-flash-lite'],
+    quality: ['gemini-3.5-flash-lite', 'gemini-3.6-flash', 'gemini-3.8-flash'],
 };
+
+/** Tier names are routing keys, never model ids. */
+export function isTier(value) {
+    return typeof value === 'string' && Object.prototype.hasOwnProperty.call(MODEL_ROUTES, value);
+}
 
 const MODEL_CACHE_KEY = 'nexus:ai:model:v5';
 

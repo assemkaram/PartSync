@@ -1,6 +1,9 @@
+import { isEligibleForBuild } from '@/lib/categoryRules';
 import { calculateBuildTotals } from '@/lib/buildTotals';
 import { fallbackBuild } from '@/lib/scoring/fallbackBuild';
+import { parseBuildConstraints, unmetConstraints } from '@/lib/buildConstraints';
 import { BUILD_ORDER, ESSENTIAL_CATEGORIES } from '@/lib/navigation';
+import { evaluateCompatibility } from '@/lib/compatibility/engine';
 import { geminiClient } from './ai/client';
 import { createToolExecutor } from './aiTools';
 import {
@@ -85,13 +88,17 @@ function normaliseSelection(payload, executor) {
                 continue;
             if (component.stockStatus === 'out_of_stock')
                 continue;
+            // A fan tray cannot fill a slot, however cheap the model found it.
+            if (!isEligibleForBuild(component))
+                continue;
             selection[component.category] = component;
         }
         return selection;
     }
     for (const [category, id] of Object.entries(payload ?? {})) {
         const component = executor.getComponent(id);
-        if (component && component.category === category && component.stockStatus !== 'out_of_stock')
+        if (component && component.category === category && component.stockStatus !== 'out_of_stock'
+            && isEligibleForBuild(component))
             selection[category] = component;
     }
     return selection;
@@ -122,12 +129,11 @@ function buildResult(result, meta = {}) {
 }
 
 async function selectBuildFromSnapshot(req, executor, attempt) {
-    const snapshot = await executor.getFinalisationSnapshot(req.budget, 10);
+    const snapshot = await executor.getFinalisationSnapshot(req.budget);
     const catalogueText = JSON.stringify(snapshot);
     const prompt = buildRecoveryPrompt(req, catalogueText);
     const base = {
         tier: 'quality',
-        model: 'quality',
         systemInstruction: buildSystemPrompt(),
         contents: [{ role: 'user', parts: [{ text: prompt }] }],
         maxOutputTokens: MAX_OUTPUT_TOKENS,
@@ -152,7 +158,11 @@ async function selectBuildFromSnapshot(req, executor, attempt) {
 }
 
 async function runToolLoop(request, executor, options, toolBreakdown) {
-    const contents = [{ role: 'user', parts: [{ text: buildUserPrompt(request) }] }];
+    // The first prompt carries the budget-banded shortlist; the tools go beyond
+    // it rather than discover it.
+    const shortlist = await executor.firstPromptShortlist();
+    const shortlistText = JSON.stringify(shortlist);
+    const contents = [{ role: 'user', parts: [{ text: buildUserPrompt(request, shortlistText) }] }];
     if (request.refinement)
         appendUserText(contents, request.refinement);
 
@@ -160,17 +170,16 @@ async function runToolLoop(request, executor, options, toolBreakdown) {
     for (let round = 0; round < MAX_TOOL_ROUNDS; round += 1) {
         const result = await geminiClient.generate({
             tier: 'quality',
-            model: 'quality',
             systemInstruction: buildSystemPrompt(),
             contents,
             tools: BUILD_TOOLS,
+            // Google answers 400 when allowedFunctionNames is sent with a mode
+            // other than ANY: the forced round restricts the set with ANY, the
+            // free rounds use AUTO and send no list.
             toolConfig: {
-                functionCallingConfig: {
-                    mode: 'AUTO',
-                    allowedFunctionNames: forceCatalogue
-                        ? ['list_components']
-                        : ['list_components', 'get_component_details', 'check_compatibility', 'get_build_score', 'suggest_alternatives', 'finalize_build'],
-                },
+                functionCallingConfig: forceCatalogue
+                    ? { mode: 'ANY', allowedFunctionNames: ['list_components'] }
+                    : { mode: 'AUTO' },
             },
             maxOutputTokens: MAX_OUTPUT_TOKENS,
             thinkingLevel: 'MEDIUM',
@@ -205,7 +214,7 @@ async function runToolLoop(request, executor, options, toolBreakdown) {
 }
 
 async function recoverWithForcedFinalisation(request, executor, options, issue) {
-    const snapshot = await executor.getFinalisationSnapshot(request.budget, 10);
+    const snapshot = await executor.getFinalisationSnapshot(request.budget);
     const catalogueText = JSON.stringify(snapshot);
     const prompt = [
         'FINALISATION RECOVERY OVERRIDE',
@@ -214,7 +223,6 @@ async function recoverWithForcedFinalisation(request, executor, options, issue) 
     ].join('\n');
     const result = await geminiClient.generate({
         tier: 'quality',
-        model: 'quality',
         systemInstruction: buildSystemPrompt(),
         contents: [{ role: 'user', parts: [{ text: prompt }] }],
         tools: BUILD_TOOLS,
@@ -235,12 +243,21 @@ async function recoverWithForcedFinalisation(request, executor, options, issue) 
 }
 
 /**
+ * Total time the AI path may take before the rule-based build is returned.
+ *
+ * Generous, because a correct build matters more than a fast one, but bounded:
+ * at the deadline the deterministic builder answers immediately, labelled as such.
+ */
+export const AI_BUDGET_MS = 180_000;
+
+/**
  * Generate a build.
  *
  * Order of attempts: complete structured selection → tool loop → previously
  * validated selection → forced finalisation → deterministic fallback. The user
  * always gets a valid build, and the response says which path produced it.
  */
+
 export async function generateBuild(request, options = {}) {
     const executor = createToolExecutor({
         catalogue: options.catalogue ?? null,
@@ -248,12 +265,22 @@ export async function generateBuild(request, options = {}) {
         build: options.build ?? null,
         budget: request.budget,
         useCase: request.useCase,
+        notes: request.notes ?? '',
     });
     const toolBreakdown = {};
     let recoveryIssue = '';
 
+    // One clock for every attempt: a slow first step must not leave the later
+    // ones with no time and no result.
+    const budgetSignal = AbortSignal.timeout(AI_BUDGET_MS);
+    const req = {
+        ...request,
+        signal: request.signal ? AbortSignal.any([request.signal, budgetSignal]) : budgetSignal,
+    };
+    const budgetSpent = () => (budgetSignal.aborted ? 'ai_budget_exceeded' : '');
+
     try {
-        const initialSelection = await selectBuildFromSnapshot(request, executor, 0);
+        const initialSelection = await selectBuildFromSnapshot(req, executor, 0);
         if (initialSelection && Object.keys(initialSelection.selection).length >= ESSENTIAL_CATEGORIES.length) {
             const finalized = await executor.finalizeBuild({
                 items: toItems(initialSelection.selection),
@@ -266,20 +293,20 @@ export async function generateBuild(request, options = {}) {
         }
     }
     catch (error) {
-        recoveryIssue = error.message;
-        if (TERMINAL_ERRORS.includes(error?.code))
-            return fallbackResult(request, options, executor, recoveryIssue, toolBreakdown);
+        recoveryIssue = budgetSpent() || error.message;
+        if (TERMINAL_ERRORS.includes(error?.code) || budgetSpent())
+            return fallbackResult(req, options, executor, recoveryIssue, toolBreakdown);
     }
 
     try {
-        const loopResult = await runToolLoop(request, executor, options, toolBreakdown);
+        const loopResult = await runToolLoop(req, executor, options, toolBreakdown);
         if (loopResult)
             return loopResult;
     }
     catch (error) {
-        recoveryIssue = error.message;
-        if (TERMINAL_ERRORS.includes(error?.code))
-            return fallbackResult(request, options, executor, recoveryIssue, toolBreakdown);
+        recoveryIssue = budgetSpent() || error.message;
+        if (TERMINAL_ERRORS.includes(error?.code) || budgetSpent())
+            return fallbackResult(req, options, executor, recoveryIssue, toolBreakdown);
     }
 
     const validated = executor.getValidatedSelections();
@@ -291,21 +318,42 @@ export async function generateBuild(request, options = {}) {
         );
     }
 
-    try {
-        const forced = await recoverWithForcedFinalisation(request, executor, options, recoveryIssue);
-        if (forced)
-            return forced;
-    }
-    catch (error) {
-        recoveryIssue = error.message;
+    if (!budgetSpent()) {
+        try {
+            const forced = await recoverWithForcedFinalisation(req, executor, options, recoveryIssue);
+            if (forced)
+                return forced;
+        }
+        catch (error) {
+            recoveryIssue = budgetSpent() || error.message;
+        }
     }
 
-    return fallbackResult(request, options, executor, recoveryIssue, toolBreakdown);
+    return fallbackResult(req, options, executor, budgetSpent() || recoveryIssue, toolBreakdown);
 }
 
 async function fallbackResult(request, options, executor, recoveryIssue, toolBreakdown) {
     const catalogue = options.catalogue ?? await executor.catalogue();
-    const fallback = fallbackBuild(request, catalogue);
+    let fallback = fallbackBuild(request, catalogue);
+    /**
+     * A stated requirement never wins over a machine that boots: if honouring the
+     * notes produced a build the rule engine rejects, it is rebuilt without them
+     * and the page shows what had to differ.
+     */
+    try {
+        const rules = options.rules ?? await executor.rules();
+        const byId = new Map(catalogue.map((component) => [component.id, component]));
+        const byCategory = Object.fromEntries((fallback.items ?? [])
+            .map((item) => [item.category, byId.get(item.componentId)])
+            .filter(([, component]) => Boolean(component)));
+        const check = evaluateCompatibility(byCategory, rules);
+        if (check.errors.length > 0 && request.notes) {
+            fallback = fallbackBuild({ ...request, notes: '' }, catalogue);
+        }
+    }
+    catch {
+        // A failed check must not lose the build the user is waiting for.
+    }
     const recovery = `recovery: ${recoveryIssue.slice(0, 220)}`.replace(/^recovery: /, '');
     return {
         ...fallback,

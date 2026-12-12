@@ -32,7 +32,8 @@ export default function Community() {
         retry: 1,
     });
 
-    const publicBuilds = buildsQuery.data ?? [];
+    // Only builds whose parts can be identified and priced are listed.
+    const publicBuilds = (buildsQuery.data ?? []).filter((build) => build.priceComplete !== false);
     const samples = useMemo(
         () => (publicBuilds.length === 0
             ? buildPrebuilts(catalogue, rules, i18n.language).filter((build) => isBuildable(build, catalogue))
@@ -112,7 +113,11 @@ export default function Community() {
                                 </div>
 
                                 <div className="flex items-center justify-between border-t border-border pt-3">
-                                    <PriceTag value={price} size="sm" animate={false} />
+                                    {build.priceComplete === false || price <= 0 ? (
+                                        <span className="text-xs text-muted-foreground">{t('search.priceUnavailable')}</span>
+                                    ) : (
+                                        <PriceTag value={price} size="sm" animate={false} />
+                                    )}
                                     {isPublic ? (
                                         <div className="flex items-center gap-1" aria-label={t('community.rate')}>
                                             {[1, 2, 3, 4, 5].map((value) => (

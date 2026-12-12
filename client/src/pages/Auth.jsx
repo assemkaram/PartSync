@@ -42,7 +42,11 @@ export default function Auth() {
             navigate(returnTo, { replace: true });
         }
         catch (failure) {
-            setError(failure?.message || t('auth.requestFailed'));
+            // Localised sentence for the server's code, else its own message.
+            const code = failure?.code;
+            const key = code ? `auth.errors.${code}` : '';
+            const localised = key && t(key) !== key ? t(key) : failure?.message;
+            setError(localised || t('auth.requestFailed'));
         }
         finally {
             setBusy(false);
@@ -100,7 +104,10 @@ export default function Auth() {
 
     return (
         <div className="container py-8 lg:py-10">
-            <PageHeader title={t('auth.title')} description={t('auth.body')} />
+            <PageHeader
+                title={mode === 'signin' ? t('auth.title') : t('auth.signUpTitle')}
+                description={mode === 'signin' ? t('auth.body') : t('auth.signUpBody')}
+            />
             <Card className="mx-auto mt-8 max-w-lg p-6">
                 <div className="flex items-center gap-2">
                     <span className="grid size-9 place-items-center rounded-lg border border-primary/25 bg-primary/10 text-primary-glow">

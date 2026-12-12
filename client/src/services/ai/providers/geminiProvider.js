@@ -1,17 +1,36 @@
 import { apiUrl } from '@/lib/apiBase';
 import { AIError } from '@/lib/aiError';
-import { modelsForTier } from '../models';
+import { isTier, modelsForTier } from '../models';
 import { toGeminiContents } from '../translate';
 import { parseGoogleApiError } from './googleError';
 
-/** A first token that takes longer than this is treated as a dead stream. */
-export const FIRST_TOKEN_TIMEOUT_MS = 8_000;
+/**
+ * A stream that has sent nothing for this long is treated as dead. It is a
+ * no-activity guard, reset by any chunk the stream sends (thinking parts
+ * included), because Gemini 3 models think before their first text token.
+ */
+export const FIRST_TOKEN_TIMEOUT_MS = 60_000;
 
 const TERMINAL_CODES = new Set(['rate_limited', 'unauthorized', 'not_configured', 'network', 'upstream_timeout', 'cancelled']);
 
 function endpointFor(model, stream) {
     const method = stream ? 'streamGenerateContent?alt=sse' : 'generateContent';
     return apiUrl(`/api/ai/v1beta/models/${model}:${method}`);
+}
+
+/**
+ * `allowedFunctionNames` is only valid when the mode is ANY: the API answers 400
+ * INVALID_ARGUMENT otherwise. The pair is stripped here so no call site can
+ * reintroduce it.
+ */
+function sanitiseToolConfig(toolConfig) {
+    const config = toolConfig?.functionCallingConfig;
+    if (!config || !Array.isArray(config.allowedFunctionNames))
+        return toolConfig;
+    if (String(config.mode ?? '').toUpperCase() === 'ANY')
+        return toolConfig;
+    const { allowedFunctionNames, ...rest } = config;
+    return { ...toolConfig, functionCallingConfig: rest };
 }
 
 /**
@@ -45,7 +64,7 @@ function buildRequestBody(req) {
     if (req.tools)
         body.tools = req.tools;
     if (req.toolConfig)
-        body.toolConfig = req.toolConfig;
+        body.toolConfig = sanitiseToolConfig(req.toolConfig);
     return body;
 }
 
@@ -138,7 +157,7 @@ async function readSse(response, onToken, signal) {
     let buffer = '';
     let text = '';
     const parts = [];
-    let sawToken = false;
+    let sawFrame = false;
 
     try {
         while (true) {
@@ -147,6 +166,8 @@ async function readSse(response, onToken, signal) {
             const { done, value } = await reader.read();
             if (done)
                 break;
+            // Any bytes from upstream prove the stream is alive.
+            clearTimeout(timer);
             buffer += decoder.decode(value, { stream: true });
             const frames = buffer.split(/\r?\n\r?\n/);
             buffer = frames.pop() ?? '';
@@ -165,9 +186,9 @@ async function readSse(response, onToken, signal) {
                         continue;
                     }
                     const chunk = extractParts(payload);
+                    sawFrame = true;
                     parts.push(...chunk.parts);
                     if (chunk.text) {
-                        sawToken = true;
                         clearTimeout(timer);
                         text += chunk.text;
                         onToken?.(chunk.text);
@@ -180,10 +201,25 @@ async function readSse(response, onToken, signal) {
         clearTimeout(timer);
     }
 
-    if (!sawToken)
+    /**
+     * A stream that delivered frames but no text is not a timeout: a tool round
+     * often answers with a pure functionCall. Only a stream with no frame at all
+     * is dead.
+     */
+    if (!sawFrame)
         throw new AIError('upstream_timeout', { code: 'upstream_timeout' });
 
     return { parts, text };
+}
+
+/**
+ * Which models this request may use, in order. A tier name passed as `model` is
+ * read as the tier: `quality` is a routing key, not a Gemini model.
+ */
+function modelsFor(req) {
+    if (req.model && !isTier(req.model))
+        return [req.model];
+    return modelsForTier(req.tier ?? (isTier(req.model) ? req.model : 'chat'));
 }
 
 async function generateContent(req) {
@@ -200,14 +236,47 @@ async function streamContent(req) {
 }
 
 /**
+ * A route-wide capacity spike clears in seconds, so a 503-only failure retries
+ * the route after a short pause. Quota, auth and cancellation are not retried.
+ */
+const CAPACITY_RETRY_DELAYS_MS = [500, 1_500];
+
+async function withCapacityRetry(run) {
+    let lastError = null;
+    for (let attempt = 0; attempt <= CAPACITY_RETRY_DELAYS_MS.length; attempt += 1) {
+        try {
+            return await run();
+        }
+        catch (error) {
+            if (error?.status !== 503)
+                throw error;
+            lastError = error;
+            const delay = CAPACITY_RETRY_DELAYS_MS[attempt];
+            if (delay === undefined)
+                break;
+            await new Promise((resolve) => setTimeout(resolve, delay));
+        }
+    }
+    throw lastError;
+}
+
+export function generate(req) {
+    return withCapacityRetry(() => generateOnce(req));
+}
+
+export function stream(req) {
+    return withCapacityRetry(() => streamOnce(req));
+}
+
+/**
  * Try the requested model, then the tier's fallback chain.
  *
  * Only a model-unavailable response (404/503 reported by the Google upstream)
  * rotates. Quota (429), auth, cancellation and network failures surface
  * immediately — retrying them burns the same quota or the user's time.
  */
-export async function generate(req) {
-    const models = req.model ? [req.model] : modelsForTier(req.tier ?? 'chat');
+async function generateOnce(req) {
+    const models = modelsFor(req);
     let lastError = null;
     for (const model of models) {
         try {
@@ -217,7 +286,10 @@ export async function generate(req) {
             lastError = error;
             if (TERMINAL_CODES.has(error?.code) || error?.status === 429)
                 throw error;
-            if (error?.code === 'model_unavailable' || error?.status === 404 || error?.status === 503)
+            // A 400 is the model refusing this request, and it is per model, so
+            // the next one in the route gets its turn.
+            if (error?.code === 'model_unavailable'
+                || [400, 404, 503].includes(error?.status))
                 continue;
             throw error;
         }
@@ -226,8 +298,8 @@ export async function generate(req) {
 }
 
 /** Streaming variant used by the advisor (real token-by-token output). */
-export async function stream(req) {
-    const models = req.model ? [req.model] : modelsForTier(req.tier ?? 'chat');
+async function streamOnce(req) {
+    const models = modelsFor(req);
     let lastError = null;
     for (const model of models) {
         try {
@@ -237,7 +309,10 @@ export async function stream(req) {
             lastError = error;
             if (TERMINAL_CODES.has(error?.code) || error?.status === 429)
                 throw error;
-            if (error?.code === 'model_unavailable' || error?.status === 404 || error?.status === 503)
+            // A 400 is the model refusing this request, and it is per model, so
+            // the next one in the route gets its turn.
+            if (error?.code === 'model_unavailable'
+                || [400, 404, 503].includes(error?.status))
                 continue;
             throw error;
         }

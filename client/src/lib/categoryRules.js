@@ -37,7 +37,7 @@ const PATH_RULES = [
      *
      * A chipset is a letter set plus three digits, with an optional board suffix.
      */
-    [/\b(?:x870|b850|x670|b650|a620|x570|b550|a520|z890|b860|h810|z790|b760|h770|h710|z690|b660|h610|wrx80|trx40|x399|b840)[a-z]{0,2}\b/i, 'motherboard'],
+    [/(?:^|\/)(?:x870|b850|x670|b650|a620|x570|b550|a520|z890|b860|h810|z790|b760|h770|h710|z690|b660|h610|wrx80|trx40|x399|b840)[a-z]{0,2}(?:\/|$)/i, 'motherboard'],
     [/(?:^|\/)ram(?:\/|$)|desktop[-_]?memory(?:\/|$)|(?:^|\/)memory(?:\/|$)/, 'ram'],
     [
         /(?:^|\/)storage(?:\/|$)|(?:^|\/)ssds?(?:\/|$)|(?:^|\/)hdd(?:\/|$)|hard[-_]?drives?(?:\/|$)|(?:^|\/)nvme(?:\/|$)/,
@@ -71,6 +71,10 @@ export function categoryFromUrl(url) {
     if (segments.length === 0)
         return '';
     /**
+     * A single segment is usually a product slug, not a collection: Elbadr
+     * publishes flat `/<product-name>` URLs. The path rules therefore match whole
+     * segments only — `/cpu` classifies, a slug that merely contains `b650` does not.
+     *
      * `/product-category/<collection>/` and `/category/<collection>` are
      * COLLECTION pages: the segment AFTER the marker is the category.
      *
@@ -141,14 +145,6 @@ export function categoryFromUrl(url) {
  * Anything it cannot name returns '' and the caller keeps the listing's page
  * category — a wrong guess is worse than an inherited truth.
  */
-/**
- * Case clearance vocabulary.
- *
- * A chassis is described by what fits IN it: "(AIR Up To 162mm)(VGA Up To
- * 450mm)" is cooler and card clearance. A graphics card never states the case it
- * needs, so these phrases identify a chassis even when the word "case" is absent
- * — measured on an Aerocool P500C listing that was filed as a GPU.
- */
 const CHASSIS_CLEARANCE = /\b(?:AIR|VGA|GPU|Cooler|Radiator)\s+Up\s+To\b/i;
 const TITLE_RULES = [
     [
@@ -156,18 +152,19 @@ const TITLE_RULES = [
         'case',
     ],
     /**
-     * COOLING BEFORE CHIPSETS.
+     * STORAGE BEFORE COOLING, COOLING BEFORE CHIPSETS.
      *
-     * A cooler model number can look exactly like a chipset: "ID-COOLING FROZN
-     * **A620** PRO" matched the AM5 `A620` rule and eight coolers were filed as
-     * motherboards. A product that names itself a cooler/fan/heatsink IS one, before
-     * any chipset pattern is considered.
+     * A drive sold with a heatsink says "heatsink" ("Sabrent Rocket 4 Plus 1TB
+     * NVMe SSD with Heatsink"), so a product that names itself a drive is storage
+     * whatever it is wrapped in. A cooler model number can look exactly like a
+     * chipset ("ID-COOLING FROZN A620 PRO"), so a product that names itself a
+     * cooler, fan or heatsink is one before any chipset pattern is considered.
      */
+    [/\b(nvme|ssd|solid state drive|hard drive|hdd)\b/i, 'storage'],
     [
         /\b(cpu )?(air |liquid )?cooler\b|\bheatsink\b|\bheatpipe\b|\bdual tower\b|\bsingle tower\b|\d+\s?mm (?:pwm |rgb |argb )?fan\b|\brgb fan\b|\bcase fan\b/i,
         'cooling',
     ],
-    [/\b(nvme|solid state drive|hard drive|hdd)\b/i, 'storage'],
     [/\b(graphics card|geforce (?:rtx|gtx)|radeon (?:rx|pro)|intel arc|arc a\d{3})\b/i, 'gpu'],
     [/\b(power supply|psu)\b|\b80 ?plus\b/i, 'psu'],
     [
@@ -194,6 +191,12 @@ function categoryFromTitleLike(text) {
     const name = (text ?? '').trim();
     if (!name)
         return '';
+    // A board is checked before the loose chassis rule below, but a title that
+    // also says "case"/"chassis" still wins: those words are never on a board.
+    if (ENCLOSURE.test(name))
+        return 'case';
+    if (/\b(?:mother|main)boards?\b/i.test(name) && !CASE_WORD.test(name))
+        return 'motherboard';
     // Case clearance vocabulary: "(AIR Up To 162mm)(VGA Up To 450mm)".
     if (CHASSIS_CLEARANCE.test(name))
         return 'case';
@@ -224,44 +227,156 @@ export function categoryFromTitle(title) {
  * Matched on multi-word phrases only ("mount" alone is a legitimate GPU mount
  * that ships WITH a case; "kit" alone appears in real cooler names).
  */
-const ACCESSORY = /\b(holder|anti-?bend(?:ing)?|bend(?:ing)? frame|contact frame|riser cable|support bracket|vertical (?:gpu )?(?:mount|holder|bracket)|mounting kit|thermal (?:pad|paste|grease)|cleaning kit|screwdriver|thumb screws?)\b/i;
+const ACCESSORY = /\b(holder|anti-?bend(?:ing)?|bend(?:ing)? frame|contact frame|riser cable|support bracket|vertical (?:gpu )?(?:mount|holder|bracket)|mounting kit|thermal (?:pad|paste|grease|compound|glue|adhesive)|cleaning kit|screwdriver|thumb screws?|flash drive|pen drive|usb (?:flash )?(?:drive|stick)|memory card|micro ?sd(?:hc|xc)?|sd ?(?:hc|xc) card|card reader)\b/i;
 /**
- * The category a listing belongs to: URL, then title, then whatever the scraper
- * recorded (the store's own page), then `fallback`.
+ * Enclosure vocabulary: a tempered-glass side panel, an HDD cage or an I/O panel
+ * belongs to a chassis and to nothing else, so these words decide the bucket
+ * before any component noun does. "Front panel" alone is deliberately absent:
+ * a motherboard lists a "Front Panel USB" header.
+ */
+const ENCLOSURE = /\btempered glass\b|\bhdd cage\b|\bi\/o panel\b|\bmasterbox\b|\bmesh front\b|\bside panel\b/i;
+
+/**
+ * Case vocabulary: a title that names a chassis is never a board, however many
+ * chipset-looking model numbers it carries.
+ */
+const CASE_WORD = /\b(cases?|chassis|mid[- ]?tower|full[- ]?tower|mini[- ]?tower)\b/i;
+/** Cooler vocabulary: "FROZN A620 PRO" is a heatsink, not an AM5 board. */
+const COOLER_WORD = /\b(cooler|heatsink|heatpipe|fan)\b/i;
+/** Chipset families that name a motherboard. */
+const CHIPSET = /\b(?:x870|b850|x670|b650|a620|x570|b550|a520|z890|b860|h810|z790|b760|h770|h710|z690|b660|h610|wrx80|trx40|x399|b840)[a-z]{0,2}\b/i;
+/**
+ * The category a listing belongs to: accessory drop, then the store's own path,
+ * then the product name, then whatever the scraper recorded (the store's page),
+ * then `fallback`.
  *
  * Returns '' for an accessory: the caller drops the row rather than filing it in
  * a bucket where a shopper would see a mounting bracket where a graphics card
  * should be.
+ *
+ * ── Order, and why it is this order ─────────────────────────────────────
+ * The store's PATH is checked before the product name, because a collection is
+ * the shop naming the category and a product name is marketing copy.
+ *
+ * A CHIPSET NAMES A BOARD — BUT NOT ALWAYS. "Antec B650 650W 80 Plus Bronze
+ * Certified Power Supply" contains `B650`, so the chipset rule filed a power
+ * supply as a motherboard; at EGP 1,350 it then became the cheapest "board" in
+ * the catalogue and every generated build put a PSU in the motherboard slot.
+ * A title that names a different kind of part therefore wins over the chipset,
+ * and only a title that names nothing else is read as a board.
  */
 export function resolveCategory(input) {
-    if (ACCESSORY.test(input.title ?? ''))
+    const title = input.title ?? '';
+    if (ACCESSORY.test(title))
         return '';
-    if (/\bmainboards?\b/i.test(input.title ?? '') &&
-        !/\b(cases?|chassis|mid[- ]?tower|full[- ]?tower)\b/i.test(input.title ?? '')) {
-        return 'motherboard';
-    }
-    /**
-     * CHIPSETS BEFORE CPUs (read time, mirrors the snapshot script).
-     *
-     * A board is named by the CPU it supports: "GIGABYTE Z890 AORUS Master Intel
-     * Core Ultra (Series 2) LGA 1851 Motherboard" — the CPU rule matched first and
-     * three boards were served as processors.
-     */
-    const chipsetTitle = input.title ?? '';
-    if (/\b(?:x870|b850|x670|b650|a620|x570|b550|a520|z890|b860|h810|z790|b760|h770|h710|z690|b660|h610|wrx80|trx40|x399|b840)[a-z]{0,2}\b/i.test(chipsetTitle) &&
-        !/\b(cases?|chassis|mid[- ]?tower|full[- ]?tower)\b/i.test(chipsetTitle) &&
-        // A cooler's model number is not a chipset: "FROZN A620 PRO" is a heatsink.
-        !/\b(cooler|heatsink|heatpipe|fan)\b/i.test(chipsetTitle)) {
+    // A chassis names its panels; nothing else does. Checked before the board
+    // mention so "motherboard support" on a case cannot file it as a board.
+    if (ENCLOSURE.test(title))
+        return 'case';
+    if (/\b(?:mother|main)boards?\b/i.test(title) && !CASE_WORD.test(title)) {
         return 'motherboard';
     }
     const fromUrl = categoryFromUrl(input.url);
     if (fromUrl)
         return fromUrl;
-    const fromTitle = categoryFromTitle(input.title ?? '');
+    const hasChipset = CHIPSET.test(title) && !CASE_WORD.test(title) && !COOLER_WORD.test(title);
+    if (hasChipset) {
+        // Anything the title names that is NOT a processor or memory beats the
+        // chipset: a power supply, a chassis, a cooler, a card, a drive.
+        const noun = categoryFromTitleLike(title);
+        if (noun && noun !== 'cpu' && noun !== 'ram')
+            return noun;
+        return 'motherboard';
+    }
+    const fromTitle = categoryFromTitle(title);
     if (fromTitle)
         return fromTitle;
     const stored = (input.stored ?? '').toLowerCase();
     if (stored)
         return stored;
     return input.fallback ?? '';
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Slot eligibility                                                          */
+/* -------------------------------------------------------------------------- */
+
+/**
+ * Can this catalogue row fill this build slot?
+ *
+ * The catalogue's buckets are broad on purpose: a retailer's "Cooling" aisle
+ * holds CPU coolers, case fans and fan trays, and its "Case" aisle holds chassis
+ * bundles. That is fine for search and wrong for a build. This is the one place
+ * that decides "is this really a cooler / a chassis", so the deterministic
+ * fallback and the AI selection cannot disagree.
+ */
+/** A tray, a single case fan or a fan kit is not a CPU cooler. */
+const NOT_A_COOLER = /fan tray|case fan|chassis fan|fans? for|pre-installed fan|replacement fan|fan kit|fan hub|\bcontroller\b|\brgb hub\b/i;
+
+/**
+ * Words that make a cooling listing an actual CPU cooler. Deliberately narrow:
+ * the brand "ID-COOLING" / "Cooler Master" is not evidence that a product is a
+ * cooler, and a fan that carries the brand and nothing else is not one either.
+ */
+const CPU_COOLER = /\bcpu cool|\bair cool|\bliquid cool|\bwater cool|\bheatsink\b|\bheat ?pipe\b|\baio\b|\bcooler\b(?!\s*master)/i;
+
+/** A cooling listing that is really a bare fan. */
+const BARE_FAN = /\bfans?\b/i;
+
+/** Chassis form factors: the words a case is actually sold under. */
+const CHASSIS = /\bchassis\b|\b(?:mid|full|super|mini)[- ]?tower\b|\btower case\b|\b(?:pc|computer|gaming) case\b/i;
+
+/** A single fan or a fan tray is never a chassis. */
+const FAN_PRODUCT = /\bfans?\b/i;
+
+export function isCpuCooler(name) {
+    const text = String(name ?? '');
+    if (!text)
+        return false;
+    if (NOT_A_COOLER.test(text))
+        return false;
+    // A chassis is not a cooler: "Cooler Master MasterBox 600" only carries the
+    // word in the brand.
+    if (ENCLOSURE.test(text))
+        return false;
+    // "... 120mm Fan" with no cooler noun is a case fan, whatever the brand says.
+    if (BARE_FAN.test(text) && !/\bcpu cool|\bair cool|\bliquid cool|\bwater cool|\bheatsink\b|\baio\b|\btower\b/i.test(text))
+        return false;
+    return CPU_COOLER.test(text);
+}
+
+export function isChassis(name) {
+    const text = String(name ?? '');
+    if (!text)
+        return false;
+    // "... Fan ... for PC Case" is a fan that mentions a case; a chassis names a
+    // form factor and does not sell itself as a fan.
+    if (ENCLOSURE.test(text))
+        return true;
+    if (FAN_PRODUCT.test(text) && !/\bchassis\b|\b(?:mid|full|super|mini)[- ]?tower\b/i.test(text))
+        return false;
+    return CHASSIS.test(text);
+}
+
+/**
+ * True when a component may be used for its own category in a build. Only the
+ * ambiguous categories need a predicate; a processor listing is a processor.
+ */
+export function isEligibleForBuild(component) {
+    if (!component)
+        return false;
+    switch (component.category) {
+        case 'cooling':
+            return isCpuCooler(component.name);
+        case 'case':
+            return isChassis(component.name);
+        case 'ram':
+            // A SO-DIMM does not fit a DIMM slot, whatever its generation says.
+            return !/\b(?:laptop|notebook|so-?dimm)\b/i.test(String(component.name ?? ''));
+        case 'motherboard':
+            // A chassis is not a board, whatever its title says about support.
+            return !ENCLOSURE.test(String(component.name ?? '')) && !CHASSIS.test(String(component.name ?? ''));
+        default:
+            return true;
+    }
 }

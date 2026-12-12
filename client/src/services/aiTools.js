@@ -1,6 +1,7 @@
 import { loadCatalogueForAI } from '@/hooks/useComponents';
 import { calculateBuildScore } from '@/lib/scoring/buildScore';
 import { selectBudgetBalancedCandidates } from '@/lib/scoring/candidateShortlist';
+import { parseBuildConstraints, vendorAllows, requiredIdsFor } from '@/lib/buildConstraints';
 import { evaluateCompatibility } from '@/lib/compatibility/engine';
 import { BUILD_ORDER, ESSENTIAL_CATEGORIES } from '@/lib/navigation';
 import { getCompatibilityRules } from '@/services/componentsService';
@@ -9,17 +10,41 @@ const CANDIDATES_PER_CATEGORY = 12;
 
 const defaultCatalogueLoader = (category) => loadCatalogueForAI(category);
 
+/**
+ * The specs a slot decision actually needs, per category. The model picks by
+ * socket, memory generation, wattage, length and clearance; everything else in
+ * a component object is scrape bookkeeping that only makes the request bigger.
+ */
+const PROMPT_SPEC_KEYS = {
+    cpu: ['socket', 'ramType', 'tdp', 'cores'],
+    motherboard: ['socket', 'ramType', 'formFactor', 'm2Slots'],
+    gpu: ['tdp', 'length', 'recommendedPsu', 'vram'],
+    ram: ['type', 'capacity', 'sticks', 'speed'],
+    storage: ['type', 'interface', 'capacity'],
+    psu: ['wattage', 'efficiency', 'pcieConnectors'],
+    case: ['formFactorSupport', 'maxGpuLength', 'maxCoolerHeight'],
+    cooling: ['type', 'tdpRating', 'socketSupport', 'height'],
+};
+
+const NAME_LIMIT = 70;
+
 function compact(component) {
+    const keys = PROMPT_SPEC_KEYS[component.category] ?? [];
+    const specs = {};
+    for (const key of keys) {
+        const value = component?.specs?.[key];
+        if (value === undefined || value === null || value === '')
+            continue;
+        specs[key] = value;
+    }
+    const name = String(component.name ?? '');
     return {
         id: component.id,
-        category: component.category,
-        name: component.name,
-        brand: component.brand,
+        name: name.length > NAME_LIMIT ? `${name.slice(0, NAME_LIMIT - 1)}…` : name,
         price: component.price,
-        currency: component.currency,
         performanceScore: component.performanceScore,
         stockStatus: component.stockStatus,
-        specs: component.specs,
+        specs,
     };
 }
 
@@ -32,9 +57,10 @@ function compact(component) {
  * not seen.
  */
 class ToolExecutor {
-    constructor({ catalogue = null, rules = null, build = null, budget = 60_000, useCase = 'gaming', getCatalogue = defaultCatalogueLoader } = {}) {
+    constructor({ catalogue = null, rules = null, build = null, budget = 60_000, useCase = 'gaming', notes = '', getCatalogue = defaultCatalogueLoader } = {}) {
         this.budget = budget;
         this.useCase = useCase;
+        this.notes = notes;
         this.build = build ?? {};
         this.getCatalogue = getCatalogue;
         this.providedCatalogue = catalogue;
@@ -100,11 +126,14 @@ class ToolExecutor {
         return [...this.validatedSelections];
     }
 
-    async getFinalisationSnapshot(budget, perCategory = 12) {
+    async getFinalisationSnapshot(budget, perCategory = 6) {
         const snapshot = {};
         for (const category of BUILD_ORDER) {
             const rows = await this.catalogue(category);
-            const shortlist = selectBudgetBalancedCandidates(rows, budget, perCategory);
+            const shortlist = selectBudgetBalancedCandidates(rows, budget, perCategory, {
+                category,
+                useCase: this.useCase,
+            });
             if (shortlist.length === 0)
                 continue;
             for (const component of shortlist) {
@@ -114,6 +143,16 @@ class ToolExecutor {
             snapshot[category] = shortlist.map(compact);
         }
         return snapshot;
+    }
+
+    /**
+     * The shortlist handed to the model in its first prompt, built once per run
+     * from parts already filtered by the slot's price band.
+     */
+    async firstPromptShortlist(perCategory = 6) {
+        if (!this.shortlistPromise)
+            this.shortlistPromise = this.getFinalisationSnapshot(this.budget, perCategory);
+        return this.shortlistPromise;
     }
 
     resolveItems(selection) {
@@ -186,6 +225,44 @@ class ToolExecutor {
         const missing = ESSENTIAL_CATEGORIES.filter((category) => !selection[category]);
         if (missing.length > 0)
             return { ok: false, rejected: [], missing };
+        // The user's own notes are requirements: "I want an Intel CPU" has to
+        // hold in the AI build too, not only in the deterministic one.
+        const constraints = parseBuildConstraints(this.notes, await this.catalogue());
+        const broken = [];
+        for (const component of Object.values(selection)) {
+            if (!vendorAllows(constraints, component))
+                broken.push(component.category);
+        }
+        for (const category of BUILD_ORDER) {
+            const requiredIds = requiredIdsFor(constraints, category);
+            if (requiredIds.length === 0)
+                continue;
+            if (selection[category] && !requiredIds.includes(selection[category].id))
+                broken.push(category);
+        }
+        if (broken.length > 0) {
+            return {
+                ok: false,
+                rejected: [],
+                missing: [],
+                reason: 'notes_not_honoured',
+                message: `The user's notes name a part or brand that is not in this selection (${[...new Set(broken)].join(', ')}). Honour the notes: pick the named part, or the named brand, for those slots.`,
+            };
+        }
+        // A gaming build is built around its card: the engine only judges the
+        // parts it is given, so the allocation is checked here.
+        if (this.useCase === 'gaming' || this.useCase === 'ai') {
+            const total = Object.values(selection).reduce((sum, component) => sum + (Number(component.price) || 0), 0);
+            const gpuPrice = Number(selection.gpu?.price) || 0;
+            if (total > 0 && gpuPrice / total < 0.25)
+                return {
+                    ok: false,
+                    rejected: [],
+                    missing: [],
+                    reason: 'gpu_share_low',
+                    message: 'The graphics card is under a quarter of the total. For a gaming build it should be the biggest single line item: pick a stronger GPU and rebalance the rest.',
+                };
+        }
         const score = await this.getBuildScore(selection);
         this.rememberValidatedSelection(selection, { source: 'finalize_build', score: score.total });
         return {

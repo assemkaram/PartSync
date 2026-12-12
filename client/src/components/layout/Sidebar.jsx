@@ -174,7 +174,7 @@ export function Sidebar({ collapsed }) {
             {!sidebarCollapsed && (
               <>
                 <a
-                  href="https://github.com"
+                  href="https://github.com/ProjExEg/partsync"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="GitHub"

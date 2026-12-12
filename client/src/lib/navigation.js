@@ -29,6 +29,7 @@ export const ESSENTIAL_CATEGORIES = [
     'psu',
     'storage',
     'case',
+    'cooling',
 ];
 export const BUILD_ORDER = [
     'cpu',

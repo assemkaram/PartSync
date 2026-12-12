@@ -6,8 +6,12 @@ describe('retailerImageUrl', () => {
         const url = 'https://elbadrgroupeg.store/image/cache/catalog/products_2025/gpu-250x250.webp';
         expect(retailerImageUrl(url)).toBe(url);
     });
-    it('keeps Sigma image-proxy URLs intact', () => {
+    it('unwraps the Next.js image proxy Sigma used to publish', () => {
         const url = 'https://sigma-computer.com/_next/image?url=https%3A%2F%2Fapi.sigma-computer.com%2Fmedia%2Fabc&w=384&q=75';
+        expect(retailerImageUrl(url)).toBe('https://api.sigma-computer.com/media/abc');
+    });
+    it('passes a Sigma media URL that is already direct', () => {
+        const url = 'https://api.sigma-computer.com/media/750x750-abc';
         expect(retailerImageUrl(url)).toBe(url);
     });
     it.each([

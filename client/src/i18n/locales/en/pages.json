@@ -6,7 +6,7 @@
     "heroBody": "partsync is your expert AI co-pilot for PC building. Choose components, validate compatibility, balance power and budget, and understand every trade-off before you buy.",
     "startBuilding": "Start building",
     "openAdvisor": "Open AI advisor",
-    "trust1": "32 verified components",
+    "trust1": "{{count}} parts from Egyptian retailers, priced in EGP",
     "trust2": "8 categories",
     "trust3": "Real TDP & clearance data",
     "trust4": "No sign-in required",
@@ -23,7 +23,7 @@
       "compatBody": "Sockets, RAM types, GPU clearance, PSU headroom and cooler height are verified as you pick — no surprise reddit threads.",
       "aiTitle": "Gemini build advisor",
       "aiBody": "Describe your needs and budget. partsync translates them into a balanced parts list and explains the trade-offs behind every choice.",
-      "catalogTitle": "32 curated parts",
+      "catalogTitle": "{{count}} curated parts",
       "catalogBody": "A curated catalogue with real TDPs, lengths and chipset data — not scraped marketing copy.",
       "powerTitle": "Live power budget",
       "powerBody": "Every component contributes its draw. See total watts and the PSU headroom you actually have left.",
@@ -66,7 +66,7 @@
     "configs": {
       "starter": {
         "name": "Starter — 1080p Gaming",
-        "description": "High-refresh esports at 1080p. Every part is in stock in Egypt today."
+        "description": "High-refresh esports at 1080p. Every part is a real listing from an Egyptian retailer — check the store's stock before ordering."
       },
       "balanced": {
         "name": "Balanced — 1440p Gaming",
@@ -80,7 +80,7 @@
   },
   "community": {
     "title": "What everyone else is running",
-    "description": "Published builds with real prices and compatibility scores. Ratings and views are stored per build.",
+    "description": "Builds other people published, with the parts they chose and the prices recorded when they published them.",
     "publish": "Publish your build",
     "by": "by",
     "open": "Open build",
@@ -205,7 +205,24 @@
     "passwordHint": "8–72 characters.",
     "invalidCredentials": "That username and password did not match.",
     "backHome": "Back to home",
-    "success": "You are signed in."
+    "success": "You are signed in.",
+    "signUpTitle": "Create your partsync account",
+    "signUpBody": "Pick a username and a password. No email address and no confirmation link.",
+    "errors": {
+      "invalid_username": "Username must be 3–24 characters: English letters or digits, and . _ - are allowed.",
+      "invalid_password": "Password must be 8–72 characters.",
+      "invalid_credentials": "That username and password did not match.",
+      "username_taken": "That username is already taken. Pick another one.",
+      "weak_password": "That password is too weak. Use at least 8 characters.",
+      "rate_limited": "Too many accounts created from this connection. Try again in an hour.",
+      "upstream_busy": "The accounts service is busy. Try again shortly.",
+      "upstream_error": "The accounts service could not complete the request. Try again.",
+      "session_failed": "The account exists, but the session could not be opened. Try signing in.",
+      "create_timeout": "The accounts service timed out. If the account was created, sign in with the same details.",
+      "session_timeout": "The account was created but signing in timed out. Sign in with the same details.",
+      "auth_not_configured": "Accounts are not configured on the server.",
+      "unexpected": "Something went wrong. Try again."
+    }
   },
   "notFound": {
     "title": "This slot is empty",

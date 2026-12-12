@@ -154,7 +154,7 @@ function normaliseTags(html) {
     return html.replace(/<[^>]*>/g, (tag) => tag.replace(/\s+/g, ' '));
 }
 
-function parseOpenCart(html, pageUrl, retailerId, category) {
+export function parseOpenCart(html, pageUrl, retailerId, category) {
     const out = [];
     const origin = new URL(pageUrl).origin;
     const source = normaliseTags(html);
@@ -189,7 +189,11 @@ function parseOpenCart(html, pageUrl, retailerId, category) {
 
         const priceIsPlaceholder = price <= MIN_REAL_PRICE_EGP;
         const image = extractImage(card);
-        const stockText = /Stock:\s*([A-Za-z \u0600-\u06FF]+)/i.exec(card)?.[1] ?? '';
+        // The stock label sits inside its own spans, so read the text without
+        // tags; the layout's "out-of-stock" class is the other signal.
+        const cardText = stripTags(card);
+        const cardClasses = /<div[^>]*class="([^"]*)"/i.exec(card)?.[1] ?? '';
+        const stockText = /Stock:\s*([A-Za-z \u0600-\u06FF]+)/i.exec(cardText)?.[1] ?? '';
         out.push({
             retailerId,
             externalId: idMatch?.[1] ?? href.split('/').filter(Boolean).pop() ?? name.slice(0, 60),
@@ -198,7 +202,7 @@ function parseOpenCart(html, pageUrl, retailerId, category) {
             priceEgp: price,
             priceIsPlaceholder,
             originalPriceEgp: originalMatch ? parseEgpPrice(stripTags(originalMatch[1] ?? '')) : null,
-            stockStatus: /out of stock|نفذ/i.test(stockText)
+            stockStatus: /out[- ]of[- ]stock|نفذ/i.test(`${cardClasses} ${cardText}`)
                 ? 'out_of_stock'
                 : /in stock|متوفر/i.test(stockText)
                     ? 'in_stock'
@@ -266,7 +270,7 @@ export function extractImage(html) {
     return null;
 }
 
-function parseWooCommerce(html, pageUrl, retailerId, category) {
+export function parseWooCommerce(html, pageUrl, retailerId, category) {
     const out = [];
     const origin = new URL(pageUrl).origin;
     const source = normaliseTags(html);

@@ -8,7 +8,7 @@ import {
   __toESM
 } from "./chunk-WOOG5QLI.js";
 
-// ../node_modules/.pnpm/react-router-dom@6.30.6_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-router-dom/dist/index.js
+// ../node_modules/.pnpm/react-router-dom@6.30.6_rea_afc34bd3c9308c43669ce7aa20201424/node_modules/react-router-dom/dist/index.js
 var React2 = __toESM(require_react());
 var ReactDOM = __toESM(require_react_dom());
 
@@ -4790,7 +4790,7 @@ function createMemoryRouter(routes, opts) {
   }).initialize();
 }
 
-// ../node_modules/.pnpm/react-router-dom@6.30.6_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-router-dom/dist/index.js
+// ../node_modules/.pnpm/react-router-dom@6.30.6_rea_afc34bd3c9308c43669ce7aa20201424/node_modules/react-router-dom/dist/index.js
 function _extends3() {
   return _extends3 = Object.assign ? Object.assign.bind() : function(n) {
     for (var e = 1; e < arguments.length; e++) {

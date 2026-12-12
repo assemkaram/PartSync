@@ -61,10 +61,10 @@ assert.match(buildAgent, /allowedFunctionNames:[\s\S]*?list_components/,
   'an empty first turn must force a catalogue request instead of looping in AUTO mode');
 assert.match(translate, /parts:\s*content\.parts/,
   'the neutral adapter must preserve the complete functionResponse batch');
-assert.match(provider, /if \(req\.toolConfig\)\s*body\.toolConfig = req\.toolConfig/,
+assert.match(provider, /body\.toolConfig = sanitiseToolConfig\(req\.toolConfig\)/,
   'the provider must forward Gemini toolConfig to the REST API');
 assert.ok(proxy.includes('gemini-3\\.8-flash'), "backend proxy must allow the agent's primary Gemini 3.8 model");
-assert.match(models, /quality:\s*\['gemini-3\.8-flash'/, 'quality routing must select Gemini 3.8 Flash first');
+assert.match(models, /quality:\s*\['gemini-3\.5-flash-lite', 'gemini-3\.6-flash', 'gemini-3\.8-flash'\]/, 'quality routing must lead with the model that answers under load');
 assert.match(buildAgent, /getValidatedSelections\(\)/, 'agent must recover verified builds if the model omits finalize_build');
 assert.match(executor, /rememberValidatedSelection/, 'executor must remember deterministic compatibility checks');
 assert.match(buildAgent, /recoverWithForcedFinalisation\(/, 'agent must make a bounded AI-only finalisation call after tool-loop exhaustion');

@@ -4,8 +4,15 @@ import { isSupabaseConfigured, supabase } from '@/services/supabaseClient';
 
 async function readPayload(response) {
     const payload = await response.json().catch(() => ({}));
-    if (!response.ok)
-        throw new Error(payload?.error ?? 'request_failed');
+    if (!response.ok) {
+        // The API answers with a machine-readable `code` plus an English fallback.
+        // The UI shows its own localised sentence for the code, so a validation
+        // error never arrives in one language inside the other language's page.
+        const failure = new Error(payload?.error ?? 'request_failed');
+        failure.code = payload?.code ?? 'request_failed';
+        failure.status = response.status;
+        throw failure;
+    }
     return payload;
 }
 

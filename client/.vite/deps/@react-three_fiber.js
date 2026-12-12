@@ -29,7 +29,7 @@ import {
   useLoader,
   useStore,
   useThree
-} from "./chunk-46L5MX3C.js";
+} from "./chunk-JKIFJTII.js";
 import "./chunk-QI6TOHOQ.js";
 import "./chunk-D6V7SGTB.js";
 import "./chunk-5VKIP5V5.js";

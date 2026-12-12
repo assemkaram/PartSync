@@ -111,7 +111,7 @@ export function buildSystemPrompt() {
   ].join(' ');
 }
 
-export function buildUserPrompt(request) {
+export function buildUserPrompt(request, shortlistText = '') {
   return [
     `Budget: ${request.budget} EGP.`,
     `Use case: ${request.useCase}.`,
@@ -120,6 +120,11 @@ export function buildUserPrompt(request) {
       ? `Preferences: ${request.preferences.join(', ')}.`
       : '',
     request.notes ? `Notes: ${request.notes}` : '',
+    // Candidate shortlist per slot, filtered by the slot's budget share.
+    shortlistText
+      ? 'Candidate shortlist by slot (real listings, current EGP prices). Prefer these; use the tools only to go beyond them:'
+      : '',
+    shortlistText,
     'Design the best complete build and finalise it.',
   ]
     .filter(Boolean)

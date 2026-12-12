@@ -29,6 +29,46 @@ async function fetchText(url) {
     }
 }
 
+/**
+ * Remove listings whose product page answers 404/410, through a small request
+ * pool; anything that is not an explicit "gone" answer is kept.
+ */
+async function dropDeadLinks(rows, stats) {
+    const queue = [...rows];
+    const alive = [];
+    const dead = [];
+    const workers = Array.from({ length: 6 }, async () => {
+        for (;;) {
+            const row = queue.shift();
+            if (!row)
+                return;
+            try {
+                const controller = new AbortController();
+                const timer = setTimeout(() => controller.abort(), 8_000);
+                const response = await fetch(row.productUrl, {
+                    headers: { 'User-Agent': USER_AGENT, Accept: 'text/html' },
+                    redirect: 'follow',
+                    signal: controller.signal,
+                });
+                clearTimeout(timer);
+                if (response.status === 404 || response.status === 410) {
+                    dead.push(row.productUrl);
+                    continue;
+                }
+            }
+            catch {
+                // A timeout or a network error is not proof the page is gone.
+            }
+            alive.push(row);
+        }
+    });
+    await Promise.all(workers);
+    stats.deadLinks = dead.length;
+    if (dead.length > 0)
+        console.info('[retailer-sync] dropped dead product links', { count: dead.length, sample: dead.slice(0, 5) });
+    return alive;
+}
+
 function tokens(name) {
     return name
         .toLowerCase()
@@ -187,9 +227,15 @@ async function syncRetailer(supabase, retailer, catalogue) {
     }
     const rows = [...byExternalId.values()];
     stats.seen = rows.length;
+    /**
+     * Retailers retire SKUs without removing them from their category pages, so a
+     * listing can point at a dead product page. Only 404 and 410 mean "gone"; a
+     * 403 or a network error is not proof, and those rows are kept.
+     */
+    const alive = await dropDeadLinks(rows, stats);
     if (rows.length > 0) {
 
-        const payload = rows.map((row) => ({
+        const payload = alive.map((row) => ({
             retailer_id: row.retailerId,
             external_id: row.externalId,
             name: row.name.slice(0, 400),
@@ -212,7 +258,7 @@ async function syncRetailer(supabase, retailer, catalogue) {
             return { stats, status: 'failed', error: `upsert failed: ${error.message}` };
         }
         stats.upserted = payload.length;
-        stats.matched = rows.filter((r) => r.matchedId).length;
+        stats.matched = alive.filter((r) => r.matchedId).length;
     }
     const status = rows.length === 0 ? 'blocked' : failures.length > 0 ? 'partial' : 'ok';
     return {

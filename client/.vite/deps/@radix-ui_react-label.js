@@ -1,8 +1,8 @@
 "use client";
 import {
   Primitive
-} from "./chunk-672DBVMC.js";
-import "./chunk-O6E5U6PV.js";
+} from "./chunk-I6YLUCB2.js";
+import "./chunk-BF65ZIEB.js";
 import "./chunk-EZGKFYQC.js";
 import {
   require_jsx_runtime
@@ -14,7 +14,7 @@ import {
   __toESM
 } from "./chunk-WOOG5QLI.js";
 
-// ../node_modules/.pnpm/@radix-ui+react-label@2.1.17_@types+react-dom@18.3.7_@types+react@18.3.31__@types+react@18.3._pmz7nfsnzowkn6znwoyafhgawe/node_modules/@radix-ui/react-label/dist/index.mjs
+// ../node_modules/.pnpm/@radix-ui+react-label@2.1.1_32f000eff83cbc431fbf961f77596f9b/node_modules/@radix-ui/react-label/dist/index.mjs
 var React = __toESM(require_react(), 1);
 var import_jsx_runtime = __toESM(require_jsx_runtime(), 1);
 var __defProp = Object.defineProperty;

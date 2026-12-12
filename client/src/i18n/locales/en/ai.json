@@ -100,6 +100,16 @@
       "rgb": "RGB lighting",
       "upgrade": "Easy to upgrade",
       "compact": "Compact size"
+    },
+    "working": "Working… {{seconds}}s",
+    "workingHint": "Asking Gemini for a build. If the models stay busy, the rule-based build is returned automatically, at most three minutes from the start.",
+    "constraintNotes": "What had to differ",
+    "notes": {
+      "cpuVendor": "You asked for a {{brand}} CPU; the build uses {{part}} instead.",
+      "gpuVendor": "You asked for a {{brand}} card; the build uses {{part}} instead.",
+      "noBoardForBrand": "You asked for a {{brand}} CPU; no motherboard in the catalogue takes one, so the build uses {{part}}.",
+      "missingModel": "You asked for {{label}}; no listing in the catalogue matches it, so {{part}} fills that slot.",
+      "requiredPart": "You asked for {{label}}; it did not fit, so {{part}} fills that slot."
     }
   },
   "thinking": {

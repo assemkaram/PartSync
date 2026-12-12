@@ -60,7 +60,8 @@ export async function saveBuild({ name = '', items = {}, quantities = {}, useCas
         .from('builds')
         .insert({
             user_id: user?.id ?? null,
-            name: name || null,
+            // builds.name is NOT NULL, so an unnamed build still writes one.
+            name: (name || '').trim() || 'Untitled build',
             slug: makeSlug(name),
             use_case: useCase,
             budget,
@@ -75,15 +76,19 @@ export async function saveBuild({ name = '', items = {}, quantities = {}, useCas
 
     const rows = lineItems.map((component) => ({
         build_id: build.id,
-        component_id: component.id,
+        // component_id (uuid) pointed at the retired seeded components table and
+        // stays for old rows only; a part's identity is component_key plus the snapshot.
         component_key: component.id,
         component_snapshot: { ...component, priceIsStale: component.priceIsStale ?? true },
         price_at_add: component.price,
         quantity: quantities[component.category] ?? 1,
     }));
     const { error: itemsError } = await supabase.from('build_items').insert(rows);
-    if (itemsError)
+    if (itemsError) {
+        // Roll the header row back: a build with no parts is not a saved build.
+        await supabase.from('builds').delete().eq('id', build.id);
         throw itemsError;
+    }
     return { build, totals };
 }
 
@@ -170,7 +175,9 @@ export async function publishBuild(buildId, isPublic = true) {
     return data;
 }
 
-/** Public community feed. */
+/** Public community feed, each build annotated with whether its parts can be
+ * identified and priced, so a card never quotes a price the build cannot back up.
+ */
 export async function listCommunityBuilds(limit = 24) {
     if (!supabase)
         return [];
@@ -182,7 +189,34 @@ export async function listCommunityBuilds(limit = 24) {
         .limit(limit);
     if (error)
         throw error;
-    return data ?? [];
+    const rows = data ?? [];
+    if (rows.length === 0)
+        return [];
+    const { data: items, error: itemsError } = await supabase
+        .from('build_items')
+        .select('build_id, component_key, component_snapshot, price_at_add')
+        .in('build_id', rows.map((row) => row.id));
+    if (itemsError)
+        return rows.map((row) => ({ ...row, priceComplete: false }));
+    const byBuild = new Map();
+    for (const item of items ?? []) {
+        const list = byBuild.get(item.build_id) ?? [];
+        list.push(item);
+        byBuild.set(item.build_id, list);
+    }
+    return rows.map((row) => {
+        const parts = byBuild.get(row.id) ?? [];
+        const identified = parts.filter((item) => item.component_key || item.component_snapshot?.id);
+        const priced = identified.filter((item) => isValidComponentPrice({
+            price: item.component_snapshot?.price ?? item.price_at_add,
+            currency: item.component_snapshot?.currency ?? 'EGP',
+        }));
+        return {
+            ...row,
+            partCount: parts.length,
+            priceComplete: parts.length > 0 && identified.length === parts.length && priced.length === parts.length,
+        };
+    });
 }
 
 /** One rating per user per build. */

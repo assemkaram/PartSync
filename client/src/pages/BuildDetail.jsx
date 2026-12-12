@@ -27,6 +27,8 @@ import { makeStagger, staggerItem } from '@/lib/motion';
 import { useBuildStore } from '@/store/useBuildStore';
 import { getBuildBySlug } from '@/services/buildsService';
 import { calculateBuildTotals } from '@/lib/buildTotals';
+import { evaluateCompatibility } from '@/lib/compatibility/engine';
+import { displayableSpecs } from '@/lib/specDisplay';
 import { isValidComponentPrice } from '@/lib/offerRanking';
 
 const stagger = makeStagger(0.05, 0.05);
@@ -97,6 +99,23 @@ export default function BuildDetail() {
         const bIndex = BUILD_ORDER.indexOf(b.category);
         return (aIndex < 0 ? BUILD_ORDER.length : aIndex) - (bIndex < 0 ? BUILD_ORDER.length : bIndex);
     }), [components]);
+    /**
+     * A generated configuration carries the report it was built with; a saved
+     * build is re-evaluated here. Every part badge is read from this report.
+     */
+    const compatibility = useMemo(() => {
+        if (prebuilt?.compatibility)
+            return prebuilt.compatibility;
+        const byCategory = Object.fromEntries(components.map((component) => [component.category, component]));
+        const report = evaluateCompatibility(byCategory, rules);
+        return {
+            errors: report.errors,
+            warnings: report.warnings,
+            unverified: report.unverified ?? [],
+        };
+    }, [prebuilt, components, rules]);
+    const issuesFor = (componentId) => [...compatibility.errors, ...compatibility.warnings, ...compatibility.unverified]
+        .filter((issue) => issue.componentAId === componentId || issue.componentBId === componentId);
 
     if (!prebuilt && !savedBuild && (savedQuery.isLoading || (catalogueLoading && catalogue.length === 0))) {
         return (
@@ -183,9 +202,15 @@ export default function BuildDetail() {
                 <motion.div variants={stagger} initial="hidden" animate="visible" className="space-y-3">
                     {orderedComponents.map((component, index) => {
                         const meta = CATEGORY_MAP[component.category];
-                        const specs = Object.entries(component.specs ?? {}).slice(0, 4);
+                        const specs = displayableSpecs(component.specs, 4);
                         const validPrice = isValidComponentPrice(component);
                         const quantity = component.quantity ?? 1;
+                        const partIssues = issuesFor(component.id);
+                        const partStatus = partIssues.some((issue) => issue.severity === 'error')
+                            ? 'error'
+                            : partIssues.some((issue) => issue.severity === 'warning')
+                                ? 'warning'
+                                : partIssues.length > 0 ? 'info' : 'ok';
                         return (
                             <motion.div key={`${component.id ?? component.category}-${index}`} variants={staggerItem}>
                                 <Card className="flex flex-col gap-4 p-5 sm:flex-row sm:items-center">
@@ -195,7 +220,13 @@ export default function BuildDetail() {
                                             <span className="text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
                                                 {meta?.label ?? component.category}
                                             </span>
-                                            {prebuilt ? <CompatibilityBadge status="ok" label={t('buildDetail.verified')} /> : null}
+                                            {partStatus === 'ok'
+                                                ? <CompatibilityBadge status="ok" label={t('buildDetail.verified')} />
+                                                : partStatus === 'error'
+                                                    ? <CompatibilityBadge status="error" label={t('builder.specs.incompatible')} />
+                                                    : partStatus === 'warning'
+                                                        ? <CompatibilityBadge status="warning" label={t('builder.specs.review')} />
+                                                        : <CompatibilityBadge status="info" label={t('builder.specs.unverified')} />}
                                             {quantity > 1 ? <span className="rounded-full border border-border px-2 py-0.5 text-[10px] text-muted-foreground">× {quantity}</span> : null}
                                         </div>
                                         <p className="mt-1 truncate text-sm font-semibold">

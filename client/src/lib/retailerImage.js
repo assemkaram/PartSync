@@ -2,11 +2,11 @@
 /**
  * Retailer image URLs.
  *
- * Product photos are hotlinked from each store's CDN. Sigma's media host
- * (`api.sigma-computer.com/media/…`) answers 200 in isolation but rejects the
- * hotlinked `<img>` request in a browser, so the worker emits those URLs through
- * the store's own Next.js image proxy (`sigma-computer.com/_next/image?url=…`),
- * which serves them as WebP to anyone.
+ * Product photos are hotlinked from each store's CDN.
+ *
+ * Sigma publishes its photos through the store's Next.js image proxy
+ * (`sigma-computer.com/_next/image?url=…`), which answers 403 to a hotlinked
+ * request; the media file behind it loads fine, so the wrapper is unwrapped.
  *
  * Everything about "how do I display this retailer photo" lives here so the
  * search card, the autocomplete list and the compare table cannot drift apart.
@@ -24,7 +24,28 @@ export function retailerImageUrl(url) {
         return null;
     if (!/^https?:\/\//i.test(url))
         return null;
-    if (UNUSABLE.test(url))
+    const direct = unwrapNextImage(url);
+    if (!direct)
         return null;
-    return url;
+    if (UNUSABLE.test(direct))
+        return null;
+    return direct;
+}
+/**
+ * `…/_next/image?url=<encoded>&w=…&q=…` → the encoded source URL.
+ * Only absolute http(s) sources are unwrapped; a relative one would 404.
+ */
+function unwrapNextImage(url) {
+    if (!/\/_next\/image\?/i.test(url))
+        return url;
+    let inner = null;
+    try {
+        inner = new URL(url).searchParams.get('url');
+    }
+    catch {
+        return url;
+    }
+    if (!inner || !/^https?:\/\//i.test(inner))
+        return url;
+    return inner;
 }

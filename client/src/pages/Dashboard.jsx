@@ -54,7 +54,7 @@ export default function Dashboard() {
         ? Math.round(scored.reduce((sum, build) => sum + Number(build.build_score), 0) / scored.length)
         : null;
     const spend = savedBuilds.reduce((sum, build) => sum + (Number(build.total_price) || 0), 0);
-    const savedCount = savedBuilds.length + (hasDraft ? 1 : 0);
+    const savedCount = savedBuilds.length;
 
     return (
         <div className="container py-8 lg:py-10">

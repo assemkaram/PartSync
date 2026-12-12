@@ -69,10 +69,6 @@
   "summary": {
     "title": "Your build",
     "compatible": "Compatible",
-    "errors": "{{count}} error",
-    "errors_plural": "{{count}} errors",
-    "warnings": "{{count}} warning",
-    "warnings_plural": "{{count}} warnings",
     "overBudget": "Over by {{amount}}",
     "total": "Total",
     "draw": "Estimated draw",
@@ -87,16 +83,20 @@
     "stalePrices": "One or more selected prices are older than 48 hours or have no verified update time. Confirm them with the retailer.",
     "invalidPrices": "Remove or replace {{count}} part(s) with an invalid or placeholder price before sharing or saving.",
     "priceUnavailable": "Price unavailable",
-    "mixedCurrencies": "The selected parts use different currencies. Convert every price to the same currency before building a total."
+    "mixedCurrencies": "The selected parts use different currencies. Convert every price to the same currency before building a total.",
+    "errors_one": "{{count}} error",
+    "errors_other": "{{count}} errors",
+    "warnings_one": "{{count}} warning",
+    "warnings_other": "{{count}} warnings"
   },
   "banner": {
     "allCompatible": "All compatible",
     "allCompatibleMissing": "All selected parts compatible · {{count}} part(s) missing",
-    "warnings": "{{count}} warning — review before buying",
-    "warnings_plural": "{{count}} warnings — review before buying",
-    "errors": "{{count}} compatibility error — this build won't boot as-is",
-    "errors_plural": "{{count}} compatibility errors — this build won't boot as-is",
-    "unverified": "{{count}} compatibility check(s) could not be verified — review the specifications"
+    "unverified": "{{count}} compatibility check(s) could not be verified — review the specifications",
+    "warnings_one": "{{count}} warning — review before buying",
+    "warnings_other": "{{count}} warnings — review before buying",
+    "errors_one": "{{count}} compatibility error — this build won't boot as-is",
+    "errors_other": "{{count}} compatibility errors — this build won't boot as-is"
   },
   "aiCta": {
     "title": "Let the advisor do the first pass",

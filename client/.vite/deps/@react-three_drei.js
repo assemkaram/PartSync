@@ -17,7 +17,7 @@ import {
   useFrame,
   useLoader,
   useThree
-} from "./chunk-46L5MX3C.js";
+} from "./chunk-JKIFJTII.js";
 import {
   AddEquation,
   AdditiveBlending,
@@ -215,7 +215,7 @@ import {
 } from "./chunk-QI6TOHOQ.js";
 import {
   subscribeWithSelector
-} from "./chunk-PRY3EA3E.js";
+} from "./chunk-TIP7GHQL.js";
 import {
   require_client
 } from "./chunk-INVWT33F.js";
@@ -223,7 +223,7 @@ import "./chunk-EZGKFYQC.js";
 import "./chunk-D6V7SGTB.js";
 import {
   create
-} from "./chunk-E3DOHJVR.js";
+} from "./chunk-KYCET5P6.js";
 import {
   require_react
 } from "./chunk-5VKIP5V5.js";
@@ -1176,7 +1176,7 @@ function _extends() {
   }, _extends.apply(null, arguments);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/Html.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/Html.js
 var React = __toESM(require_react());
 var ReactDOM = __toESM(require_client());
 var v1 = new Vector3();
@@ -1553,7 +1553,7 @@ var Html = React.forwardRef(({
   })));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/CycleRaycast.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/CycleRaycast.js
 var React2 = __toESM(require_react());
 function CycleRaycast({
   onChanged,
@@ -1628,7 +1628,7 @@ function CycleRaycast({
   return null;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/useCursor.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/useCursor.js
 var React3 = __toESM(require_react());
 function useCursor(hovered, onPointerOver = "pointer", onPointerOut = "auto", container = document.body) {
   React3.useEffect(() => {
@@ -1639,10 +1639,10 @@ function useCursor(hovered, onPointerOver = "pointer", onPointerOut = "auto", co
   }, [hovered]);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/Loader.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/Loader.js
 var React5 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Progress.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Progress.js
 var React4 = __toESM(require_react());
 var saveLastTotalLoaded = 0;
 var useProgress = create((set) => {
@@ -1691,7 +1691,7 @@ function Progress({
   return React4.createElement(React4.Fragment, null, children == null ? void 0 : children(result));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/Loader.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/Loader.js
 var defaultDataInterpolation = (p2) => `Loading ${p2.toFixed(2)}%`;
 function Loader2({
   containerStyles,
@@ -1789,7 +1789,7 @@ var styles = {
   }
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/DragControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/DragControls.js
 var React7 = __toESM(require_react());
 
 // ../node_modules/.pnpm/@use-gesture+core@10.3.1/node_modules/@use-gesture/core/dist/maths-0ab39ae9.esm.js
@@ -3649,7 +3649,7 @@ function useGesture(handlers, config2) {
   return hook(handlers, config2 || {});
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/DragControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/DragControls.js
 var initialModelPosition = new Vector3();
 var mousePosition2D = new Vector2();
 var mousePosition3D = new Vector3();
@@ -3767,7 +3767,7 @@ var DragControls = React7.forwardRef(({
   }, props), children);
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/ScrollControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/ScrollControls.js
 var React8 = __toESM(require_react());
 var ReactDOM2 = __toESM(require_client());
 
@@ -5593,7 +5593,7 @@ var three = Object.freeze({
   vectorsToBuffer
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/ScrollControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/ScrollControls.js
 var context2 = React8.createContext(null);
 function useScroll() {
   return React8.useContext(context2);
@@ -5821,7 +5821,7 @@ var Scroll = React8.forwardRef(({
   }, props));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/PresentationControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/PresentationControls.js
 var React11 = __toESM(require_react());
 
 // ../node_modules/.pnpm/@react-spring+rafz@9.7.5/node_modules/@react-spring/rafz/dist/react-spring_rafz.modern.mjs
@@ -8892,7 +8892,7 @@ globals_exports.assign({
 });
 var update2 = frameLoop.advance;
 
-// ../node_modules/.pnpm/@react-spring+three@9.7.5_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_uggnmjrvqgh37ywvsqnswl2ixi/node_modules/@react-spring/three/dist/react-spring_three.modern.mjs
+// ../node_modules/.pnpm/@react-spring+three@9.7.5_@_faad5b874714d8e7770f22870beebde7/node_modules/@react-spring/three/dist/react-spring_three.modern.mjs
 var primitives = ["primitive"].concat(
   Object.keys(three_module_exports).filter((key) => /^[A-Z]/.test(key)).map((key) => key[0].toLowerCase() + key.slice(1))
 );
@@ -8910,7 +8910,7 @@ var host = createHost(primitives, {
 });
 var animated = host.animated;
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/PresentationControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/PresentationControls.js
 function PresentationControls({
   enabled = true,
   snap,
@@ -8990,7 +8990,7 @@ function PresentationControls({
   return React11.createElement(animated.group, _extends({}, bind == null ? void 0 : bind(), spring), children);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/KeyboardControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/KeyboardControls.js
 var React12 = __toESM(require_react());
 var context3 = React12.createContext(null);
 function KeyboardControls({
@@ -9085,7 +9085,7 @@ function useKeyboardControls(sel) {
   else return [sub3, get];
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/Select.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/Select.js
 var React14 = __toESM(require_react());
 
 // ../node_modules/.pnpm/three-stdlib@2.36.1_three@0.169.0/node_modules/three-stdlib/math/ConvexHull.js
@@ -81053,7 +81053,7 @@ var MeshoptDecoder = () => {
   return generated;
 };
 
-// ../node_modules/.pnpm/zustand@5.0.16_@types+react@18.3.31_immer@10.2.0_react@18.3.1_use-sync-external-store@1.7.0_react@18.3.1_/node_modules/zustand/esm/vanilla/shallow.mjs
+// ../node_modules/.pnpm/zustand@5.0.16_@types+react_968aa4b14b1368e0d111597562276d29/node_modules/zustand/esm/vanilla/shallow.mjs
 var isIterable = (obj) => Symbol.iterator in obj;
 var hasIterableEntries = (value) => (
   // HACK: avoid checking entries type
@@ -81108,10 +81108,10 @@ function shallow(valueA, valueB) {
   );
 }
 
-// ../node_modules/.pnpm/zustand@5.0.16_@types+react@18.3.31_immer@10.2.0_react@18.3.1_use-sync-external-store@1.7.0_react@18.3.1_/node_modules/zustand/esm/react/shallow.mjs
+// ../node_modules/.pnpm/zustand@5.0.16_@types+react_968aa4b14b1368e0d111597562276d29/node_modules/zustand/esm/react/shallow.mjs
 var import_react18 = __toESM(require_react(), 1);
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/Select.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/Select.js
 var context4 = React14.createContext([]);
 function Select({
   box,
@@ -81272,7 +81272,7 @@ function useSelect() {
   return React14.useContext(context4);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Billboard.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Billboard.js
 var React15 = __toESM(require_react());
 var Billboard = React15.forwardRef(function Billboard2({
   children,
@@ -81306,7 +81306,7 @@ var Billboard = React15.forwardRef(function Billboard2({
   }, children));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/ScreenSpace.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/ScreenSpace.js
 var React16 = __toESM(require_react());
 var ScreenSpace = React16.forwardRef(({
   children,
@@ -81328,11 +81328,11 @@ var ScreenSpace = React16.forwardRef(({
   }, children));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/ScreenSizer.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/ScreenSizer.js
 var React17 = __toESM(require_react());
 var import_react19 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/calculateScaleFactor.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/calculateScaleFactor.js
 var tV0 = new Vector3();
 var tV1 = new Vector3();
 var tV2 = new Vector3();
@@ -81361,7 +81361,7 @@ var calculateScaleFactor = (point3, radiusPx, camera, size2) => {
   return scale5;
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/ScreenSizer.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/ScreenSizer.js
 var worldPos = new Vector3();
 var ScreenSizer = (0, import_react19.forwardRef)(({
   scale: scale5 = 1,
@@ -81380,10 +81380,10 @@ var ScreenSizer = (0, import_react19.forwardRef)(({
   }, props));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/QuadraticBezierLine.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/QuadraticBezierLine.js
 var React19 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Line.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Line.js
 var React18 = __toESM(require_react());
 var Line4 = React18.forwardRef(function Line5({
   points,
@@ -81449,7 +81449,7 @@ var Line4 = React18.forwardRef(function Line5({
   }, rest)));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/QuadraticBezierLine.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/QuadraticBezierLine.js
 var v = new Vector3();
 var QuadraticBezierLine = React19.forwardRef(function QuadraticBezierLine2({
   start: start2 = [0, 0, 0],
@@ -81488,7 +81488,7 @@ var QuadraticBezierLine = React19.forwardRef(function QuadraticBezierLine2({
   }, rest));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/CubicBezierLine.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/CubicBezierLine.js
 var React20 = __toESM(require_react());
 var CubicBezierLine = React20.forwardRef(function CubicBezierLine2({
   start: start2,
@@ -81512,7 +81512,7 @@ var CubicBezierLine = React20.forwardRef(function CubicBezierLine2({
   }, rest));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/CatmullRomLine.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/CatmullRomLine.js
 var React21 = __toESM(require_react());
 var CatmullRomLine = React21.forwardRef(function CatmullRomLine2({
   points,
@@ -81550,7 +81550,7 @@ var CatmullRomLine = React21.forwardRef(function CatmullRomLine2({
   }, rest));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/PositionalAudio.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/PositionalAudio.js
 var React23 = __toESM(require_react());
 var PositionalAudio = React23.forwardRef(({
   url,
@@ -81592,7 +81592,7 @@ var PositionalAudio = React23.forwardRef(({
   }, props));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Text.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Text.js
 var React24 = __toESM(require_react());
 
 // ../node_modules/.pnpm/troika-worker-utils@0.52.0/node_modules/troika-worker-utils/dist/troika-worker-utils.esm.js
@@ -87173,7 +87173,7 @@ SYNCABLE_PROPS.forEach((prop) => {
 var tempBox3 = new Box3();
 var tempColor$1 = new Color();
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Text.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Text.js
 var Text2 = React24.forwardRef(({
   sdfGlyphSize = 64,
   anchorX = "center",
@@ -87224,11 +87224,11 @@ var Text2 = React24.forwardRef(({
   }, props), nodes);
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Text3D.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Text3D.js
 var React25 = __toESM(require_react());
 var import_react20 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/useFont.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/useFont.js
 var fontLoader = null;
 async function loadFontData(font) {
   return typeof font === "string" ? await (await fetch(font)).json() : font;
@@ -87249,7 +87249,7 @@ function useFont(font) {
 useFont.preload = (font) => preload(loader, [font]);
 useFont.clear = (font) => clear([font]);
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Text3D.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Text3D.js
 var types = ["string", "number"];
 var getTextFromChildren = (children) => {
   let label = "";
@@ -87312,7 +87312,7 @@ var Text3D = React25.forwardRef(({
   }), rest);
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Effects.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Effects.js
 var React26 = __toESM(require_react());
 var isWebGL2Available2 = () => {
   try {
@@ -87397,7 +87397,7 @@ var Effects = React26.forwardRef(({
   }, props), passes);
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/GradientTexture.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/GradientTexture.js
 var React27 = __toESM(require_react());
 var GradientType = function(GradientType2) {
   GradientType2["Linear"] = "linear";
@@ -87447,10 +87447,10 @@ function GradientTexture({
   }, props));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Image.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Image.js
 var React29 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/shaderMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/shaderMaterial.js
 function shaderMaterial(uniforms, vertexShader3, fragmentShader3, onInit) {
   const material = class material extends ShaderMaterial {
     constructor(parameters = {}) {
@@ -87483,7 +87483,7 @@ function shaderMaterial(uniforms, vertexShader3, fragmentShader3, onInit) {
   return material;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Texture.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Texture.js
 var React28 = __toESM(require_react());
 var import_react21 = __toESM(require_react());
 var IsObject = (url) => url === Object(url) && !Array.isArray(url) && typeof url !== "function";
@@ -87533,11 +87533,11 @@ var Texture2 = ({
   return React28.createElement(React28.Fragment, null, children == null ? void 0 : children(ret));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/helpers/constants.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/helpers/constants.js
 var getVersion = () => parseInt(REVISION.replace(/\D+/g, ""));
 var version2 = getVersion();
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Image.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Image.js
 var ImageMaterialImpl = shaderMaterial(
   {
     color: new Color("white"),
@@ -87693,7 +87693,7 @@ var Image2 = React29.forwardRef((props, ref) => {
   else throw new Error("<Image /> requires a url or texture");
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Edges.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Edges.js
 var React30 = __toESM(require_react());
 var Edges = React30.forwardRef(({
   threshold = 15,
@@ -87727,7 +87727,7 @@ var Edges = React30.forwardRef(({
   }, props));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Outlines.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Outlines.js
 var React31 = __toESM(require_react());
 var OutlinesMaterial = shaderMaterial({
   screenspace: false,
@@ -87883,7 +87883,7 @@ function Outlines({
   }, props));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Trail.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Trail.js
 var React32 = __toESM(require_react());
 
 // ../node_modules/.pnpm/meshline@3.3.1_three@0.169.0/node_modules/meshline/dist/index.js
@@ -88455,7 +88455,7 @@ var MeshLineMaterial = class extends ShaderMaterial {
   }
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Trail.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Trail.js
 var defaults2 = {
   width: 0.2,
   length: 1,
@@ -88598,7 +88598,7 @@ var Trail = React32.forwardRef((props, forwardRef83) => {
   }, children));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Sampler.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Sampler.js
 var React33 = __toESM(require_react());
 function useSurfaceSampler(mesh, count = 16, transform, weight, instanceMesh) {
   const [buffer2, setBuffer] = React33.useState(() => {
@@ -88669,7 +88669,7 @@ function Sampler({
   }, props), children);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/ComputedAttribute.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/ComputedAttribute.js
 var React34 = __toESM(require_react());
 var ComputedAttribute = ({
   compute,
@@ -88693,7 +88693,7 @@ var ComputedAttribute = ({
   }, props));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Clone.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Clone.js
 var React35 = __toESM(require_react());
 function createSpread(child, {
   keys = ["near", "far", "color", "distance", "decay", "penumbra", "angle", "intensity", "skeleton", "visible", "castShadow", "receiveShadow", "morphTargetDictionary", "morphTargetInfluences", "name", "geometry", "material", "position", "rotation", "scale", "up", "userData", "bindMode", "bindMatrix", "bindMatrixInverse", "skeleton"],
@@ -88787,7 +88787,7 @@ var Clone = React35.forwardRef(({
   }), children, injectChildren);
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MarchingCubes.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MarchingCubes.js
 var React36 = __toESM(require_react());
 var globalContext = React36.createContext(null);
 var MarchingCubes2 = React36.forwardRef(({
@@ -88859,7 +88859,7 @@ var MarchingPlane = React36.forwardRef(({
   }, props));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Decal.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Decal.js
 var React37 = __toESM(require_react());
 function isArray(vec) {
   return Array.isArray(vec);
@@ -88973,7 +88973,7 @@ var Decal = React37.forwardRef(function Decal2({
   }), React37.createElement("axesHelper", null)));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Svg.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Svg.js
 var React38 = __toESM(require_react());
 var import_react22 = __toESM(require_react());
 var Svg = (0, import_react22.forwardRef)(function R3FSvg({
@@ -89030,7 +89030,7 @@ var Svg = (0, import_react22.forwardRef)(function R3FSvg({
   })));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Gltf.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Gltf.js
 var React39 = __toESM(require_react());
 var dracoLoader = null;
 var decoderPath = "https://www.gstatic.com/draco/versioned/decoders/1.5.5/";
@@ -89074,7 +89074,7 @@ var Gltf = React39.forwardRef(({
   }));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/AsciiRenderer.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/AsciiRenderer.js
 var React40 = __toESM(require_react());
 function AsciiRenderer({
   renderIndex = 1,
@@ -89124,7 +89124,7 @@ function AsciiRenderer({
   return React40.createElement(React40.Fragment, null);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Splat.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Splat.js
 var React41 = __toESM(require_react());
 var SplatMaterial = shaderMaterial(
   {
@@ -89620,10 +89620,10 @@ function Splat({
   }));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/OrthographicCamera.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/OrthographicCamera.js
 var React43 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Fbo.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Fbo.js
 var React42 = __toESM(require_react());
 function useFBO(width, height, settings) {
   const size2 = useThree((state) => state.size);
@@ -89668,7 +89668,7 @@ var Fbo = ({
   return React42.createElement(React42.Fragment, null, children == null ? void 0 : children(target2));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/OrthographicCamera.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/OrthographicCamera.js
 var isFunction = (node) => typeof node === "function";
 var OrthographicCamera2 = React43.forwardRef(({
   envMap,
@@ -89737,7 +89737,7 @@ var OrthographicCamera2 = React43.forwardRef(({
   }, functional && children(fbo.texture)));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/PerspectiveCamera.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/PerspectiveCamera.js
 var React44 = __toESM(require_react());
 var isFunction2 = (node) => typeof node === "function";
 var PerspectiveCamera2 = React44.forwardRef(({
@@ -89803,7 +89803,7 @@ var PerspectiveCamera2 = React44.forwardRef(({
   }, functional && children(fbo.texture)));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/CubeCamera.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/CubeCamera.js
 var React45 = __toESM(require_react());
 var import_react23 = __toESM(require_react());
 function useCubeCamera({
@@ -89885,7 +89885,7 @@ function CubeCamera2({
   }, children == null ? void 0 : children(fbo.texture)));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/DeviceOrientationControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/DeviceOrientationControls.js
 var React46 = __toESM(require_react());
 var DeviceOrientationControls2 = React46.forwardRef((props, ref) => {
   const {
@@ -89931,7 +89931,7 @@ var DeviceOrientationControls2 = React46.forwardRef((props, ref) => {
   }, rest)) : null;
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/FlyControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/FlyControls.js
 var React47 = __toESM(require_react());
 var FlyControls2 = React47.forwardRef(({
   domElement,
@@ -89981,7 +89981,7 @@ var FlyControls2 = React47.forwardRef(({
   }, rest));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MapControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MapControls.js
 var React48 = __toESM(require_react());
 var MapControls2 = React48.forwardRef((props = {
   enableDamping: true
@@ -90039,7 +90039,7 @@ var MapControls2 = React48.forwardRef((props = {
   }, rest));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/OrbitControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/OrbitControls.js
 var React49 = __toESM(require_react());
 var OrbitControls2 = React49.forwardRef(({
   makeDefault,
@@ -90113,7 +90113,7 @@ var OrbitControls2 = React49.forwardRef(({
   }, restProps));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/TrackballControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/TrackballControls.js
 var React50 = __toESM(require_react());
 var TrackballControls2 = React50.forwardRef(({
   makeDefault,
@@ -90180,7 +90180,7 @@ var TrackballControls2 = React50.forwardRef(({
   }, restProps));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/ArcballControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/ArcballControls.js
 var React51 = __toESM(require_react());
 var import_react24 = __toESM(require_react());
 var ArcballControls2 = (0, import_react24.forwardRef)(({
@@ -90242,7 +90242,7 @@ var ArcballControls2 = (0, import_react24.forwardRef)(({
   }, restProps));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/TransformControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/TransformControls.js
 var React52 = __toESM(require_react());
 var TransformControls2 = React52.forwardRef(({
   children,
@@ -90351,7 +90351,7 @@ var TransformControls2 = React52.forwardRef(({
   }, props), children));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/PointerLockControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/PointerLockControls.js
 var React53 = __toESM(require_react());
 var PointerLockControls2 = React53.forwardRef(({
   domElement,
@@ -90432,7 +90432,7 @@ var PointerLockControls2 = React53.forwardRef(({
   }, rest));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/FirstPersonControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/FirstPersonControls.js
 var React54 = __toESM(require_react());
 var FirstPersonControls2 = React54.forwardRef(({
   domElement,
@@ -90466,7 +90466,7 @@ var FirstPersonControls2 = React54.forwardRef(({
   }, props)) : null;
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/CameraControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/CameraControls.js
 var React55 = __toESM(require_react());
 var import_react25 = __toESM(require_react());
 
@@ -92639,7 +92639,7 @@ var CameraControls2 = class _CameraControls extends EventDispatcher3 {
   }
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/CameraControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/CameraControls.js
 var CameraControls3 = (0, import_react25.forwardRef)((props, ref) => {
   (0, import_react25.useMemo)(() => {
     const subsetOfTHREE = {
@@ -92735,7 +92735,7 @@ var CameraControls3 = (0, import_react25.forwardRef)((props, ref) => {
   }, restProps));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MotionPathControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MotionPathControls.js
 var React56 = __toESM(require_react());
 var isObject3DRef = (ref) => (ref == null ? void 0 : ref.current) instanceof Object3D;
 var MotionContext = React56.createContext(null);
@@ -92847,10 +92847,10 @@ var MotionPathControls = React56.forwardRef(({
   })));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/GizmoHelper.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/GizmoHelper.js
 var React58 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Hud.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Hud.js
 var React57 = __toESM(require_react());
 function RenderHud({
   defaultScene,
@@ -92898,7 +92898,7 @@ function Hud({
   }));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/GizmoHelper.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/GizmoHelper.js
 var Context = React58.createContext({});
 var useGizmoContext = () => {
   return React58.useContext(Context);
@@ -92994,7 +92994,7 @@ var GizmoHelper = ({
   }, children)));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/GizmoViewcube.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/GizmoViewcube.js
 var React59 = __toESM(require_react());
 var colors3 = {
   bg: "#f0f0f0",
@@ -93122,7 +93122,7 @@ var GizmoViewcube = (props) => {
   }, props))));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/GizmoViewport.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/GizmoViewport.js
 var React60 = __toESM(require_react());
 function Axis({
   scale: scale5 = [0.8, 0.05, 0.05],
@@ -93257,7 +93257,7 @@ var GizmoViewport = ({
   }, axisHeadProps)))));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Grid.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Grid.js
 var React61 = __toESM(require_react());
 var GridMaterial = shaderMaterial(
   {
@@ -93399,7 +93399,7 @@ var Grid = React61.forwardRef(({
   }));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/CubeTexture.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/CubeTexture.js
 var React62 = __toESM(require_react());
 function useCubeTexture(files, {
   path
@@ -93431,7 +93431,7 @@ function CubeTexture2({
   return React62.createElement(React62.Fragment, null, children == null ? void 0 : children(texture));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Fbx.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Fbx.js
 var React63 = __toESM(require_react());
 function useFBX(path) {
   return useLoader(FBXLoader, path);
@@ -93449,7 +93449,7 @@ function Fbx({
   }));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Ktx2.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Ktx2.js
 var React64 = __toESM(require_react());
 var import_react26 = __toESM(require_react());
 var cdn = "https://cdn.jsdelivr.net/gh/pmndrs/drei-assets@master";
@@ -93487,7 +93487,7 @@ var Ktx2 = ({
   return React64.createElement(React64.Fragment, null, children == null ? void 0 : children(texture));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/VideoTexture.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/VideoTexture.js
 var React65 = __toESM(require_react());
 var import_react27 = __toESM(require_react());
 var IS_BROWSER = ((_window$document2, _window$navigator2) => typeof window !== "undefined" && typeof ((_window$document2 = window.document) == null ? void 0 : _window$document2.createElement) === "function" && typeof ((_window$navigator2 = window.navigator) == null ? void 0 : _window$navigator2.userAgent) === "string")();
@@ -93582,7 +93582,7 @@ var useVideoFrame = (video, f2) => {
   }, [video, f2]);
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/useSpriteLoader.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/useSpriteLoader.js
 var React66 = __toESM(require_react());
 var import_react28 = __toESM(require_react());
 var getFirstFrame = (frames, frameName) => {
@@ -93945,7 +93945,7 @@ function useSpriteLoader(input, json, animationNames, numberOfFrames, onLoad, ca
 useSpriteLoader.preload = (url) => useLoader.preload(TextureLoader, url);
 useSpriteLoader.clear = (input) => useLoader.clear(TextureLoader, input);
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Helper.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Helper.js
 var React67 = __toESM(require_react());
 function useHelper(object3D, helperConstructor, ...args) {
   const helper = React67.useRef();
@@ -93986,11 +93986,11 @@ var Helper = ({
   });
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Stats.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Stats.js
 var React69 = __toESM(require_react());
 var import_stats = __toESM(require_stats_min());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/helpers/useEffectfulState.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/helpers/useEffectfulState.js
 var React68 = __toESM(require_react());
 function call3(ref, value) {
   if (typeof ref === "function") ref(value);
@@ -94007,7 +94007,7 @@ function useEffectfulState(fn, deps = [], cb2) {
   return state;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Stats.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Stats.js
 function Stats({
   showPanel = 0,
   className,
@@ -94034,7 +94034,7 @@ function Stats({
   return null;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/StatsGl.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/StatsGl.js
 var React70 = __toESM(require_react());
 
 // ../node_modules/.pnpm/stats-gl@2.4.2_@types+three@0.169.0_three@0.169.0/node_modules/stats-gl/dist/panel.js
@@ -94478,7 +94478,7 @@ var _Stats = class _Stats2 {
 _Stats.Panel = Panel;
 var Stats2 = _Stats;
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/StatsGl.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/StatsGl.js
 var StatsGl = React70.forwardRef(function StatsGl2({
   className,
   parent,
@@ -94518,7 +94518,7 @@ var StatsGl = React70.forwardRef(function StatsGl2({
   return null;
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/useDepthBuffer.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/useDepthBuffer.js
 var React71 = __toESM(require_react());
 function useDepthBuffer({
   size: size2 = 256,
@@ -94552,7 +94552,7 @@ function useDepthBuffer({
   return depthFBO.depthTexture;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/useAspect.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/useAspect.js
 function useAspect(width, height, factor = 1) {
   const v5 = useThree((state) => state.viewport);
   const adaptedHeight = height * (v5.aspect > width / height ? v5.width / width : v5.height / height);
@@ -94560,7 +94560,7 @@ function useAspect(width, height, factor = 1) {
   return [adaptedWidth * factor, adaptedHeight * factor, 1];
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/useCamera.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/useCamera.js
 var React72 = __toESM(require_react());
 function useCamera(camera, props) {
   const pointer = useThree((state) => state.pointer);
@@ -94576,7 +94576,7 @@ function useCamera(camera, props) {
   return raycast2;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/DetectGPU.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/DetectGPU.js
 var React73 = __toESM(require_react());
 
 // ../node_modules/.pnpm/detect-gpu@5.0.70/node_modules/detect-gpu/dist/detect-gpu.esm.js
@@ -94731,7 +94731,7 @@ var f = ({ mobileTiers: c6 = [0, 15, 30, 60], desktopTiers: d2 = [0, 15, 30, 60]
   return P($, "BENCHMARK", C, y, L);
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/DetectGPU.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/DetectGPU.js
 var useDetectGPU = (props) => suspend(() => f(props), ["useDetectGPU"]);
 function DetectGPU({
   children,
@@ -94741,7 +94741,7 @@ function DetectGPU({
   return React73.createElement(React73.Fragment, null, children == null ? void 0 : children(result));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Bvh.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Bvh.js
 var React74 = __toESM(require_react());
 
 // ../node_modules/.pnpm/three-mesh-bvh@0.7.8_three@0.169.0/node_modules/three-mesh-bvh/src/core/Constants.js
@@ -99017,7 +99017,7 @@ var shaderIntersectFunction = `
 	${bvh_ray_functions}
 `;
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Bvh.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Bvh.js
 var isMesh = (child) => child.isMesh;
 function useBVH(mesh, options) {
   options = {
@@ -99095,7 +99095,7 @@ var Bvh = React74.forwardRef(({
   }, props), children);
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/useContextBridge.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/useContextBridge.js
 var React75 = __toESM(require_react());
 function useContextBridge(...contexts) {
   const cRef = React75.useRef([]);
@@ -99116,7 +99116,7 @@ function useContextBridge(...contexts) {
   ), []);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/useAnimations.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/useAnimations.js
 var React76 = __toESM(require_react());
 function useAnimations(clips, root) {
   const ref = React76.useRef();
@@ -99164,7 +99164,7 @@ function useAnimations(clips, root) {
   return api;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/useIntersect.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/useIntersect.js
 var React77 = __toESM(require_react());
 function useIntersect(onChange) {
   const ref = React77.useRef(null);
@@ -99195,7 +99195,7 @@ function useIntersect(onChange) {
   return ref;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/useBoxProjectedEnv.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/useBoxProjectedEnv.js
 var React78 = __toESM(require_react());
 var worldposReplace = (
   /* glsl */
@@ -99285,7 +99285,7 @@ function useBoxProjectedEnv(position2 = new Vector3(), size2 = new Vector3()) {
   return spread;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/BBAnchor.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/BBAnchor.js
 var React79 = __toESM(require_react());
 var boundingBox4 = new Box3();
 var boundingBoxSize = new Vector3();
@@ -99314,7 +99314,7 @@ var BBAnchor = ({
   }, props));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/TrailTexture.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/TrailTexture.js
 var React80 = __toESM(require_react());
 var import_react29 = __toESM(require_react());
 function smoothAverage(current, measurement, smoothing = 0.9) {
@@ -99457,10 +99457,10 @@ var TrailTexture = ({
   return React80.createElement(React80.Fragment, null, children == null ? void 0 : children(ret));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Example.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Example.js
 var React82 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Center.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Center.js
 var React81 = __toESM(require_react());
 var Center = React81.forwardRef(function Center2({
   children,
@@ -99522,7 +99522,7 @@ var Center = React81.forwardRef(function Center2({
   }, children)));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Example.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Example.js
 var Example = React82.forwardRef(({
   font,
   color = "#cbcbcb",
@@ -99558,10 +99558,10 @@ var Example = React82.forwardRef(({
   }), counter))), children);
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/SpriteAnimator.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/SpriteAnimator.js
 var React84 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Instances.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Instances.js
 var React83 = __toESM(require_react());
 
 // ../node_modules/.pnpm/react-composer@5.0.3_react@18.3.1/node_modules/react-composer/es/index.js
@@ -99591,7 +99591,7 @@ function renderRecursive(render, remaining, results) {
   );
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/helpers/deprecated.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/helpers/deprecated.js
 var setUpdateRange = (attribute, updateRange) => {
   if ("updateRanges" in attribute) {
     attribute.updateRanges[0] = updateRange;
@@ -99602,7 +99602,7 @@ var setUpdateRange = (attribute, updateRange) => {
 var LinearEncoding3 = 3e3;
 var sRGBEncoding3 = 3001;
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Instances.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Instances.js
 function isFunctionChild(value) {
   return typeof value === "function";
 }
@@ -99861,7 +99861,7 @@ var InstancedAttribute = React83.forwardRef(({
   });
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/SpriteAnimator.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/SpriteAnimator.js
 var context5 = React84.createContext(null);
 function useSpriteAnimator() {
   return React84.useContext(context5);
@@ -100231,7 +100231,7 @@ var SpriteAnimator = React84.forwardRef(({
   }, meshProps)))), children));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/CurveModifier.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/CurveModifier.js
 var React85 = __toESM(require_react());
 var CurveModifier = React85.forwardRef(({
   children,
@@ -100254,13 +100254,13 @@ var CurveModifier = React85.forwardRef(({
   }));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MeshDistortMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MeshDistortMaterial.js
 var React86 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/helpers/glsl/distort.vert.glsl.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/helpers/glsl/distort.vert.glsl.js
 var distort = "#define GLSLIFY 1\nvec3 mod289(vec3 x){return x-floor(x*(1.0/289.0))*289.0;}vec4 mod289(vec4 x){return x-floor(x*(1.0/289.0))*289.0;}vec4 permute(vec4 x){return mod289(((x*34.0)+1.0)*x);}vec4 taylorInvSqrt(vec4 r){return 1.79284291400159-0.85373472095314*r;}float snoise(vec3 v){const vec2 C=vec2(1.0/6.0,1.0/3.0);const vec4 D=vec4(0.0,0.5,1.0,2.0);vec3 i=floor(v+dot(v,C.yyy));vec3 x0=v-i+dot(i,C.xxx);vec3 g=step(x0.yzx,x0.xyz);vec3 l=1.0-g;vec3 i1=min(g.xyz,l.zxy);vec3 i2=max(g.xyz,l.zxy);vec3 x1=x0-i1+C.xxx;vec3 x2=x0-i2+C.yyy;vec3 x3=x0-D.yyy;i=mod289(i);vec4 p=permute(permute(permute(i.z+vec4(0.0,i1.z,i2.z,1.0))+i.y+vec4(0.0,i1.y,i2.y,1.0))+i.x+vec4(0.0,i1.x,i2.x,1.0));float n_=0.142857142857;vec3 ns=n_*D.wyz-D.xzx;vec4 j=p-49.0*floor(p*ns.z*ns.z);vec4 x_=floor(j*ns.z);vec4 y_=floor(j-7.0*x_);vec4 x=x_*ns.x+ns.yyyy;vec4 y=y_*ns.x+ns.yyyy;vec4 h=1.0-abs(x)-abs(y);vec4 b0=vec4(x.xy,y.xy);vec4 b1=vec4(x.zw,y.zw);vec4 s0=floor(b0)*2.0+1.0;vec4 s1=floor(b1)*2.0+1.0;vec4 sh=-step(h,vec4(0.0));vec4 a0=b0.xzyw+s0.xzyw*sh.xxyy;vec4 a1=b1.xzyw+s1.xzyw*sh.zzww;vec3 p0=vec3(a0.xy,h.x);vec3 p1=vec3(a0.zw,h.y);vec3 p2=vec3(a1.xy,h.z);vec3 p3=vec3(a1.zw,h.w);vec4 norm=taylorInvSqrt(vec4(dot(p0,p0),dot(p1,p1),dot(p2,p2),dot(p3,p3)));p0*=norm.x;p1*=norm.y;p2*=norm.z;p3*=norm.w;vec4 m=max(0.6-vec4(dot(x0,x0),dot(x1,x1),dot(x2,x2),dot(x3,x3)),0.0);m=m*m;return 42.0*dot(m*m,vec4(dot(p0,x0),dot(p1,x1),dot(p2,x2),dot(p3,x3)));}";
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MeshDistortMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MeshDistortMaterial.js
 var DistortMaterialImpl = class extends MeshPhysicalMaterial {
   constructor(parameters = {}) {
     super(parameters);
@@ -100325,7 +100325,7 @@ var MeshDistortMaterial = React86.forwardRef(({
   }, props));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MeshWobbleMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MeshWobbleMaterial.js
 var React87 = __toESM(require_react());
 var WobbleMaterialImpl = class extends MeshStandardMaterial {
   constructor(parameters = {}) {
@@ -100380,10 +100380,10 @@ var MeshWobbleMaterial = React87.forwardRef(({
   }, props));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MeshReflectorMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MeshReflectorMaterial.js
 var React88 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/materials/ConvolutionMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/materials/ConvolutionMaterial.js
 var ConvolutionMaterial = class extends ShaderMaterial {
   constructor(texelSize = new Vector2()) {
     super({
@@ -100477,7 +100477,7 @@ var ConvolutionMaterial = class extends ShaderMaterial {
   }
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/materials/BlurPass.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/materials/BlurPass.js
 var BlurPass = class {
   constructor({
     gl,
@@ -100544,7 +100544,7 @@ var BlurPass = class {
   }
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/materials/MeshReflectorMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/materials/MeshReflectorMaterial.js
 var MeshReflectorMaterial = class extends MeshStandardMaterial {
   constructor(parameters = {}) {
     super(parameters);
@@ -100798,7 +100798,7 @@ var MeshReflectorMaterial = class extends MeshStandardMaterial {
   }
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MeshReflectorMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MeshReflectorMaterial.js
 var MeshReflectorMaterial2 = React88.forwardRef(({
   mixBlur = 0,
   mixStrength = 1,
@@ -100961,11 +100961,11 @@ var MeshReflectorMaterial2 = React88.forwardRef(({
   }, reflectorProps, props));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MeshRefractionMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MeshRefractionMaterial.js
 var React89 = __toESM(require_react());
 var import_react31 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/materials/MeshRefractionMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/materials/MeshRefractionMaterial.js
 var MeshRefractionMaterial = shaderMaterial(
   {
     envMap: null,
@@ -101128,7 +101128,7 @@ var MeshRefractionMaterial = shaderMaterial(
   }`
 );
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MeshRefractionMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MeshRefractionMaterial.js
 var isCubeTexture2 = (def) => def && def.isCubeTexture;
 function MeshRefractionMaterial2({
   aberrationStrength = 0,
@@ -101188,13 +101188,13 @@ function MeshRefractionMaterial2({
   }, props));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MeshTransmissionMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MeshTransmissionMaterial.js
 var React90 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/materials/DiscardMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/materials/DiscardMaterial.js
 var DiscardMaterial = shaderMaterial({}, "void main() { }", "void main() { gl_FragColor = vec4(0.0, 0.0, 0.0, 0.0); discard;  }");
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MeshTransmissionMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MeshTransmissionMaterial.js
 var MeshTransmissionMaterialImpl = class extends MeshPhysicalMaterial {
   constructor(samples = 6, transmissionSampler = false) {
     super();
@@ -101567,7 +101567,7 @@ var MeshTransmissionMaterial = React90.forwardRef(({
   }));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MeshDiscardMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MeshDiscardMaterial.js
 var React91 = __toESM(require_react());
 var MeshDiscardMaterial = React91.forwardRef((props, fref) => {
   extend({
@@ -101578,7 +101578,7 @@ var MeshDiscardMaterial = React91.forwardRef((props, fref) => {
   }, props));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MultiMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MultiMaterial.js
 var React92 = __toESM(require_react());
 function MultiMaterial(props) {
   const group = React92.useRef(null);
@@ -101606,7 +101606,7 @@ function MultiMaterial(props) {
   }, props));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/PointMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/PointMaterial.js
 var React93 = __toESM(require_react());
 var opaque_fragment = version2 >= 154 ? "opaque_fragment" : "output_fragment";
 var PointMaterialImpl = class extends PointsMaterial {
@@ -101639,7 +101639,7 @@ var PointMaterial = React93.forwardRef((props, ref) => {
   }));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/softShadows.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/softShadows.js
 var React94 = __toESM(require_react());
 var pcss = ({
   focus = 0,
@@ -101780,7 +101780,7 @@ function SoftShadows({
   return null;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/shapes.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/shapes.js
 var React95 = __toESM(require_react());
 function create2(type, effect) {
   const El = type + "Geometry";
@@ -101837,7 +101837,7 @@ var Shape2 = create2("shape", ({
   geometry3.setAttribute("uv", new Float32BufferAttribute(uv, 2));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/RoundedBox.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/RoundedBox.js
 var React96 = __toESM(require_react());
 var eps = 1e-5;
 function createShape(width, height, radius0) {
@@ -101884,7 +101884,7 @@ var RoundedBox = React96.forwardRef(function RoundedBox2({
   }), children);
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/ScreenQuad.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/ScreenQuad.js
 var React97 = __toESM(require_react());
 function createScreenQuadGeometry() {
   const geometry3 = new BufferGeometry();
@@ -101906,7 +101906,7 @@ var ScreenQuad = React97.forwardRef(function ScreenQuad2({
   }, restProps), children);
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Resize.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Resize.js
 var React98 = __toESM(require_react());
 var Resize = React98.forwardRef(({
   children,
@@ -101942,7 +101942,7 @@ var Resize = React98.forwardRef(({
   }, children)));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Bounds.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Bounds.js
 var React99 = __toESM(require_react());
 var AnimationState = function(AnimationState2) {
   AnimationState2[AnimationState2["NONE"] = 0] = "NONE";
@@ -102182,7 +102182,7 @@ function useBounds() {
   return React99.useContext(context6);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/CameraShake.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/CameraShake.js
 var React100 = __toESM(require_react());
 var CameraShake = React100.forwardRef(({
   intensity = 1,
@@ -102236,7 +102236,7 @@ var CameraShake = React100.forwardRef(({
   return null;
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Float.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Float.js
 var React101 = __toESM(require_react());
 var Float = React101.forwardRef(({
   children,
@@ -102270,10 +102270,10 @@ var Float = React101.forwardRef(({
   }, children));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Stage.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Stage.js
 var React105 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Environment.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Environment.js
 var React102 = __toESM(require_react());
 
 // ../node_modules/.pnpm/@monogrid+gainmap-js@3.7.2_three@0.169.0/node_modules/@monogrid/gainmap-js/dist/QuadRenderer-BoVhsTnD.js
@@ -103387,7 +103387,7 @@ var HDRJPGLoader = class extends LoaderBaseWebGL {
   }
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/helpers/environment-assets.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/helpers/environment-assets.js
 var presetsObj = {
   apartment: "lebombo_1k.hdr",
   city: "potsdamer_platz_1k.hdr",
@@ -103401,7 +103401,7 @@ var presetsObj = {
   warehouse: "empty_warehouse_01_1k.hdr"
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/useEnvironment.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/useEnvironment.js
 var import_react32 = __toESM(require_react());
 var CUBEMAP_ROOT = "https://raw.githack.com/pmndrs/drei-assets/456060a26bbeb8fdf79326f224b6d99b8bcce736/hdri/";
 var isArray2 = (arr) => Array.isArray(arr);
@@ -103558,7 +103558,7 @@ function getLoader(extension) {
   return loader2;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Environment.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Environment.js
 var isRef = (obj) => obj.current && obj.current.isScene;
 var resolveScene = (scene) => isRef(scene) ? scene.current : scene;
 function setEnvProps(background, scene, defaultScene, texture, sceneProps = {}) {
@@ -103739,7 +103739,7 @@ function Environment(props) {
   return props.ground ? React102.createElement(EnvironmentGround, props) : props.map ? React102.createElement(EnvironmentMap, props) : props.children ? React102.createElement(EnvironmentPortal, props) : React102.createElement(EnvironmentCube, props);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/ContactShadows.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/ContactShadows.js
 var React103 = __toESM(require_react());
 var ContactShadows = React103.forwardRef(({
   scale: scale5 = 10,
@@ -103852,7 +103852,7 @@ var ContactShadows = React103.forwardRef(({
   }));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/AccumulativeShadows.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/AccumulativeShadows.js
 var React104 = __toESM(require_react());
 function isLight3(object) {
   return object.isLight;
@@ -104129,7 +104129,7 @@ vec3 texelOld = texture2D(previousShadowMap, vUv).rgb;
   }
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Stage.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Stage.js
 var presets = {
   rembrandt: {
     main: [1, 2, 1],
@@ -104254,7 +104254,7 @@ function Stage({
   }))), environment && React105.createElement(Environment, environmentProps));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Backdrop.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Backdrop.js
 var React106 = __toESM(require_react());
 var easeInExpo = (x) => x === 0 ? 0 : Math.pow(2, 10 * x - 10);
 function Backdrop({
@@ -104286,7 +104286,7 @@ function Backdrop({
   }), children));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Shadow.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Shadow.js
 var React107 = __toESM(require_react());
 var Shadow = React107.forwardRef(({
   fog = false,
@@ -104325,7 +104325,7 @@ var Shadow = React107.forwardRef(({
   })));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Caustics.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Caustics.js
 var React108 = __toESM(require_react());
 function createNormalMaterial(side = FrontSide) {
   const viewMatrix = {
@@ -104687,7 +104687,7 @@ var Caustics = React108.forwardRef(({
   }))));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Reflector.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Reflector.js
 var React109 = __toESM(require_react());
 var Reflector2 = React109.forwardRef(({
   mixBlur = 0,
@@ -104852,10 +104852,10 @@ var Reflector2 = React109.forwardRef(({
   }), children ? children("meshReflectorMaterial", reflectorProps) : React109.createElement("meshReflectorMaterial", reflectorProps));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/SpotLight.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/SpotLight.js
 var React110 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/materials/SpotLightMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/materials/SpotLightMaterial.js
 var SpotLightMaterial = class extends ShaderMaterial {
   constructor() {
     super({
@@ -104973,10 +104973,10 @@ var SpotLightMaterial = class extends ShaderMaterial {
   }
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/helpers/glsl/DefaultSpotlightShadowShadows.glsl.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/helpers/glsl/DefaultSpotlightShadowShadows.glsl.js
 var SpotlightShadowShader = "#define GLSLIFY 1\nvarying vec2 vUv;uniform sampler2D uShadowMap;uniform float uTime;void main(){vec3 color=texture2D(uShadowMap,vUv).xyz;gl_FragColor=vec4(color,1.);}";
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/SpotLight.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/SpotLight.js
 var isSpotLight = (child) => {
   return child == null ? void 0 : child.isSpotLight;
 };
@@ -105194,7 +105194,7 @@ var SpotLight2 = React110.forwardRef(({
   }));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Lightformer.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Lightformer.js
 var React111 = __toESM(require_react());
 var Lightformer = React111.forwardRef(({
   light,
@@ -105248,7 +105248,7 @@ var Lightformer = React111.forwardRef(({
   }, light)));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Sky.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Sky.js
 var React112 = __toESM(require_react());
 function calcPosFromAngles(inclination, azimuth, vector = new Vector3()) {
   const theta = Math.PI * (inclination - 0.5);
@@ -105283,7 +105283,7 @@ var Sky2 = React112.forwardRef(({
   }, props));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Stars.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Stars.js
 var React113 = __toESM(require_react());
 var StarfieldMaterial = class extends ShaderMaterial {
   constructor() {
@@ -105385,7 +105385,7 @@ var Stars = React113.forwardRef(({
   }));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Cloud.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Cloud.js
 var React114 = __toESM(require_react());
 var CLOUD_URL = "https://rawcdn.githack.com/pmndrs/drei-assets/9225a9f1fbd449d9411125c2f419b843d0308c9f/cloud.png";
 var parentMatrix2 = new Matrix4();
@@ -105604,7 +105604,7 @@ var Cloud = React114.forwardRef((props, fref) => {
   }, props)));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Sparkles.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Sparkles.js
 var React115 = __toESM(require_react());
 var SparklesImplMaterial = class extends ShaderMaterial {
   constructor() {
@@ -105767,7 +105767,7 @@ var Sparkles = React115.forwardRef(({
   }));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MatcapTexture.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MatcapTexture.js
 var React116 = __toESM(require_react());
 function getFormatString(format) {
   switch (format) {
@@ -105812,7 +105812,7 @@ var MatcapTexture = ({
   return React116.createElement(React116.Fragment, null, children == null ? void 0 : children(texture));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/NormalTexture.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/NormalTexture.js
 var React117 = __toESM(require_react());
 var NORMAL_ROOT = "https://rawcdn.githack.com/pmndrs/drei-assets/7a3104997e1576f83472829815b00880d88b32fb";
 var LIST_URL2 = "https://cdn.jsdelivr.net/gh/pmndrs/drei-assets@master/normals/normals.json";
@@ -105847,10 +105847,10 @@ var NormalTexture = ({
   return React117.createElement(React117.Fragment, null, children == null ? void 0 : children(ret));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Wireframe.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Wireframe.js
 var React119 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/materials/WireframeMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/materials/WireframeMaterial.js
 var React118 = __toESM(require_react());
 var WireframeMaterialShaders = {
   uniforms: {
@@ -106076,7 +106076,7 @@ function useWireframeUniforms(uniforms, props) {
   React118.useEffect(() => void (uniforms.backfaceStroke.value = props.backfaceStroke ? new Color(props.backfaceStroke) : uniforms.backfaceStroke.value), [props.backfaceStroke]);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Wireframe.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Wireframe.js
 function isWithGeometry(object) {
   return !!(object != null && object.geometry);
 }
@@ -106224,7 +106224,7 @@ function Wireframe2({
   return React119.createElement(WireframeWithoutCustomGeo, props);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/ShadowAlpha.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/ShadowAlpha.js
 var React120 = __toESM(require_react());
 function ShadowAlpha({
   opacity,
@@ -106318,7 +106318,7 @@ function ShadowAlpha({
   }));
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Points.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Points.js
 var React121 = __toESM(require_react());
 var _inverseMatrix = new Matrix4();
 var _ray4 = new Ray();
@@ -106515,7 +106515,7 @@ var Points2 = React121.forwardRef((props, forwardedRef) => {
   }));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Segments.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Segments.js
 var React122 = __toESM(require_react());
 var context9 = React122.createContext(null);
 var Segments = React122.forwardRef((props, forwardedRef) => {
@@ -106606,7 +106606,7 @@ var Segment = React122.forwardRef(({
   });
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Detailed.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Detailed.js
 var React123 = __toESM(require_react());
 var Detailed = React123.forwardRef(({
   children,
@@ -106636,7 +106636,7 @@ var Detailed = React123.forwardRef(({
   }, props), children);
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Preload.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Preload.js
 var React124 = __toESM(require_react());
 function Preload({
   all,
@@ -106672,7 +106672,7 @@ function Preload({
   return null;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/BakeShadows.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/BakeShadows.js
 var import_react33 = __toESM(require_react());
 function BakeShadows() {
   const gl = useThree((state) => state.gl);
@@ -106686,7 +106686,7 @@ function BakeShadows() {
   return null;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/meshBounds.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/meshBounds.js
 var _inverseMatrix2 = new Matrix4();
 var _ray5 = new Ray();
 var _sphere5 = new Sphere();
@@ -106710,7 +106710,7 @@ function meshBounds(raycaster, intersects) {
   });
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/AdaptiveDpr.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/AdaptiveDpr.js
 var React125 = __toESM(require_react());
 function AdaptiveDpr({
   pixelated
@@ -106734,7 +106734,7 @@ function AdaptiveDpr({
   return null;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/AdaptiveEvents.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/AdaptiveEvents.js
 var React126 = __toESM(require_react());
 function AdaptiveEvents() {
   const get = useThree((state) => state.get);
@@ -106752,7 +106752,7 @@ function AdaptiveEvents() {
   return null;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/PerformanceMonitor.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/PerformanceMonitor.js
 var React127 = __toESM(require_react());
 var import_react34 = __toESM(require_react());
 var context10 = (0, import_react34.createContext)(null);
@@ -106859,7 +106859,7 @@ function usePerformanceMonitor({
   (0, import_react34.useLayoutEffect)(() => api.subscribe(ref), [api]);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/RenderTexture.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/RenderTexture.js
 var React128 = __toESM(require_react());
 var RenderTexture = React128.forwardRef(({
   children,
@@ -106948,7 +106948,7 @@ function Container({
   return React128.createElement(React128.Fragment, null, children);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/RenderCubeTexture.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/RenderCubeTexture.js
 var React129 = __toESM(require_react());
 var RenderCubeTexture = React129.forwardRef(({
   children,
@@ -107036,7 +107036,7 @@ function Container2({
   return React129.createElement(React129.Fragment, null, children);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Mask.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Mask.js
 var React130 = __toESM(require_react());
 var Mask = React130.forwardRef(({
   id = 1,
@@ -107075,7 +107075,7 @@ function useMask(id, inverse2 = false) {
   };
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/Fisheye.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/Fisheye.js
 var React131 = __toESM(require_react());
 function Fisheye({
   renderPriority = 1,
@@ -107151,7 +107151,7 @@ function UpdateCubeCamera({
   return null;
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/core/MeshPortalMaterial.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/core/MeshPortalMaterial.js
 var React132 = __toESM(require_react());
 var PortalMaterialImpl = shaderMaterial({
   blur: 0,
@@ -107626,10 +107626,10 @@ var makeSDFGenerator = (clientWidth, clientHeight, renderer) => {
   };
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/View.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/View.js
 var React134 = __toESM(require_react());
 
-// ../node_modules/.pnpm/tunnel-rat@0.1.2_@types+react@18.3.31_immer@10.2.0_react@18.3.1/node_modules/tunnel-rat/dist/index.js
+// ../node_modules/.pnpm/tunnel-rat@0.1.2_@types+rea_22e63699695ca4e4952ab6996be1f4c2/node_modules/tunnel-rat/dist/index.js
 var import_react36 = __toESM(require_react());
 
 // ../node_modules/.pnpm/zustand@4.5.7_@types+react@18.3.31_immer@10.2.0_react@18.3.1/node_modules/zustand/esm/vanilla.mjs
@@ -107701,7 +107701,7 @@ var createImpl = (createState) => {
 };
 var create3 = (createState) => createState ? createImpl(createState) : createImpl;
 
-// ../node_modules/.pnpm/tunnel-rat@0.1.2_@types+react@18.3.31_immer@10.2.0_react@18.3.1/node_modules/tunnel-rat/dist/index.js
+// ../node_modules/.pnpm/tunnel-rat@0.1.2_@types+rea_22e63699695ca4e4952ab6996be1f4c2/node_modules/tunnel-rat/dist/index.js
 var _window$document;
 var _window$navigator;
 var useIsomorphicLayoutEffect2 = typeof window !== "undefined" && ((_window$document = window.document) != null && _window$document.createElement || ((_window$navigator = window.navigator) == null ? void 0 : _window$navigator.product) === "ReactNative") ? import_react36.default.useLayoutEffect : import_react36.default.useEffect;
@@ -107743,7 +107743,7 @@ function tunnel() {
   };
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/View.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/View.js
 var isOrthographicCamera2 = (def) => def && def.isOrthographicCamera;
 var col2 = new Color();
 var tracked = tunnel();
@@ -108008,17 +108008,17 @@ var View = (() => {
   return _View;
 })();
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/pivotControls/index.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/pivotControls/index.js
 var React140 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/pivotControls/AxisArrow.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/pivotControls/AxisArrow.js
 var React136 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/pivotControls/context.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/pivotControls/context.js
 var React135 = __toESM(require_react());
 var context11 = React135.createContext(null);
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/pivotControls/AxisArrow.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/pivotControls/AxisArrow.js
 var vec1 = new Vector3();
 var vec2 = new Vector3();
 var calculateOffset = (clickPoint, normal2, rayStart, rayDir) => {
@@ -108201,7 +108201,7 @@ var AxisArrow = ({
   }))));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/pivotControls/AxisRotator.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/pivotControls/AxisRotator.js
 var React137 = __toESM(require_react());
 var clickDir = new Vector3();
 var intersectionDir = new Vector3();
@@ -108409,7 +108409,7 @@ var AxisRotator = ({
   }));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/pivotControls/PlaneSlider.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/pivotControls/PlaneSlider.js
 var React138 = __toESM(require_react());
 var decomposeIntoBasis = (e1, e2, offset) => {
   const i1 = Math.abs(e1.x) >= Math.abs(e1.y) && Math.abs(e1.x) >= Math.abs(e1.z) ? 0 : Math.abs(e1.y) >= Math.abs(e1.x) && Math.abs(e1.y) >= Math.abs(e1.z) ? 1 : 2;
@@ -108598,7 +108598,7 @@ var PlaneSlider = ({
   })));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/pivotControls/ScalingSphere.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/pivotControls/ScalingSphere.js
 var React139 = __toESM(require_react());
 var vec12 = new Vector3();
 var vec22 = new Vector3();
@@ -108778,7 +108778,7 @@ var ScalingSphere = ({
   }))));
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/pivotControls/index.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/pivotControls/index.js
 var mL0 = new Matrix4();
 var mW0 = new Matrix4();
 var mP = new Matrix4();
@@ -108975,7 +108975,7 @@ var PivotControls = React140.forwardRef(({
   }, children))));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/ScreenVideoTexture.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/ScreenVideoTexture.js
 var React141 = __toESM(require_react());
 var import_react37 = __toESM(require_react());
 var ScreenVideoTexture = (0, import_react37.forwardRef)(({
@@ -108998,7 +108998,7 @@ var ScreenVideoTexture = (0, import_react37.forwardRef)(({
   }));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/WebcamVideoTexture.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/WebcamVideoTexture.js
 var React142 = __toESM(require_react());
 var import_react38 = __toESM(require_react());
 var WebcamVideoTexture = (0, import_react38.forwardRef)(({
@@ -109024,11 +109024,11 @@ var WebcamVideoTexture = (0, import_react38.forwardRef)(({
   }));
 });
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/FaceControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/FaceControls.js
 var React145 = __toESM(require_react());
 var import_react40 = __toESM(require_react());
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/Facemesh.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/Facemesh.js
 var React143 = __toESM(require_react());
 var defaultLookAt = new Vector3(0, 0, -1);
 var normal = function() {
@@ -113487,7 +113487,7 @@ var FacemeshDatas = {
   }
 };
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/FaceLandmarker.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/FaceLandmarker.js
 var React144 = __toESM(require_react());
 var import_react39 = __toESM(require_react());
 var FaceLandmarkerContext = (0, import_react39.createContext)({});
@@ -113532,7 +113532,7 @@ function useFaceLandmarker() {
   return (0, import_react39.useContext)(FaceLandmarkerContext);
 }
 
-// ../node_modules/.pnpm/@react-three+drei@9.122.0_@react-three+fiber@8.18.0_@types+react@18.3.31_react-dom@18.3.1_rea_wb7sqjv4ksrs7c7eulfcwgofai/node_modules/@react-three/drei/web/FaceControls.js
+// ../node_modules/.pnpm/@react-three+drei@9.122.0_@_d713fc1726f931e4a42e8eafe1ccc9cc/node_modules/@react-three/drei/web/FaceControls.js
 function mean2(v13, v22) {
   return v13.clone().add(v22).multiplyScalar(0.5);
 }

@@ -21,7 +21,7 @@ const checks = [
   ['safe auth health endpoint exposes readiness without secret values', /signupReady/.test(health) && /loginReady/.test(health) && !/SERVICE_ROLE_KEY\s*:\s*serviceRoleKey/.test(health)],
   ['standalone Node backend mounts signup and login endpoints', /path === '\/api\/auth\/signup'/.test(backend) && /path === '\/api\/auth\/login'/.test(backend)],
   ['server environment example documents Supabase server secrets', /SUPABASE_SECRET_KEY/.test(serverEnv) && /SUPABASE_PUBLISHABLE_KEY/.test(serverEnv) && /GEMINI_API_KEY/.test(serverEnv)],
-  ['signup timeout warns against creating a duplicate account', /لا تنشئ حسابًا جديدًا/.test(route)],
+  ['signup timeout warns against creating a duplicate account', /Do not create another account/.test(route)],
 ];
 for (const [name, ok] of checks) console.log(`${ok ? 'PASS' : 'FAIL'} ${name}`);
 const failed = checks.filter(([, ok]) => !ok);

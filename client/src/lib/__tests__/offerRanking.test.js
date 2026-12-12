@@ -20,7 +20,8 @@ describe('shared price policy', () => {
         expect(isPriceStale('', now)).toBe(true);
         expect(isPriceStale('not-a-date', now)).toBe(true);
         expect(isPriceStale('2026-11-18T11:30:00.000Z', now)).toBe(false);
-        expect(isPriceStale('2026-11-17T10:00:00.000Z', now)).toBe(true);
+        expect(isPriceStale('2026-11-16T10:00:00.000Z', now)).toBe(true);
+        expect(isPriceStale('2026-11-17T10:00:00.000Z', now)).toBe(false);
         expect(isPriceStale('2026-11-19T10:00:00.000Z', now)).toBe(true);
     });
     it('prefers a fresh quote over an older cheaper quote for the same stock state', () => {

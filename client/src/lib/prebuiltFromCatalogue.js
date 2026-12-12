@@ -96,6 +96,9 @@ function toBuild(spec, catalogue, rules, language) {
      */
     const hasPowerSource = items.some((item) => (item.category === 'cpu' || item.category === 'gpu') && (item.powerDrawWatts ?? 0) > 0);
     const compatibility = evaluateCompatibility(byCategory, rules);
+    // A configuration the rule engine rejects is not a recommendation.
+    if (compatibility.errors.length > 0)
+        return null;
     const score = calculateBuildScore({
         items: byCategory,
         compatibility,
@@ -114,6 +117,12 @@ function toBuild(spec, catalogue, rules, language) {
         totalPowerWatts: hasPowerSource ? totalWatts + Math.round(items.length * 5) : 0,
         buildScore: score.total,
         scoreBreakdown: score.breakdown ?? EMPTY_BREAKDOWN,
+        // Per-part status for the detail page: the badge is read from this, not assumed.
+        compatibility: {
+            errors: compatibility.errors,
+            warnings: compatibility.warnings,
+            unverified: compatibility.unverified ?? [],
+        },
         isPublic: true,
         componentIds: items.map((item) => item.id),
         createdAt: new Date().toISOString(),

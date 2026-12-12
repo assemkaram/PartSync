@@ -24,6 +24,7 @@ import { useComponents, useCategoryCounts } from '@/hooks/useComponents';
 import { useCompatibilityRules } from '@/hooks/useCatalogue';
 import { evaluateCompatibility } from '@/lib/compatibility/engine';
 import { passesCompatibilityFilter } from '@/lib/compatibility/filter';
+import { isEligibleForBuild } from '@/lib/categoryRules';
 import { useCompatibilityMessage } from '@/lib/i18nCompatibility';
 import { useBuildStore } from '@/store/useBuildStore';
 import { summariseOffers } from '@/services/retailers/aggregator';
@@ -109,6 +110,8 @@ export default function Builder() {
             // available yet, keep the candidate visible with its neutral
             // `unverified` badge; otherwise GPU/PSU categories with no selected peer
             // disappear from the entire list when the toggle is enabled.
+            if (!isEligibleForBuild(component))
+                return false;
             const status = compatibilityById.get(component.id);
             return passesCompatibilityFilter(status, onlyCompatible);
         });

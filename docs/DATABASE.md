@@ -1,80 +1,82 @@
 <!-- TEAM P02 | STEP P02-017 | Review this file, then remove this marker only. -->
 
-# partsync — قاعدة البيانات وSupabase
+# partsync — database and Supabase
 
-قاعدة البيانات PostgreSQL على Supabase. **ملفات SQL داخل `server/supabase/migrations/` هي المصدر النهائي للمخطط وسياسات RLS**؛ هذا المستند خريطة تشغيل وليس بديلًا عن مراجعة SQL قبل أي تعديل.
+The database is PostgreSQL on Supabase. **The SQL files in `server/supabase/migrations/` are the final source for the schema and the RLS policies**; this document is an operating map, not a substitute for reading the SQL before a change.
 
-## حدود المجلدات
+## Folder boundaries
 
-- `server/supabase/migrations/`: تغييرات قاعدة البيانات المتسلسلة.
-- `server/supabase/seed.sql`: بيانات أولية/تجريبية للمشروع، وليست مصدر أسعار المتاجر الحالية.
-- `server/supabase/functions/`: وظائف Supabase Edge المكتوبة بـ JavaScript/Deno.
-- `server/supabase/config.toml`: إعدادات Supabase CLI.
-- `server/scripts/`: أدوات التحقق من البيانات والأسعار والـ API.
+- `server/supabase/migrations/`: the ordered database changes.
+- `server/supabase/seed.sql`: initial/demo data for the project, not a source for current retailer prices.
+- `server/supabase/functions/`: Supabase Edge Functions written in JavaScript/Deno.
+- `server/supabase/config.toml`: Supabase CLI settings.
+- `server/scripts/`: data, price and API verification tools.
 
-## سجل migrations الحالي
+## Current migration log
 
-يحتوي المستودع على السلسلة التالية. لا تعدّل migration سبق تطبيقه على بيئة مشتركة؛ أضف ملفًا جديدًا برقم تالٍ بدلًا منه.
+The repository carries the following series. Never edit a migration that has already been applied to a shared environment; add a new file with the next number instead.
 
-| الملف                                   | الغرض العام                                                                                          |
-| --------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| `001_initial_schema.sql`                | الجداول الأساسية للمكونات والتجميعات وقواعد التوافق والتنبيهات والمجتمع، مع الدوال والفهارس الأساسية |
-| `002_catalogue_rls.sql`                 | أدوار تحرير الكتالوج وسياسات الكتابة المقيدة                                                         |
-| `003_1_performance_data.sql`            | بيانات الأداء وFPS وتقديرات FPS واستخدام AI                                                          |
-| `003_2_fps_benchmarks_seed.sql`         | بيانات FPS المرجعية الأولية                                                                          |
-| `004_chat.sql`                          | جلسات المحادثة والرسائل وسياسات الملكية                                                              |
-| `005_ratings.sql`                       | تقييمات التجميعات وتحديث متوسطات المجتمع وعدّاد المشاهدات                                            |
-| `006_fix_storage_rule.sql`              | تصحيح سياسة التخزين                                                                                  |
-| `007_i18n_content.sql`                  | محتوى متعدد اللغات                                                                                   |
-| `008_retailer_products.sql`             | منتجات المتاجر وسجلات مزامنتها                                                                       |
-| `009_retailer_cron.sql`                 | جدولة مهام مزامنة المتاجر                                                                            |
-| `010_price_units.sql`                   | توحيد وحدات/عملات الأسعار                                                                            |
-| `011_atomic_ai_usage_quota.sql`         | استهلاك حصص AI بطريقة ذرية                                                                           |
-| `012_legacy_build_prices_egp.sql`       | معالجة أسعار التجميعات القديمة إلى EGP                                                               |
-| `013_authenticated_ai_quota.sql`        | حصة AI للمستخدم المسجل الحالي والتحقق من هويته                                                       |
-| `014_guest_ai_quota.sql`                | حصص AI للزوار مع بصمة مجزأة                                                                          |
-| `015_username_signup_rate_limit.sql`    | الحد من محاولات إنشاء الحساب باسم المستخدم                                                           |
-| `016_retailer_build_item_snapshots.sql` | حفظ نسخة بيانات القطع داخل عناصر التجميعة لحماية السجلات من تغير الكتالوج                            |
+| File                                    | Purpose                                                                                                    |
+| --------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `001_initial_schema.sql`                | Core tables for components, builds, compatibility rules, alerts and community, with their functions and indexes |
+| `002_catalogue_rls.sql`                 | Catalogue editor roles and restricted write policies                                                        |
+| `003_1_performance_data.sql`            | Performance data, FPS, FPS estimates and AI usage                                                           |
+| `003_2_fps_benchmarks_seed.sql`         | Initial reference FPS data                                                                                  |
+| `004_chat.sql`                          | Chat sessions, messages and ownership policies                                                              |
+| `005_ratings.sql`                       | Build ratings, community averages and the view counter                                                      |
+| `006_fix_storage_rule.sql`              | Storage policy fix                                                                                          |
+| `007_i18n_content.sql`                  | Multilingual content                                                                                        |
+| `008_retailer_products.sql`             | Retailer products and their sync runs                                                                       |
+| `009_retailer_cron.sql`                 | Scheduling for the retailer sync jobs                                                                       |
+| `010_price_units.sql`                   | Price units and currencies                                                                                  |
+| `011_atomic_ai_usage_quota.sql`         | Atomic AI quota consumption                                                                                 |
+| `012_legacy_build_prices_egp.sql`       | Legacy build prices converted to EGP                                                                        |
+| `013_authenticated_ai_quota.sql`        | AI quota for the signed-in user and identity checks                                                         |
+| `014_guest_ai_quota.sql`                | Guest AI quota with a hashed fingerprint                                                                    |
+| `015_username_signup_rate_limit.sql`    | Rate limit on account creation by username                                                                  |
+| `016_retailer_build_item_snapshots.sql` | Part data stored inside build items so records survive catalogue changes                                    |
+| `017_retailer_cron_secret_key.sql`      | Secret key used by the scheduled retailer job                                                               |
+| `018_build_items_retailer_skus.sql`     | Build items keyed by retailer SKU, plus the build budget column                                             |
 
-## الكيانات الرئيسية
+## Main entities
 
-تعرض migrations تفاصيل الأعمدة والفهارس والعلاقات الفعلية. تشمل مجموعات البيانات الأساسية:
+The migrations hold the real columns, indexes and relationships. The core data groups are:
 
-- **الكتالوج والتوافق:** `components`, `compatibility_rules`.
-- **التجميعات:** `builds`, `build_items`, وسجلات العناصر المحفوظة/نسخ القطع حسب migration 016.
-- **المجتمع والتقييمات:** `community_builds`, `build_ratings`.
-- **الأداء:** `fps_benchmarks`, `ai_fps_estimates`.
-- **المحادثات:** `chat_sessions`, `chat_messages`.
-- **المتاجر:** `retailer_products`, `retailer_sync_runs`.
-- **الاستخدام والأمان:** `ai_usage`, `ai_guest_usage`, `username_signup_attempts`.
+- **Catalogue and compatibility:** `components`, `compatibility_rules`.
+- **Builds:** `builds`, `build_items`, plus the part snapshots stored by migration 016.
+- **Community and ratings:** `community_builds`, `build_ratings`.
+- **Performance:** `fps_benchmarks`, `ai_fps_estimates`.
+- **Chat:** `chat_sessions`, `chat_messages`.
+- **Retailers:** `retailer_products`, `retailer_sync_runs`.
+- **Usage and safety:** `ai_usage`, `ai_guest_usage`, `username_signup_attempts`.
 
-تُدار صلاحيات القراءة والكتابة من خلال RLS والسياسات الموجودة في migrations. لا تعطّل RLS لحل مشكلة في الواجهة، ولا تضع `SUPABASE_SECRET_KEY` في متغيرات العميل أو ملفات `VITE_*`.
+Read and write access is governed by RLS and the policies in the migrations. Never disable RLS to work around a UI problem, and never put `SUPABASE_SECRET_KEY` into client variables or `VITE_*` files.
 
-## تشغيل محلي
+## Running locally
 
-نفّذ أوامر Supabase CLI من جذر المشروع أو من مجلد `server/` مع التأكد من تحديد المشروع المقصود:
+Run the Supabase CLI commands from the project root or from `server/`, and make sure the intended project is selected:
 
 ```bash
 supabase start
 supabase db reset
 ```
 
-`db reset` يعيد إنشاء قاعدة Supabase المحلية ويطبّق migrations وملف seed وفق إعدادات CLI؛ لا تستخدمه على قاعدة البيانات البعيدة.
+`db reset` recreates the local Supabase database and applies the migrations and the seed file according to the CLI settings; never use it on the remote database.
 
-## نشر migrations على مشروع مستضاف
+## Deploying migrations to a hosted project
 
 ```bash
 supabase link --project-ref <your-project-ref>
 supabase db push
 ```
 
-راجع قائمة migrations قبل الدفع، واحتفظ بنسخة احتياطية وفق سياسة المشروع. لا تشغّل `db reset` على الإنتاج.
+Review the migration list before pushing and keep a backup according to the project policy. Never run `db reset` against production.
 
-## تحديث بيانات المشروع
+## Updating project data
 
-- مزامنة المتاجر تتم عبر `server/supabase/functions/retailer-sync/` وجدول `retailer_products`.
-- بيانات JSON في `client/public/data/` نسخة احتياطية/لقطة ثابتة للتحميل عند تعذر المصدر المباشر، وليست ضمانًا لحداثة السعر.
-- كل تعديل في مصدر السعر أو شكل بيانات المنتج يجب أن يمر عبر اختبارات سلامة الأسعار والكتالوج قبل الدمج.
+- Retailer sync runs through `server/supabase/functions/retailer-sync/` into the `retailer_products` table.
+- The JSON data in `client/public/data/` is a fallback snapshot for when the live source is unavailable, not a guarantee of a fresh price.
+- Every change to a price source or to the shape of product data must pass the price and catalogue checks before it is merged.
 
 ```bash
 node server/scripts/verify-catalogue-categories.mjs
@@ -82,6 +84,6 @@ node server/scripts/verify-catalogue-specs.mjs
 node server/scripts/verify-price-integrity.mjs
 ```
 
-## JavaScript وليس TypeScript
+## JavaScript, not TypeScript
 
-تطبيق العميل والخادم مكتوب بـ JavaScript/JSX. لا توجد مجلدات تعريفات `database.ts` أو خطوة `supabase gen types typescript`. عند تغيير قاعدة البيانات، حدّث استهلاك البيانات والتحويلات في ملفات JavaScript مثل `client/src/services/componentsService.js` واختبر عقد البيانات؛ لا تضف ملفات TypeScript.
+The client and the server are written in JavaScript/JSX. There are no `database.ts` type folders and no `supabase gen types typescript` step. When the database changes, update the data access and the mapping in JavaScript files such as `client/src/services/componentsService.js` and test the data contract; do not add TypeScript files.

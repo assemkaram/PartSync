@@ -22,7 +22,6 @@ export async function estimateBuildFps({ items = {}, game = '', resolution = '14
     try {
         const result = await geminiClient.structured({
             tier: 'quality',
-            model: 'quality',
             systemInstruction: buildPerfEstimatorPrompt({
                 gpu: items?.gpu?.name,
                 cpu: items?.cpu?.name,

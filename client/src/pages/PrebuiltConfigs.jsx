@@ -29,6 +29,11 @@ export default function PrebuiltConfigs() {
     const { data: catalogue = [], isLoading } = useComponents();
     const { data: rules = [] } = useCompatibilityRules();
     const prebuilts = useMemo(() => buildPrebuilts(catalogue, rules, language), [catalogue, rules, language]);
+    // Only the use cases that actually produced a configuration are offered.
+    const filters = useMemo(() => {
+        const present = new Set(prebuilts.map((build) => build.useCase));
+        return PREBUILT_FILTERS.filter((item) => item.id === 'all' || present.has(item.id));
+    }, [prebuilts]);
     const builds = useMemo(() => filter === 'all'
         ? prebuilts
         : prebuilts.filter((build) => build.useCase === filter), [filter, prebuilts]);
@@ -44,7 +49,7 @@ export default function PrebuiltConfigs() {
       </div>
 
       <div className="mt-3 flex items-center gap-1 overflow-x-auto rounded-xl border border-border bg-surface/60 p-1 no-scrollbar">
-        {PREBUILT_FILTERS.map((item) => {
+        {filters.map((item) => {
             const active = filter === item.id;
             return (<button key={item.id} type="button" onClick={() => setFilter(item.id)} className={cn('relative shrink-0 rounded-lg px-3.5 py-1.5 text-sm font-medium transition-colors', active ? 'text-foreground' : 'text-muted-foreground hover:text-foreground')}>
               {active && (<motion.span layoutId="prebuilt-filter-indicator" className="absolute inset-0 rounded-lg border border-border-strong bg-surface-elevated" transition={spring}/>)}

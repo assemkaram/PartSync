@@ -126,11 +126,11 @@ check('AI catalogue shortlist includes low-cost, high-performance and best-value
   assert.match(candidateShortlist, /performance/);
   assert.match(candidateShortlist, /value/);
   assert.match(aiTools, /selectBudgetBalancedCandidates\(await this\.catalogue\(category\), budget, perCategory\)/);
-  assert.match(aiTools, /selectBudgetBalancedCandidates\([\s\S]*?12/);
+  assert.match(aiTools, /selectBudgetBalancedCandidates\(rows, budget, perCategory/);
 });
 check('Backend proxy allows the Gemini 3.8 quality-tier model', () => {
   assert.ok(proxy.includes('gemini-3\\.8-flash'));
-  assert.match(agent, /model: 'quality'/);
+  assert.match(agent, /tier: 'quality'/);
 });
 check('Smart Builder preserves parallel tool results before finalisation', () => {
   assert.match(agent, /contents\.push\(\{\s*role:\s*'user',\s*parts:\s*responseParts\s*\}\)/s);

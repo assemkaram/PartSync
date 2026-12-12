@@ -2641,7 +2641,7 @@ var urlAttributes = {
   ]
 };
 
-// ../node_modules/.pnpm/react-markdown@10.1.0_@types+react@18.3.31_react@18.3.1_supports-color@7.2.0/node_modules/react-markdown/lib/index.js
+// ../node_modules/.pnpm/react-markdown@10.1.0_@type_75c65ddddf35b6bc1761072ec75cc2ed/node_modules/react-markdown/lib/index.js
 var import_jsx_runtime = __toESM(require_jsx_runtime(), 1);
 var import_react = __toESM(require_react(), 1);
 
@@ -7079,7 +7079,7 @@ function isUint8Array2(value) {
   );
 }
 
-// ../node_modules/.pnpm/react-markdown@10.1.0_@types+react@18.3.31_react@18.3.1_supports-color@7.2.0/node_modules/react-markdown/lib/index.js
+// ../node_modules/.pnpm/react-markdown@10.1.0_@type_75c65ddddf35b6bc1761072ec75cc2ed/node_modules/react-markdown/lib/index.js
 var changelog = "https://github.com/remarkjs/react-markdown/blob/main/changelog.md";
 var emptyPlugins = [];
 var emptyRemarkRehypeOptions = { allowDangerousHtml: true };
