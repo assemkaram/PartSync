@@ -4,7 +4,7 @@ PartSync is an AI-assisted PC builder. It helps you choose components for a cust
 
 ## Live Demo
 
-Try PartSync here: [[https://part-sync-five.vercel.app/](https://part-sync-sigma.vercel.app/)]
+Try PartSync here: [https://part-sync-five.vercel.app/](https://part-sync-sigma.vercel.app/)
 
 ## Design
 
