@@ -1,66 +1,6 @@
 {
-  "capturedAt": "2026-12-27T09:50:43.736Z",
+  "capturedAt": "2026-12-29T10:27:44.782Z",
   "products": [
-    {
-      "retailerId": "alfrensia",
-      "externalId": "aerocool-abyss-l240r-digi-280w-tdp-argb-black-aio-liquid-cpu-cooler",
-      "name": "Aerocool Abyss L240R Digi 280W TDP ARGB Black AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 3499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/aerocool-abyss-l240r-digi-280w-tdp-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/Aerocool-Abyss-L240R-Digi-280W-TDP-ARGB-Black-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "aerocool-abyss-l240r-digi-280w-tdp-argb-white-aio-liquid-cpu-cooler",
-      "name": "Aerocool Abyss L240R Digi 280W TDP ARGB White AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 3600,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/aerocool-abyss-l240r-digi-280w-tdp-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/Aerocool-Abyss-L240R-Digi-280W-TDP-ARGB-White-AIO-Liquid-CPU-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "aerocool-abyss-l360r-digi-360mm-argb-temp-display-black-cpu-liquid-cooler",
-      "name": "Aerocool Abyss L360R Digi 360mm Argb Temp Display Black Cpu Liquid Cooler",
-      "category": "cooling",
-      "priceEgp": 4768,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/aerocool-abyss-l360r-digi-360mm-argb-temp-display-black-cpu-liquid-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/Aerocool-Abyss-L360R-Digi-360mm-Argb-Temp-Display-Black-Cpu-Liquid-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "aerocool-abyss-l360r-digi-360mm-argb-temp-display-white-cpu-liquid-cooler",
-      "name": "Aerocool Abyss L360R Digi 360mm Argb Temp Display White Cpu Liquid Cooler",
-      "category": "cooling",
-      "priceEgp": 4988,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/aerocool-abyss-l360r-digi-360mm-argb-temp-display-white-cpu-liquid-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/Aerocool-Abyss-L360R-Digi-360mm-Argb-Temp-Display-White-Cpu-Liquid-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
     {
       "retailerId": "alfrensia",
       "externalId": "aerocool-air-frost-4-air-cpu-cooler",
@@ -146,21 +86,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/aerocool-cylon-4f-white-air-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/02/back-wahit-1-copy.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "aerocool-icicle-al60c-265w-tdp-dual-tower-argb-pwm-black-air-cooler",
-      "name": "Aerocool Icicle AL60C 265W TDP Dual Tower ARGB PWM Black Air Cooler",
-      "category": "cooling",
-      "priceEgp": 1999,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/aerocool-icicle-al60c-265w-tdp-dual-tower-argb-pwm-black-air-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Aerocool-Icicle-AL60C-265W-TDP-Dual-Tower-ARGB-PWM-Black-Air-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -291,7 +216,7 @@
       "externalId": "intel-lga-air-cpu-cooler",
       "name": "AMD Cpu Cooler",
       "category": "cooling",
-      "priceEgp": 483,
+      "priceEgp": 350,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/intel-lga-air-cpu-cooler/",
@@ -341,21 +266,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/antec-frigusair-400-argb-air-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/10/Antec-FrigusAir-400-ARGB-Air-Cpu-Cooler.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "antec-skeleton-360mm-radiator-skeleton-frame-pump-3-120mm-argb-pwm-fans-liquid-cpu-cooler",
-      "name": "Antec Skeleton 360mm Radiator Skeleton Frame Pump 3 120mm ARGB PWM Fans Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 3299,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/antec-skeleton-360mm-radiator-skeleton-frame-pump-3-120mm-argb-pwm-fans-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/Antec-Skeleton-360mm-Radiator-Skeleton-Frame-Pump-3-120mm-ARGB-PWM-Fans-Liquid-CPU-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -528,36 +438,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "apnx-lc1-d-360-320w-tdp-ips-lcd-argb-black-aio-liquid-cpu-cooler",
-      "name": "Apnx LC1 D 360 320W TDP IPS LCD ARGB Black AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 5999,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/apnx-lc1-d-360-320w-tdp-ips-lcd-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Apnx-LC1-D-360-320W-TDP-IPS-LCD-ARGB-Black-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "apnx-lc1-d-360-320w-tdp-ips-lcd-argb-white-aio-liquid-cpu-cooler",
-      "name": "Apnx LC1 D 360 320W TDP IPS LCD ARGB White AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 6299,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/apnx-lc1-d-360-320w-tdp-ips-lcd-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Apnx-LC1-D-360-320W-TDP-IPS-LCD-ARGB-White-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "arctic-freezer-36-air-cpu-cooler",
       "name": "Arctic Freezer 36 Air Cpu Cooler",
       "category": "cooling",
@@ -641,21 +521,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/arctic-freezer-4u-m-4u-single-tower-air-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/10/Arctic-Freezer-4U-M-4U-Single-Tower-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "arctic-freezer-8i-co-compact-intel-lga1851-lga1700-100mm-pwm-dual-ball-bearing-cpu-cooler",
-      "name": "Arctic Freezer 8i CO Compact Intel LGA1851 LGA1700 100mm PWM Dual Ball Bearing CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 950,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/arctic-freezer-8i-co-compact-intel-lga1851-lga1700-100mm-pwm-dual-ball-bearing-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/02/Arctic-Freezer-8i-CO-Compact-Intel-LGA1851-LGA1700-100mm-PWM-Dual-Ball-Bearing-CPU-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -858,21 +723,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "arctic-liquid-freezer-iii-pro-240-argb-pwm-3000rpm-multi-compatible-rev-2-white-liquid-cpu-cooler",
-      "name": "Arctic Liquid Freezer III Pro 240 ARGB PWM 3000RPM Multi Compatible Rev 2 White Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 5508,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/arctic-liquid-freezer-iii-pro-240-argb-pwm-3000rpm-multi-compatible-rev-2-white-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/02/Arctic-Liquid-Freezer-III-Pro-240-ARGB-PWM-3000RPM-Multi-Compatible-Rev-2-White-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "arctic-liquid-freezer-iii-pro-240-argb-rev-2-black-aio-liquid-cpu-cooler",
       "name": "Arctic Liquid Freezer III Pro 240 ARGB Rev.2 Black AIO Liquid CPU Cooler",
       "category": "cooling",
@@ -963,21 +813,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "arctic-liquid-freezer-iii-pro-420-argb-pwm-2500rpm-multi-compatible-black-liquid-cpu-cooler",
-      "name": "Arctic Liquid Freezer III Pro 420 ARGB PWM 2500RPM Multi Compatible Black Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 6689,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/arctic-liquid-freezer-iii-pro-420-argb-pwm-2500rpm-multi-compatible-black-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/02/Arctic-Liquid-Freezer-III-Pro-420-ARGB-PWM-2500RPM-Multi-Compatible-Black-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "arctic-liquid-freezer-iii-pro-420-argb-white-aio-liquid-cpu-cooler",
       "name": "Arctic Liquid Freezer III Pro 420 ARGB White AIO Liquid CPU Cooler",
       "category": "cooling",
@@ -1046,36 +881,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/arctic-mx6-2g-thermal-compound/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/Arctic-MX6-2g-Thermal-Compound.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "asus-lc-360-argb-prime-360mm-radiator-3x-120mm-argb-pwm-fans-white-edition-liquid-cpu-cooler",
-      "name": "Asus LC 360 ARGB Prime 360mm Radiator 3x 120mm ARGB PWM Fans White Edition Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 5499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/asus-lc-360-argb-prime-360mm-radiator-3x-120mm-argb-pwm-fans-white-edition-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/Asus-LC-360-ARGB-Prime-360mm-Radiator-3x-120mm-ARGB-PWM-Fans-White-Edition-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "asus-max-gaming-lc-360-argb-2-4-inch-ips-lcd-black-cpu-liquid-cooler",
-      "name": "Asus Max Gaming LC 360 Argb 2.4 Inch Ips Lcd Black Cpu Liquid Cooler",
-      "category": "cooling",
-      "priceEgp": 5499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/asus-max-gaming-lc-360-argb-2-4-inch-ips-lcd-black-cpu-liquid-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/Asus-Max-Gaming-LC-360-Argb-2.4-Inch-Ips-Lcd-Black-Cpu-Liquid-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -1233,51 +1038,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "asus-rog-ryuo-iv-360-argb-6-67-inch-amoled-display-asetek-gen8-v2-pump-daisy-chained-fans-black-liquid-cpu-cooler",
-      "name": "ASUS ROG Ryuo IV 360 ARGB 6.67 Inch AMOLED Display Asetek Gen8 V2 Pump Daisy Chained Fans Black Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 21400,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/asus-rog-ryuo-iv-360-argb-6-67-inch-amoled-display-asetek-gen8-v2-pump-daisy-chained-fans-black-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/04/ASUS-ROG-Ryuo-IV-360-ARGB-6.67-Inch-AMOLED-Display-Asetek-Gen8-V2-Pump-Daisy-Chained-Fans-Black-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "asus-rog-ryuo-iv-360-argb-white-edition-360mm-aio-liquid-cpu-cooler",
-      "name": "ASUS ROG Ryuo IV 360 ARGB White Edition 360mm AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 21400,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/asus-rog-ryuo-iv-360-argb-white-edition-360mm-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ASUS-ROG-Ryuo-IV-360-ARGB-White-Edition-360mm-AIO-Liquid-CPU-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "asus-rog-ryuo-iv-slc-360-argb-6-67-inch-amoled-display-360mm-radiator-3x-120mm-argb-pwm-fans-white-edition-liquid-cpu-cooler",
-      "name": "Asus ROG Ryuo IV SLC 360 ARGB 6.67 Inch AMOLED Display 360mm Radiator 3x 120mm ARGB PWM Fans White Edition Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 21400,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/asus-rog-ryuo-iv-slc-360-argb-6-67-inch-amoled-display-360mm-radiator-3x-120mm-argb-pwm-fans-white-edition-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/Asus-ROG-Ryuo-IV-SLC-360-ARGB-6.67-Inch-AMOLED-Display-360mm-Radiator-3x-120mm-ARGB-PWM-Fans-White-Edition-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "asus-rog-ryuo-iv-slc-360-argb-with-6-67-inch-amoled-display-liquid-cpu-cooler",
       "name": "Asus ROG Ryuo IV SLC 360 ARGB with 6.67 Inch AMOLED Display Liquid CPU Cooler",
       "category": "cooling",
@@ -1383,51 +1143,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "asus-rog-strix-lc-iv-360-argb-lcd-360mm-aio-liquid-cpu-cooler",
-      "name": "ASUS ROG Strix LC IV 360 ARGB LCD 360mm AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 14299,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/asus-rog-strix-lc-iv-360-argb-lcd-360mm-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ASUS-ROG-Strix-LC-IV-360-ARGB-LCD-360mm-AIO-Liquid-CPU-CoolerASUS-ROG-Strix-LC-IV-360-ARGB-LCD-360mm-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "asus-rog-strix-lc-iv-360-argb-lcd-white-edition-360mm-aio-liquid-cpu-cooler",
-      "name": "ASUS ROG Strix LC IV 360 ARGB LCD White Edition 360mm AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 14499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/asus-rog-strix-lc-iv-360-argb-lcd-white-edition-360mm-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ASUS-ROG-Strix-LC-IV-360-ARGB-LCD-White-Edition-360mm-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "asus-rog-strix-slc-iv-360-argb-lcd-360mm-aio-liquid-cpu-cooler",
-      "name": "ASUS ROG Strix SLC IV 360 ARGB LCD 360mm AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 14299,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/asus-rog-strix-slc-iv-360-argb-lcd-360mm-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ASUS-ROG-Strix-SLC-IV-360-ARGB-LCD-360mm-AIO-Liquid-CPU-Cooler3.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "asus-tuf-gaming-lc-ii-240-argb-aio-liquid-cpu-cooler",
       "name": "Asus Tuf Gaming LC II 240 Argb Aio Liquid Cpu Cooler",
       "category": "cooling",
@@ -1451,36 +1166,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/asus-tuf-gaming-lc-ii-360-argb-liquid-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/08/Asus-TUF-Gaming-LC-II-360-ARGB-Liquid-Cpu-Cooler.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "asus-tuf-gaming-lc-iii-360-argb-2-8-inch-full-color-ips-lcd-360mm-radiator-3-120mm-argb-pwm-fans-aura-sync-white-edition-liquid-cpu-cooler",
-      "name": "ASUS TUF Gaming LC III 360 ARGB 2.8 Inch Full Color IPS LCD 360mm Radiator 3 120mm ARGB PWM Fans Aura Sync White Edition Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 8908,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/asus-tuf-gaming-lc-iii-360-argb-2-8-inch-full-color-ips-lcd-360mm-radiator-3-120mm-argb-pwm-fans-aura-sync-white-edition-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/ASUS-TUF-Gaming-LC-III-360-ARGB-2.8-Inch-Full-Color-IPS-LCD-360mm-Radiator-3-120mm-ARGB-PWM-Fans-Aura-Sync-White-Edition-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "asus-tuf-gaming-lc-iii-360-argb-360mm-radiator-3-120mm-argb-pwm-fans-aura-sync-liquid-cpu-cooler",
-      "name": "ASUS TUF Gaming LC III 360 ARGB 360mm Radiator 3 120mm ARGB PWM Fans Aura Sync Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 7399,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/asus-tuf-gaming-lc-iii-360-argb-360mm-radiator-3-120mm-argb-pwm-fans-aura-sync-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/ASUS-TUF-Gaming-LC-III-360-ARGB-360mm-Radiator-3-120mm-ARGB-PWM-Fans-Aura-Sync-Liquid-CPU-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -1563,21 +1248,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "cooler-master-dt621-black-cpu-air-cooler",
-      "name": "Cooler Master DT621 Black CPU Air Cooler",
-      "category": "cooling",
-      "priceEgp": 2350,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-dt621-black-cpu-air-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Cooler-Master-DT621-Black-CPU-Air-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "cooler-master-high-performance-thermal-compound",
       "name": "Cooler Master High Performance Thermal Compound",
       "category": "cooling",
@@ -1586,21 +1256,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/cooler-master-high-performance-thermal-compound/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2023/09/1-15.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-hyper-212-3dhp-black-argb-cpu-air-cooler",
-      "name": "Cooler Master Hyper 212 3DHP Black ARGB CPU Air Cooler",
-      "category": "cooling",
-      "priceEgp": 1399,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-hyper-212-3dhp-black-argb-cpu-air-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Cooler-Master-Hyper-212-3DHP-Black-ARGB-CPU-Air-Cooler-5.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -2148,51 +1803,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "cooler-master-masterliquid-atmos-ii-lcd-360mm-argb-black-aio-liquid-cpu-cooler",
-      "name": "Cooler Master MasterLiquid Atmos II LCD 360mm ARGB Black AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 8099,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-masterliquid-atmos-ii-lcd-360mm-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/06/Cooler-Master-MasterLiquid-Atmos-II-LCD-360mm-ARGB-Black-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-masterliquid-atmos-ii-vrm-240mm-argb-black-aio-liquid-cpu-cooler",
-      "name": "Cooler Master Masterliquid Atmos II Vrm 240mm Argb Black Aio Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 8999,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-masterliquid-atmos-ii-vrm-240mm-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/06/Cooler-Master-Masterliquid-Atmos-II-Vrm-240mm-Argb-Black-Aio-Liquid-Cpu-Cooler-2.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-masterliquid-atmos-ii-vrm-360mm-argb-black-aio-liquid-cpu-cooler",
-      "name": "Cooler Master Masterliquid Atmos II Vrm 360mm Argb Black Aio Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 7000,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-masterliquid-atmos-ii-vrm-360mm-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/06/Cooler-Master-Masterliquid-Atmos-II-Vrm-360mm-Argb-Black-Aio-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "cooler-master-masterliquid-core-ii-360-argb-white-aio-liquid-cpu-cooler",
       "name": "Cooler Master MasterLiquid Core II 360 ARGB White AIO Liquid CPU Cooler",
       "category": "cooling",
@@ -2201,111 +1811,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/cooler-master-masterliquid-core-ii-360-argb-white-aio-liquid-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/10/Cooler-Master-MasterLiquid-Core-II-360-ARGB-White-AIO-Liquid-CPU-Cooler-2.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-masterliquid-core-lcd-4-inch-360-black-argb-aio-cpu-cooler",
-      "name": "Cooler Master MasterLiquid Core LCD 4 Inch 360 Black ARGB AIO CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 5700,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-masterliquid-core-lcd-4-inch-360-black-argb-aio-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Cooler-Master-MasterLiquid-Core-LCD-4-Inch-360-Black-ARGB-AIO-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-masterliquid-core-lcd-4-inch-360-white-argb-aio-cpu-cooler",
-      "name": "Cooler Master MasterLiquid Core LCD 4 Inch 360 White ARGB AIO CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 5800,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-masterliquid-core-lcd-4-inch-360-white-argb-aio-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Cooler-Master-MasterLiquid-Core-LCD-4-Inch-360-White-ARGB-AIO-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-masterliquid-core-lcd-6-inch-360-black-argb-aio-cpu-cooler",
-      "name": "Cooler Master MasterLiquid Core LCD 6 Inch 360 Black ARGB AIO CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 7200,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-masterliquid-core-lcd-6-inch-360-black-argb-aio-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/MasterLiquid_Core_LCD_6_Inch_001.png",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-masterliquid-core-lcd-6-inch-360-white-argb-aio-cpu-cooler",
-      "name": "Cooler Master MasterLiquid Core LCD 6 Inch 360 White ARGB AIO CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 7200,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-masterliquid-core-lcd-6-inch-360-white-argb-aio-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Cooler-Master-MasterLiquid-Core-LCD-6-Inch-360-White-ARGB-AIO-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-masterliquid-core-nex-360mm-argb-black-aio-liquid-cpu-cooler",
-      "name": "Cooler Master Masterliquid Core Nex 360mm Argb Black Aio Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 4099,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-masterliquid-core-nex-360mm-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/06/Cooler-Master-Masterliquid-Core-Nex-360mm-Argb-Black-Aio-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-masterliquid-core-nex-digital-360mm-argb-black-aio-liquid-cpu-cooler",
-      "name": "Cooler Master Masterliquid Core Nex Digital 360mm Argb Black Aio Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 4950,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-masterliquid-core-nex-digital-360mm-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/06/Cooler-Master-Masterliquid-Core-Nex-Digital-360mm-Argb-Black-Aio-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-masterliquid-core-nex-digital-360mm-argb-white-aio-liquid-cpu-cooler",
-      "name": "Cooler Master Masterliquid Core Nex Digital 360mm Argb White Aio Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 4949,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-masterliquid-core-nex-digital-360mm-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/06/Cooler-Master-Masterliquid-Core-Nex-Digital-360mm-Argb-White-Aio-Liquid-Cpu-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -2561,51 +2066,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/cooler-master-thermal-pad-pro-2-mm-blue-thermal-pad/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2023/09/2-37.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-v4-alpha-3dhp-120mm-black-air-cpu-cooler",
-      "name": "Cooler Master V4 Alpha 3Dhp 120mm Black Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 2018,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-v4-alpha-3dhp-120mm-black-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/06/Cooler-Master-V4-Alpha-3Dhp-120mm-Black-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-v8-ace-3dhp-black-amd-cpu-air-cooler",
-      "name": "Cooler Master V8 ACE 3DHP Black AMD CPU Air Cooler",
-      "category": "cooling",
-      "priceEgp": 5200,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-v8-ace-3dhp-black-amd-cpu-air-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Cooler-Master-V8-ACE-3DHP-Black-AMD-CPU-Air-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-v8-ace-3dhp-black-intel-cpu-air-cooler",
-      "name": "Cooler Master V8 ACE 3DHP Black Intel CPU Air Cooler",
-      "category": "cooling",
-      "priceEgp": 5200,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-v8-ace-3dhp-black-intel-cpu-air-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Cooler-Master-V8-ACE-3DHP-Black-Intel-CPU-Air-Cooler-3.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -3108,51 +2568,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "corsair-nautilus-rs-360mm-argb-white-aio-liquid-cpu-cooler",
-      "name": "Corsair NAUTILUS RS 360mm ARGB White AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 6400,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/corsair-nautilus-rs-360mm-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Corsair-NAUTILUS-RS-360mm-ARGB-White-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "corsair-nautilus-rs-lcd-360mm-black-aio-liquid-cpu-cooler",
-      "name": "Corsair NAUTILUS RS LCD 360mm Black AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 9450,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/corsair-nautilus-rs-lcd-360mm-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Corsair-NAUTILUS-RS-LCD-360mm-Black-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "corsair-nautilus-rs-lcd-360mm-white-aio-liquid-cpu-cooler",
-      "name": "Corsair NAUTILUS RS LCD 360mm White AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 7700,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/corsair-nautilus-rs-lcd-360mm-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Corsair-NAUTILUS-RS-LCD-360mm-White-AIO-Liquid-CPU-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "corsair-tm-30-performance-thermal-paste",
       "name": "Corsair Tm 30 Performance Thermal Paste",
       "category": "cooling",
@@ -3356,51 +2771,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/couger-forza-85-air-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2023/07/1-4.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "darkflash-explore-do360-360mm-argb-segment-lcd-black-liquid-cpu-cooler",
-      "name": "DarkFlash Explore Do360 360mm Argb Segment Lcd Black Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/darkflash-explore-do360-360mm-argb-segment-lcd-black-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/03/DarkFlash-Explore-Do360-360mm-Argb-Segment-Lcd-Black-Liquid-Cpu-Cooler-3.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "darkflash-explore-do360-360mm-argb-segment-lcd-white-liquid-cpu-cooler",
-      "name": "DarkFlash Explore Do360 360mm Argb Segment Lcd White Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/darkflash-explore-do360-360mm-argb-segment-lcd-white-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/03/DarkFlash-Explore-Do360-360mm-Argb-Segment-Lcd-White-Liquid-Cpu-Cooler-4.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "darkflash-twister-dxv2-6-360mm-infinity-mirror-1800rpm-argb-pwm-black-liquid-cpu-cooler",
-      "name": "DarkFlash Twister Dxv2.6 360mm Infinity Mirror 1800Rpm Argb Pwm Black Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3300,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/darkflash-twister-dxv2-6-360mm-infinity-mirror-1800rpm-argb-pwm-black-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/02/DarkFlash-Twister-Dxv2.6-360mm-Infinity-Mirror-1800Rpm-Argb-Pwm-Black-Liquid-Cpu-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -3813,21 +3183,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "gamdias-aura-gl240-digital-2-1-inch-lcd-screen-real-time-display-2x120mm-argb-pwm-fans-white-liquid-cpu-cooler",
-      "name": "Gamdias Aura Gl240 Digital 2.1 Inch Lcd Screen Real-time Display 2x120mm Argb Pwm Fans White Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 2835,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-aura-gl240-digital-2-1-inch-lcd-screen-real-time-display-2x120mm-argb-pwm-fans-white-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/02/Gamdias-Aura-Gl240-Digital-2.1-Inch-Lcd-Screen-Real-time-Display-2x120mm-Argb-Pwm-Fans-White-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "gamdias-aura-gl240-v2-240mm-argb-aio-liquid-cpu-cooler",
       "name": "Gamdias Aura GL240 V2 240mm ARGB Aio Liquid Cpu Cooler",
       "category": "cooling",
@@ -3858,36 +3213,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "gamdias-aura-gl240-v2-black-240mm-argb-aio-liquid-cpu-cooler",
-      "name": "Gamdias Aura GL240 V2 Black 240mm ARGB AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 2599,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-aura-gl240-v2-black-240mm-argb-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Aura-GL240-V2-Black-240mm-ARGB-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gamdias-aura-gl240-v2-white-240mm-argb-aio-liquid-cpu-cooler",
-      "name": "Gamdias Aura GL240 V2 White 240mm ARGB AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 2868,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-aura-gl240-v2-white-240mm-argb-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Aura-GL240-V2-White-240mm-ARGB-AIO-Liquid-CPU-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "gamdias-aura-gl360-v2-360mm-argb-aio-liquid-cpu-cooler",
       "name": "Gamdias Aura GL360 V2 360mm ARGB Aio Liquid Cpu Cooler",
       "category": "cooling",
@@ -3903,21 +3228,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "gamdias-aura-gl360-v2-black-360mm-argb-aio-liquid-cpu-cooler",
-      "name": "Gamdias Aura GL360 V2 Black 360mm ARGB AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 2899,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-aura-gl360-v2-black-360mm-argb-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Aura-GL360-V2-Black-360mm-ARGB-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "gamdias-aura-gl360-v2-wh-360mm-argb-aio-white-cpu-liquid-cooler",
       "name": "Gamdias Aura GL360 V2 WH 360mm ARGB AIO White Cpu Liquid Cooler",
       "category": "cooling",
@@ -3926,21 +3236,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/gamdias-aura-gl360-v2-wh-360mm-argb-aio-white-cpu-liquid-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/02/1-30.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gamdias-aura-gl360-v2-white-360mm-argb-aio-liquid-cpu-cooler",
-      "name": "Gamdias Aura GL360 V2 White 360mm ARGB AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 2899,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-aura-gl360-v2-white-360mm-argb-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Aura-GL360-V2-White-360mm-ARGB-AIO-Liquid-CPU-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -3993,21 +3288,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "gamdias-boreas-m1-620-dual-tower-6-heatpipe-dual-fan-260w-tdp-air-cpu-cooler",
-      "name": "Gamdias Boreas M1-620 Dual Tower 6 Heatpipe Dual Fan 260W TDP Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 1799,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-boreas-m1-620-dual-tower-6-heatpipe-dual-fan-260w-tdp-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Boreas-M1-620-Dual-Tower-6-Heatpipe-Dual-Fan-260W-TDP-Air-CPU-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "gamdias-boreas-m2-51d-digital-monitor-panel-air-cpu-cooler",
       "name": "Gamdias Boreas M2 51d Digital Monitor Panel Air Cpu Cooler",
       "category": "cooling",
@@ -4038,51 +3318,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "gamdias-boreas-m2-51d-black-argb-5-heatpipe-digital-display-air-cpu-cooler",
-      "name": "Gamdias Boreas M2-51D Black ARGB 5 Heatpipe Digital Display Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 1698,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-boreas-m2-51d-black-argb-5-heatpipe-digital-display-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Boreas-M2-51D-Black-ARGB-5-Heatpipe-Digital-Display-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gamdias-boreas-m2-51d-white-argb-5-heatpipe-digital-display-air-cpu-cooler",
-      "name": "Gamdias Boreas M2-51D White ARGB 5 Heatpipe Digital Display Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 1699,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-boreas-m2-51d-white-argb-5-heatpipe-digital-display-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Boreas-M2-51D-White-ARGB-5-Heatpipe-Digital-Display-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gamdias-boreas-m2-61l-4-3-inch-lcd-6-heatpipe-120mm-pwm-air-cpu-cooler",
-      "name": "Gamdias Boreas M2-61L 4.3 Inch LCD 6 Heatpipe 120mm PWM Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 3708,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-boreas-m2-61l-4-3-inch-lcd-6-heatpipe-120mm-pwm-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Boreas-M2-61L-4.3-Inch-LCD-6-Heatpipe-120mm-PWM-Air-CPU-CoolerGamdias-Boreas-M2-61L-4.3-Inch-LCD-6-Heatpipe-120mm-PWM-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "gamdias-boreas-p1-720-dual-tower-air-cpu-cooler",
       "name": "Gamdias Boreas P1 720 Dual Tower Air Cpu Cooler",
       "category": "cooling",
@@ -4091,81 +3326,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/gamdias-boreas-p1-720-dual-tower-air-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/09/5.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gamdias-boreas-p2-62d-dual-tower-6-heatpipe-dual-fan-digital-display-air-cpu-cooler",
-      "name": "Gamdias Boreas P2-62D Dual Tower 6 Heatpipe Dual Fan Digital Display Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 2450,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-boreas-p2-62d-dual-tower-6-heatpipe-dual-fan-digital-display-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Boreas-P2-62D-Dual-Tower-6-Heatpipe-Dual-Fan-Digital-Display-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gamdias-chione-e4-240-lcd-digital-display-infinity-mirror-2x120mm-argb-pwm-fans-black-liquid-cpu-cooler",
-      "name": "Gamdias Chione E4 240 Lcd Digital Display Infinity Mirror 2x120mm Argb Pwm Fans Black Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 2749,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-chione-e4-240-lcd-digital-display-infinity-mirror-2x120mm-argb-pwm-fans-black-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/02/Gamdias-Chione-E4-240-Lcd-Digital-Display-Infinity-Mirror-2x120mm-Argb-Pwm-Fans-Black-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gamdias-chione-e4-360-lcd-digital-display-infinity-mirror-3x120mm-argb-pwm-fans-black-liquid-cpu-cooler",
-      "name": "Gamdias Chione E4 360 Lcd Digital Display Infinity Mirror 3x120mm Argb Pwm Fans Black Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-chione-e4-360-lcd-digital-display-infinity-mirror-3x120mm-argb-pwm-fans-black-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/02/Gamdias-Chione-E4-360-Lcd-Digital-Display-Infinity-Mirror-3x120mm-Argb-Pwm-Fans-Black-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gamdias-chione-e4-240-v2-240mm-argb-digital-display-aio-liquid-cpu-cooler",
-      "name": "Gamdias Chione E4-240 V2 240mm ARGB Digital Display AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 2899,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-chione-e4-240-v2-240mm-argb-digital-display-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Chione-E4-240-V2-240mm-ARGB-Digital-Display-AIO-Liquid-CPU-CoolerGamdias-Chione-E4-240-V2-240mm-ARGB-Digital-Display-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gamdias-chione-e4-360-v2-360mm-argb-digital-display-aio-liquid-cpu-cooler",
-      "name": "Gamdias Chione E4-360 V2 360mm ARGB Digital Display AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 3499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-chione-e4-360-v2-360mm-argb-digital-display-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Chione-E4-360-V2-360mm-ARGB-Digital-Display-AIO-Liquid-CPU-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -4338,51 +3498,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "gigabyte-eagle-360-360mm-argb-black-aio-liquid-cpu-cooler",
-      "name": "Gigabyte EAGLE 360 360mm ARGB Black AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 3999,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gigabyte-eagle-360-360mm-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Gigabyte-EAGLE-360-360mm-ARGB-Black-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gigabyte-eagle-360-ice-360mm-argb-white-aio-liquid-cpu-cooler",
-      "name": "Gigabyte EAGLE 360 ICE 360mm ARGB White AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 4099,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gigabyte-eagle-360-ice-360mm-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Gigabyte-EAGLE-360-ICE-360mm-ARGB-White-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gigabyte-gaming-360-360mm-argb-black-aio-liquid-cpu-cooler",
-      "name": "Gigabyte GAMING 360 360mm ARGB Black AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 5298,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gigabyte-gaming-360-360mm-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Gigabyte-GAMING-360-360mm-ARGB-Black-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "gigabyte-gaming-360mm-ice-liquid-cpu-cooler",
       "name": "Gigabyte Gaming 360mm Ice Liquid Cpu Cooler",
       "category": "cooling",
@@ -4391,591 +3506,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/gigabyte-gaming-360mm-ice-liquid-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/07/Gigabyte-Gaming-360mm-Ice-Liquid-Cpu-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-abf-1700-anti-bending-frame-intel-lga1700-aluminum-cpu-bracket",
-      "name": "ID-COOLING ABF-1700 Anti Bending Frame Intel LGA1700 Aluminum Cpu Bracket",
-      "category": "cooling",
-      "priceEgp": 325,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-abf-1700-anti-bending-frame-intel-lga1700-aluminum-cpu-bracket/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-ABF-1700-Anti-Bending-Frame-Intel-LGA1700-Aluminum-Cpu-Bracket-2.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-abf-1851-anti-bending-frame-intel-lga1851-aluminum-cpu-bracket",
-      "name": "ID-COOLING ABF-1851 Anti Bending Frame Intel LGA1851 Aluminum Cpu Bracket",
-      "category": "cooling",
-      "priceEgp": 325,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-abf-1851-anti-bending-frame-intel-lga1851-aluminum-cpu-bracket/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ID-COOLING-ABF-1851-Anti-Bending-Frame-Intel-LGA1851-Aluminum-Cpu-Bracket-2.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-as-120-argb-k-trio-argb-pwm-durable-hydraulic-bearing-white-3-fans",
-      "name": "ID-COOLING AS-120-ARGB-K TRIO ARGB PWM Durable Hydraulic Bearing White 3 Fans",
-      "category": "cooling",
-      "priceEgp": 749,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-as-120-argb-k-trio-argb-pwm-durable-hydraulic-bearing-white-3-fans/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-AS-120-ARGB-K-TRIO-ARGB-PWM-Durable-Hydraulic-Bearing-White-3-Fans.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-dashflow-360-xt-pro-gen-7-pro-pump-argb-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING Dashflow 360 XT Pro Gen 7 Pro Pump ARGB AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 4693,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-dashflow-360-xt-pro-gen-7-pro-pump-argb-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ID-COOLING-Dashflow-360-XT-Pro-Gen-7-Pro-Pump-ARGB-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-dk-03-120mm-hydraulic-bearing-fan-black-air-cpu-cooler",
-      "name": "ID-COOLING DK-03 120mm Hydraulic Bearing Fan Black Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 302,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-dk-03-120mm-hydraulic-bearing-fan-black-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ID-COOLING-DK-03-120mm-Hydraulic-Bearing-Fan-Black-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-dx360-gdl-gen-7-pro-pump-argb-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING DX360 GDL Gen 7 Pro Pump ARGB AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 4499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-dx360-gdl-gen-7-pro-pump-argb-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ID-COOLING-DX360-GDL-Gen-7-Pro-Pump-ARGB-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-dx360-max-gen-7-pump-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING DX360 MAX Gen 7 Pump AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3745,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-dx360-max-gen-7-pump-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-DX360-MAX-Gen-7-Pump-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-dx360-max-gen-7-pump-white-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING DX360 MAX Gen 7 Pump White AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3699,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-dx360-max-gen-7-pump-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-DX360-MAX-Gen-7-Pump-White-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frost-x45-4g-nano-material-15-2w-m-k-thermal-paste",
-      "name": "ID-COOLING FROST X45 4g Nano Material 15.2w m-k Thermal Paste",
-      "category": "cooling",
-      "priceEgp": 230,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frost-x45-4g-nano-material-15-2w-m-k-thermal-paste/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FROST-X45-4g-Nano-Material-15.2w-m-k-Thermal-Paste-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frost-x55-core-2g-16-2-w-m-k-thermal-paste",
-      "name": "ID-COOLING FROST X55 Core 2g 16.2 W/m-K Thermal Paste",
-      "category": "cooling",
-      "priceEgp": 195,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frost-x55-core-2g-16-2-w-m-k-thermal-paste/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ID-COOLING-FROST-X55-Core-2g-16.2-W_m-K-Thermal-Paste.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a410-gdl-4-heatpipe-with-2-120mm-fdb-fan-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A410 GDL 4 Heatpipe With 2 120mm FDB Fan Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 1599,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a410-gdl-4-heatpipe-with-2-120mm-fdb-fan-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FROZN-A410-GDL-4-Heatpipe-With-2-120mm-FDB-Fan-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a410-se-argb-4-heatpipe-direct-touch-with-120mm-hydraulic-bearing-fan-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A410 SE ARGB 4 Heatpipe Direct Touch With 120mm Hydraulic Bearing Fan Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 1194,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a410-se-argb-4-heatpipe-direct-touch-with-120mm-hydraulic-bearing-fan-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FROZN-A410-SE-ARGB-4-Heatpipe-Direct-Touch-With-120mm-Hydraulic-Bearing-Fan-Air-Cpu-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a410-se-argb-4-heatpipe-direct-touch-with-120mm-hydraulic-bearing-fan-white-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A410 SE ARGB 4 Heatpipe Direct Touch With 120mm Hydraulic Bearing Fan White Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 1249,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a410-se-argb-4-heatpipe-direct-touch-with-120mm-hydraulic-bearing-fan-white-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FROZN-A410-SE-ARGB-4-Heatpipe-Direct-Touch-With-120mm-Hydraulic-Bearing-Fan-White-Air-Cpu-Cooler-6.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a410-td-argb-digital-screen-4-heatpipe-with-120mm-fdb-fan-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A410 TD ARGB Digital Screen 4 Heatpipe With 120mm FDB Fan Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 1449,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a410-td-argb-digital-screen-4-heatpipe-with-120mm-fdb-fan-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING5FROZN-A410-TD-ARGB-Digital-Screen-4-Heatpipe-With-120mm-FDB-Fan-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a410-xe-dk-4-heatpipe-direct-touch-with-2-120mm-hydraulic-bearing-fan-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A410 XE DK 4 Heatpipe Direct Touch With 2 120mm Hydraulic Bearing Fan Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 1449,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a410-xe-dk-4-heatpipe-direct-touch-with-2-120mm-hydraulic-bearing-fan-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ID-COOLING-FROZN-A410-XE-DK-4-Heatpipe-Direct-Touch-With-2-120mm-Hydraulic-Bearing-Fan-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a510-turbo-5-heatpipe-direct-touch-with-120mm-dual-ball-bearing-fan-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A510 Turbo 5 Heatpipe Direct Touch With 120mm Dual Ball Bearing Fan Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 1900,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a510-turbo-5-heatpipe-direct-touch-with-120mm-dual-ball-bearing-fan-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ID-COOLING-FROZN-A510-Turbo-5-Heatpipe-Direct-Touch-With-120mm-Dual-Ball-Bearing-Fan-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a620-gdl-6-heatpipe-dual-tower-with-2-120mm-fdb-fan-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A620 GDL 6 Heatpipe Dual Tower With 2 120mm FDB Fan Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 2499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a620-gdl-6-heatpipe-dual-tower-with-2-120mm-fdb-fan-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FROZN-A620-GDL-6-Heatpipe-Dual-Tower-With-2-120mm-FDB-Fan-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a620-pro-se-6-heatpipe-dual-tower-with-2-120mm-hydraulic-bearing-fan-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A620 PRO SE 6 Heatpipe Dual Tower With 2 120mm Hydraulic Bearing Fan Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 1900,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a620-pro-se-6-heatpipe-dual-tower-with-2-120mm-hydraulic-bearing-fan-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FROZN-A620-PRO-SE-6-Heatpipe-Dual-Tower-With-2-120mm-Hydraulic-Bearing-Fan-Air-Cpu-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a620-pro-se-argb-6-heatpipe-dual-tower-with-2-120mm-hydraulic-bearing-fan-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A620 PRO SE ARGB 6 Heatpipe Dual Tower With 2 120mm Hydraulic Bearing Fan Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 1999,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a620-pro-se-argb-6-heatpipe-dual-tower-with-2-120mm-hydraulic-bearing-fan-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-cooling-Frozn-A620-Pro-SE-ARGB.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a620-pro-se-argb-6-heatpipe-dual-tower-with-2-120mm-hydraulic-bearing-fan-snow-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A620 PRO SE ARGB 6 Heatpipe Dual Tower With 2 120mm Hydraulic Bearing Fan Snow Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 2150,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a620-pro-se-argb-6-heatpipe-dual-tower-with-2-120mm-hydraulic-bearing-fan-snow-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FROZN-A620-PRO-SE-ARGB-6-Heatpipe-Dual-Tower-With-2-120mm-Hydraulic-Bearing-Fan-Snow-Air-Cpu-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a620-pro-xe-argb-6-heatpipe-dual-tower-with-2-120mm-hydraulic-bearing-fan-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A620 PRO XE ARGB 6 Heatpipe Dual Tower With 2 120mm Hydraulic Bearing Fan Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 1999,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a620-pro-xe-argb-6-heatpipe-dual-tower-with-2-120mm-hydraulic-bearing-fan-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ID-COOLING-FROZN-A620-PRO-XE-ARGB-6-Heatpipe-Dual-Tower-With-2-120mm-Hydraulic-Bearing-Fan-Air-Cpu-Cooler-4.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a620-pro-xe-argb-snow-6-heatpipe-dual-tower-with-2-120mm-hydraulic-bearing-fan-white-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A620 PRO XE ARGB Snow 6 Heatpipe Dual Tower With 2 120mm Hydraulic Bearing Fan White Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 2349,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a620-pro-xe-argb-snow-6-heatpipe-dual-tower-with-2-120mm-hydraulic-bearing-fan-white-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ID-COOLING-FROZN-A620-PRO-XE-ARGB-Snow-6-Heatpipe-Dual-Tower-With-2-120mm-Hydraulic-Bearing-Fan-White-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a620-slk-6-heatpipe-dual-tower-with-2-120mm-hydraulic-bearing-hybrid-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A620 SLK 6 Heatpipe Dual Tower With 2 120mm Hydraulic Bearing Hybrid Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 2599,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a620-slk-6-heatpipe-dual-tower-with-2-120mm-hydraulic-bearing-hybrid-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ID-COOLING-FROZN-A620-SLK-6-Heatpipe-Dual-Tower-With-2-120mm-Hydraulic-Bearing-Hybrid-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-frozn-a720-7-heatpipe-dual-tower-with-2-140mm-fdb-fan-black-air-cpu-cooler",
-      "name": "ID-COOLING FROZN A720 7 Heatpipe Dual Tower With 2 140mm FDB Fan Black Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3299,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-frozn-a720-7-heatpipe-dual-tower-with-2-140mm-fdb-fan-black-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FROZN-A720-7-Heatpipe-Dual-Tower-With-2-140mm-FDB-Fan-Black-Air-Cpu-Cooler-3.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-fx240-pro-gen-7-pump-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING FX240 PRO Gen 7 Pump AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 2299,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-fx240-pro-gen-7-pump-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ID-COOLING-FX240-PRO-Gen-7-Pump-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-fx360-inf-gen-7-pump-argb-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING FX360 INF Gen 7 Pump ARGB AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3099,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-fx360-inf-gen-7-pump-argb-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FX360-INF-Gen-7-Pump-ARGB-AIO-Liquid-Cpu-Cooler-2.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-fx360-inf-gen-7-pump-argb-pink-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING FX360 INF Gen 7 Pump ARGB Pink AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 4199,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-fx360-inf-gen-7-pump-argb-pink-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FX360-INF-Gen-7-Pump-ARGB-Pink-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-fx360-inf-gen-7-pump-argb-white-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING FX360 INF Gen 7 Pump ARGB White AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3199,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-fx360-inf-gen-7-pump-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FX360-INF-Gen-7-Pump-ARGB-White-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-fx360-lcd-gen-7-pro-pump-argb-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING FX360 LCD Gen 7 Pro Pump ARGB AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3644,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-fx360-lcd-gen-7-pro-pump-argb-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FX360-LCD-Gen-7-Pro-Pump-ARGB-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-fx360-lcd-gen-7-pro-pump-argb-white-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING FX360 LCD Gen 7 Pro Pump ARGB White AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3399,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-fx360-lcd-gen-7-pro-pump-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FX360-LCD-Gen-7-Pro-Pump-ARGB-White-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-fx360-pro-gen-7-pump-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING FX360 PRO Gen 7 Pump AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 2649,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-fx360-pro-gen-7-pump-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-FX360-PRO-Gen-7-Pump-AIO-Liquid-Cpu-Cooler-2.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-fx360-td-digital-screen-gen-7-pro-pump-argb-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING FX360 TD Digital Screen Gen 7 Pro Pump ARGB AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3399,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-fx360-td-digital-screen-gen-7-pro-pump-argb-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/ID-COOLING-FX360-TD-Digital-Screen-Gen-7-Pro-Pump-ARGB-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-kit-abf-1851-aluminum-cpu-anti-bending-frame-mounting-kit",
-      "name": "ID-COOLING KIT-ABF-1851 Aluminum CPU Anti-Bending Frame Mounting Kit",
-      "category": "cooling",
-      "priceEgp": 349,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-kit-abf-1851-aluminum-cpu-anti-bending-frame-mounting-kit/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/ID-COOLING-KIT-ABF-1851-Aluminum-CPU-Anti-Bending-Frame-Mounting-Kit-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-se-214-xt-v2-argb-4-heatpipe-direct-touch-with-120mm-hydraulic-bearing-fan-air-cpu-cooler",
-      "name": "ID-COOLING SE-214-XT V2 ARGB 4 Heatpipe Direct Touch With 120mm Hydraulic Bearing Fan Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 999,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-se-214-xt-v2-argb-4-heatpipe-direct-touch-with-120mm-hydraulic-bearing-fan-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-SE-214-XT-V2-ARGB-4-Heatpipe-Direct-Touch-With-120mm-Hydraulic-Bearing-Fan-Air-Cpu-Cooler-2.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-se-214-xt-v2-auto-rgb-4-heatpipe-direct-touch-with-120mm-hydraulic-bearing-fan-air-cpu-cooler",
-      "name": "ID-COOLING SE-214-XT V2 Auto RGB 4 Heatpipe Direct Touch With 120mm Hydraulic Bearing Fan Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 920,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-se-214-xt-v2-auto-rgb-4-heatpipe-direct-touch-with-120mm-hydraulic-bearing-fan-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-SE-214-XT-V2-Auto-RGB-4-Heatpipe-Direct-Touch-With-120mm-Hydraulic-Bearing-Fan-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-se-802-sd-v3-95w-2200-rpm-80mm-3-pin-air-cpu-cooler",
-      "name": "ID-COOLING SE-802-SD V3 95W 2200 RPM 80mm 3 Pin Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-se-802-sd-v3-95w-2200-rpm-80mm-3-pin-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/ID-COOLING-SE-802-SD-V3-95W-2200-RPM-80mm-3-Pin-Air-CPU-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-se-903-sd-v3-3-heatpipe-direct-touch-with-92mm-hydraulic-bearing-fan-black-air-cpu-cooler",
-      "name": "ID-COOLING SE-903-SD V3 3 Heatpipe Direct Touch With 92mm Hydraulic Bearing Fan Black Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 525,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-se-903-sd-v3-3-heatpipe-direct-touch-with-92mm-hydraulic-bearing-fan-black-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-SE-903-SD-V3-3-Heatpipe-Direct-Touch-With-92mm-Hydraulic-Bearing-Fan-Black-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-se-904-xt-4-heatpipe-direct-touch-with-100mm-hydraulic-bearing-fan-black-air-cpu-cooler",
-      "name": "ID-COOLING SE-904-XT 4 Heatpipe Direct Touch With 100mm Hydraulic Bearing Fan Black Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 800,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-se-904-xt-4-heatpipe-direct-touch-with-100mm-hydraulic-bearing-fan-black-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/ID-COOLING-SE-904-XT-4-Heatpipe-Direct-Touch-With-120mm-Hydraulic-Bearing-Fan-Black-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "id-cooling-sl360-v2-2-1-inch-lcd-350w-2900-rpm-396mm-argb-aio-liquid-cpu-cooler",
-      "name": "ID-COOLING SL360 V2 2.1 Inch LCD 350W 2900 RPM 396mm ARGB AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 5619,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/id-cooling-sl360-v2-2-1-inch-lcd-350w-2900-rpm-396mm-argb-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/ID-COOLING-SL360-V2-2.1-Inch-LCD-350W-2900-RPM-396mm-ARGB-AIO-Liquid-CPU-Cooler-8.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5388,21 +3918,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "lian-li-hydro-shift-lcd-360mm-rgb-black-aio-liquid-cpu-cooler-open-box",
-      "name": "Lian Li Hydro Shift LCD 360MM RGB Black AIO Liquid Cpu Cooler Open Box",
-      "category": "cooling",
-      "priceEgp": 8999,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydro-shift-lcd-360mm-rgb-black-aio-liquid-cpu-cooler-open-box/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/12/Lian-Li-Hydro-Shift-LCD-360MM-RGB-Black-AIO-Liquid-Cpu-Cooler-Open-Box.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "lian-li-hydro-shift-lcd-360mm-rgb-white-aio-liquid-cpu-cooler",
       "name": "Lian Li Hydro Shift LCD 360MM RGB White AIO Liquid Cpu Cooler",
       "category": "cooling",
@@ -5471,261 +3986,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-hydro-shift-lcd-360mm-black-aio-liquid-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/Lian-Li-Hydro-Shift-LCD-360MM-Black-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-lcd-c-360cl-360mm-black-with-uni-fan-cl-wireless-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II LCD-C 360CL 360MM Black with UNI FAN CL Wireless AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 7700,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-lcd-c-360cl-360mm-black-with-uni-fan-cl-wireless-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/12/Lian-Li-HydroShift-II-LCD-C-360CL-360MM-Black-with-UNI-FAN-CL-Wireless-AIO-Liquid-Cpu-Cooler-2.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-lcd-c-360cl-360mm-white-with-uni-fan-cl-wireless-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II LCD-C 360CL 360MM White with UNI FAN CL Wireless AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 7700,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-lcd-c-360cl-360mm-white-with-uni-fan-cl-wireless-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/12/Lian-Li-HydroShift-II-LCD-C-360CL-360MM-White-with-UNI-FAN-CL-Wireless-AIO-Liquid-Cpu-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-lcd-c-360tl-360mm-black-with-uni-fan-tl-wireles-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II LCD-C 360TL 360MM Black with UNI FAN TL Wireles AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 10200,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-lcd-c-360tl-360mm-black-with-uni-fan-tl-wireles-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/12/Lian-Li-HydroShift-II-LCD-C-360TL-360MM-Black-with-UNI-FAN-TL-Wireles-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-lcd-c-360tl-360mm-white-with-uni-fan-tl-wireles-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II LCD-C 360TL 360MM White with UNI FAN TL Wireles AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 10199,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-lcd-c-360tl-360mm-white-with-uni-fan-tl-wireles-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/12/Lian-Li-HydroShift-II-LCD-C-360TL-360MM-White-with-UNI-FAN-TL-Wireles-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-lcd-c-360tl-black-2-1-inch-ips-lcd-360mm-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II LCD-C 360TL Black 2.1 Inch IPS LCD 360mm AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 10199,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-lcd-c-360tl-black-2-1-inch-ips-lcd-360mm-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Lian-Li-HydroShift-II-LCD-C-360TL-Black-2.1-Inch-IPS-LCD-360mm-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-lcd-s-360cl-360mm-white-with-uni-fan-cl-wireless-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II LCD-S 360CL 360MM White with UNI FAN CL Wireless AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 7800,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-lcd-s-360cl-360mm-white-with-uni-fan-cl-wireless-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Lian-Li-HydroShift-II-LCD-S-360CL-360MM-White-with-UNI-FAN-CL-Wireless-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-lcd-s-360cl-360mm-with-uni-fan-cl-wireless-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II LCD-S 360CL 360MM with UNI FAN CL Wireless AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 7800,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-lcd-s-360cl-360mm-with-uni-fan-cl-wireless-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Lian-Li-HydroShift-II-LCD-S-360CL-360MM-with-UNI-FAN-CL-Wireless-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-lcd-s-360n-black-3-4-inch-ips-lcd-360mm-fanless-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II LCD-S 360N Black 3.4 Inch IPS LCD 360mm Fanless AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 7799,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-lcd-s-360n-black-3-4-inch-ips-lcd-360mm-fanless-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Lian-Li-HydroShift-II-LCD-S-360N-Black-3.4-Inch-IPS-LCD-360mm-Fanless-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-lcd-s-360n-white-3-4-inch-ips-lcd-360mm-fanless-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II LCD-S 360N White 3.4 Inch IPS LCD 360mm Fanless AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 7799,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-lcd-s-360n-white-3-4-inch-ips-lcd-360mm-fanless-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Lian-Li-HydroShift-II-LCD-S-360N-White-3.4-Inch-IPS-LCD-360mm-Fanless-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-lcd-s-360tl-360mm-black-with-uni-fan-tl-wireless-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II LCD-S 360TL 360MM Black with UNI FAN TL Wireles AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 10400,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-lcd-s-360tl-360mm-black-with-uni-fan-tl-wireless-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Lian-Li-HydroShift-II-LCD-S-360TL-360MM-Black-with-UNI-FAN-TL-Wireless-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-lcd-s-360tl-360mm-white-with-uni-fan-tl-wireles-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II LCD-S 360TL 360MM White with UNI FAN TL Wireles AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 10400,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-lcd-s-360tl-360mm-white-with-uni-fan-tl-wireles-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Lian-Li-HydroShift-II-LCD-S-360TL-360MM-White-with-UNI-FAN-TL-Wireles-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-oled-curved-360mm-black-with-uni-fan-p28-v2-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II Oled Curved 360MM Black with UNI FAN P28 V2 AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 14999,
-      "originalPriceEgp": 15500,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-oled-curved-360mm-black-with-uni-fan-p28-v2-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/Lian-Li-HydroShift-II-Oled-Curved-360MM-Black-with-UNI-FAN-P28-V2-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-oled-curved-360mm-black-with-uni-fan-tl-flex-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II Oled Curved 360MM Black with UNI FAN TL Flex AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 16999,
-      "originalPriceEgp": 18000,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-oled-curved-360mm-black-with-uni-fan-tl-flex-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/Lian-Li-HydroShift-II-Oled-Curved-360MM-Black-with-UNI-FAN-TL-Flex-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-oled-curved-360mm-white-with-uni-fan-p28-v2-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II Oled Curved 360MM White with UNI FAN P28 V2 AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 14999,
-      "originalPriceEgp": 16120,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-oled-curved-360mm-white-with-uni-fan-p28-v2-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/Lian-Li-HydroShift-II-Oled-Curved-360MM-White-with-UNI-FAN-P28-V2-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-oled-curved-360mm-white-with-uni-fan-tl-flex-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II Oled Curved 360MM White with UNI FAN TL Flex AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 18000,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-oled-curved-360mm-white-with-uni-fan-tl-flex-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/Lian-Li-HydroShift-II-Oled-Curved-360MM-White-with-UNI-FAN-TL-Flex-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-oled-curved-fanless-360mm-black-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II Oled Curved Fanless 360MM Black AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 12499,
-      "originalPriceEgp": 13000,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-oled-curved-fanless-360mm-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/Lian-Li-HydroShift-II-Oled-Curved-Fanless-360MM-Black-AIO-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "lian-li-hydroshift-ii-oled-curved-fanless-360mm-white-aio-liquid-cpu-cooler",
-      "name": "Lian Li HydroShift II Oled Curved Fanless 360MM White AIO Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 12499,
-      "originalPriceEgp": 13000,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-oled-curved-fanless-360mm-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/Lian-Li-HydroShift-II-Oled-Curved-Fanless-360MM-White-AIO-Liquid-Cpu-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5816,51 +4076,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-mag-360r-liquid-lc-single-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2023/01/MSI-MAG-360R-LIQUID-LC-SINGLE-CPU-Cooler.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "msi-mag-corefrozr-aa13-120mm-argb-pwm-black-air-cpu-cooler",
-      "name": "Msi Mag Corefrozr AA13 120mm ARGB PWM Black Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 1450,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/msi-mag-corefrozr-aa13-120mm-argb-pwm-black-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/04/Msi-Mag-Corefrozr-AA13-120mm-ARGB-PWM-Black-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "msi-mag-corefrozr-aa13-white-120mm-argb-air-cpu-cooler",
-      "name": "MSI MAG COREFROZR AA13 White 120mm ARGB Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 1450,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/msi-mag-corefrozr-aa13-white-120mm-argb-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/MSI-MAG-COREFROZR-AA13-White-120mm-ARGB-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "msi-mag-coreliquid-a13-360-argb-gen2-lga-1851-white-aio-liquid-cpu-cooler",
-      "name": "MSI MAG Coreliquid A13 360 ARGB Gen2 LGA 1851 White AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 4699,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/msi-mag-coreliquid-a13-360-argb-gen2-lga-1851-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/MSI-MAG-Coreliquid-A13-360-ARGB-Gen2-LGA-1851-White-AIO-Liquid-CPU-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -6678,21 +4893,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "noctua-nh-u9s-chromax-black-air-cpu-cooler",
-      "name": "Noctua NH U9S chromax black Air Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/noctua-nh-u9s-chromax-black-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/Noctua-NH-U9S-chromax-black-Air-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "noctua-nh-u9s-air-cpu-cooler",
       "name": "Noctua NH U9S U-Type Tower Air Cpu Cooler",
       "category": "cooling",
@@ -6716,21 +4916,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/noctua-nh-d15-air-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/07/website-copy-69.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "noctua-nh-d9l-chromax-black-air-cpu-cooler",
-      "name": "Noctua NH-D9L chromax.black CPU Air Cooler",
-      "category": "cooling",
-      "priceEgp": 3800,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/noctua-nh-d9l-chromax-black-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/Noctua-NH-D9L-chromax-black-Air-Cpu-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -6866,21 +5051,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/noctua-nv-fh2-fan-hub/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/07/website-0.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "nzxt-kraken-core-360-rgb-360mm-3100-rpm-argb-aio-liquid-cpu-cooler",
-      "name": "NZXT Kraken Core 360 RGB 360mm 3100 RPM ARGB AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 6999,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/nzxt-kraken-core-360-rgb-360mm-3100-rpm-argb-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/NZXT-Kraken-Core-360-RGB-360mm-3100-RPM-ARGB-AIO-Liquid-CPU-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -7428,21 +5598,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-duronaut-30g-thermal-paste",
-      "name": "Thermal Grizzly Duronaut 30g Thermal Paste",
-      "category": "cooling",
-      "priceEgp": 2399,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-duronaut-30g-thermal-paste/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Thermal-Grizzly-Duronaut-30g-Thermal-Paste.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "thermal-grizzly-duronaut-6g-thermal-paste",
       "name": "Thermal Grizzly Duronaut 6g Thermal Paste",
       "category": "cooling",
@@ -7451,51 +5606,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-duronaut-6g-thermal-paste/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/1-207.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-duronaut-pro-2g-thermal-paste",
-      "name": "Thermal Grizzly Duronaut Pro 2g Thermal Paste",
-      "category": "cooling",
-      "priceEgp": 881,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-duronaut-pro-2g-thermal-paste/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Thermal-Grizzly-Duronaut-Pro-2g-Thermal-Paste.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-duronaut-pro-30g-thermal-paste",
-      "name": "Thermal Grizzly Duronaut Pro 30g Thermal Paste",
-      "category": "cooling",
-      "priceEgp": 3799,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-duronaut-pro-30g-thermal-paste/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Thermal-Grizzly-Duronaut-Pro-30g-Thermal-Paste.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-duronaut-pro-6g-thermal-paste",
-      "name": "Thermal Grizzly Duronaut Pro 6g Thermal Paste",
-      "category": "cooling",
-      "priceEgp": 1438,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-duronaut-pro-6g-thermal-paste/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Thermal-Grizzly-Duronaut-Pro-6g-Thermal-Paste.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -7556,36 +5666,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-hydronaut-7-8g-3ml-thermal-paste/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/1-204.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-hydronaut-pro-2g-thermal-paste",
-      "name": "Thermal Grizzly Hydronaut Pro 2g Thermal Paste",
-      "category": "cooling",
-      "priceEgp": 725,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-hydronaut-pro-2g-thermal-paste/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Thermal-Grizzly-Hydronaut-Pro-2g-Thermal-Paste.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-hydronaut-pro-6g-thermal-paste",
-      "name": "Thermal Grizzly Hydronaut Pro 6g Thermal Paste",
-      "category": "cooling",
-      "priceEgp": 1349,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-hydronaut-pro-6g-thermal-paste/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Thermal-Grizzly-Hydronaut-Pro-6g-Thermal-Paste.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -7713,21 +5793,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-kryonaut-extreme-6g-thermal-paste",
-      "name": "Thermal Grizzly Kryonaut Extreme 6g Thermal Paste",
-      "category": "cooling",
-      "priceEgp": 1899,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-kryonaut-extreme-6g-thermal-paste/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Thermal-Grizzly-Kryonaut-Extreme-6g-Thermal-Paste.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "thermal-grizzly-kryosheet-25x25-thermal-pad",
       "name": "Thermal Grizzly KryoSheet 25&#215;25 Thermal Pad",
       "category": "cooling",
@@ -7818,21 +5883,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-minus-pad-8-100x100x0-5mm-2-pcs-thermal-pad",
-      "name": "Thermal Grizzly Minus Pad 8 100x100x0.5mm 2 pcs Thermal Pad",
-      "category": "cooling",
-      "priceEgp": 1049,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-minus-pad-8-100x100x0-5mm-2-pcs-thermal-pad/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Thermal-Grizzly-Minus-Pad-8-100x100x0.5mm-2-pcs-Thermal-Pad.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "thermal-grizzly-minus-pad-8-100x100x0-5mm-thermal-pad",
       "name": "Thermal Grizzly Minus Pad 8 100x100x0.5mm Thermal Pad",
       "category": "cooling",
@@ -7841,21 +5891,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-minus-pad-8-100x100x0-5mm-thermal-pad/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/3-147.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-minus-pad-8-100x100x1-0mm-2-pcs-thermal-pad",
-      "name": "Thermal Grizzly Minus Pad 8 100x100x1.0mm 2 pcs Thermal Pad",
-      "category": "cooling",
-      "priceEgp": 1224,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-minus-pad-8-100x100x1-0mm-2-pcs-thermal-pad/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Thermal-Grizzly-Minus-Pad-8-100x100x1.0mm-2-pcs-Thermal-Pad.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -7961,36 +5996,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-minus-pad-8-120x20x1-0mm-thermal-pad/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/2-165.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-minus-pad-8-120x20x1-5mm-2-pcs-thermal-pad",
-      "name": "Thermal Grizzly Minus Pad 8 120x20x1.5mm 2 pcs Thermal Pad",
-      "category": "cooling",
-      "priceEgp": 599,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-minus-pad-8-120x20x1-5mm-2-pcs-thermal-pad/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Thermal-Grizzly-Minus-Pad-8-120x20x1.5mm-2-pcs-Thermal-Pad-2.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-minus-pad-8-120x20x2-0mm-2-pcs-thermal-pad",
-      "name": "Thermal Grizzly Minus Pad 8 120x20x2.0mm 2 pcs Thermal Pad",
-      "category": "cooling",
-      "priceEgp": 649,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-minus-pad-8-120x20x2-0mm-2-pcs-thermal-pad/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Thermal-Grizzly-Minus-Pad-8-120x20x2.0mm-2-pcs-Thermal-Pad-2.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -8343,36 +6348,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-minus-pad-extreme-2-120x20x1-5mm-2-pcs-thermal-pad",
-      "name": "Thermal Grizzly Minus Pad Extreme 2 120x20x1.5mm 2 Pcs Thermal Pad",
-      "category": "cooling",
-      "priceEgp": 2299,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-minus-pad-extreme-2-120x20x1-5mm-2-pcs-thermal-pad/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Thermal-Grizzly-Minus-Pad-Extreme-2-120x20x1.5mm-2-Pcs-Thermal-Pad-2.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-minus-pad-extreme-2-120x20x2mm-2-pcs-thermal-pad",
-      "name": "Thermal Grizzly Minus Pad Extreme 2 120x20x2mm 2 Pcs Thermal Pad",
-      "category": "cooling",
-      "priceEgp": 2399,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-minus-pad-extreme-2-120x20x2mm-2-pcs-thermal-pad/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Thermal-Grizzly-Minus-Pad-Extreme-2-120x20x2mm-2-Pcs-Thermal-Pad-2.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "thermal-grizzly-minus-pad-pro-100x100x0-5mm-thermal-pad",
       "name": "Thermal Grizzly Minus Pad Pro 100x100x0.5mm Thermal Pad",
       "category": "cooling",
@@ -8568,21 +6543,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "thermal-grizzly-tg-putty-basic-100g-thermal-pad",
-      "name": "Thermal Grizzly TG Putty Basic 100g Thermal Pad",
-      "category": "cooling",
-      "priceEgp": 2056,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermal-grizzly-tg-putty-basic-100g-thermal-pad/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Thermal-Grizzly-TG-Putty-Basic-100g-Thermal-Pad.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "thermalright-am5-secure-frame-anti-bend-bracket",
       "name": "Thermalright AM5 Secure Frame Anti bend Cpu Bracket",
       "category": "cooling",
@@ -8591,111 +6551,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/thermalright-am5-secure-frame-anti-bend-bracket/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/02/1-126.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-aqua-elite-240mm-v6-argb-black-aio-liquid-cpu-cooler",
-      "name": "Thermalright Aqua Elite 240mm V6 ARGB Black AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 2850,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-aqua-elite-240mm-v6-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Aqua-Elite-240mm-V6-ARGB-Black-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-aqua-elite-240mm-v6-argb-white-aio-liquid-cpu-cooler",
-      "name": "Thermalright Aqua Elite 240mm V6 ARGB White AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 2850,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-aqua-elite-240mm-v6-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Aqua-Elite-240mm-V6-ARGB-White-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-aqua-elite-360mm-v6-argb-black-aio-liquid-cpu-cooler",
-      "name": "Thermalright Aqua Elite 360mm V6 ARGB Black AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 3500,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-aqua-elite-360mm-v6-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/thermalright-aqua-elite-360-argb-black-v6.png",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-aqua-elite-360mm-v6-argb-white-aio-liquid-cpu-cooler",
-      "name": "Thermalright Aqua Elite 360mm V6 ARGB White AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 3500,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-aqua-elite-360mm-v6-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Aqua-Elite-360mm-V6-ARGB-White-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-assassin-king-120mm-mini-v3-argb-white-air-cpu-cooler",
-      "name": "Thermalright Assassin King 120mm Mini V3 ARGB White Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 1349,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-assassin-king-120mm-mini-v3-argb-white-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Assassin-King-120mm-Mini-V3-ARGB-White-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-assassin-x-120-r-digital-120mm-argb-black-air-cpu-cooler",
-      "name": "Thermalright Assassin X 120 R Digital 120mm ARGB Black Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 1349,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-assassin-x-120-r-digital-120mm-argb-black-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Assassin-X-120-R-Digital-120mm-ARGB-Black-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-assassin-x-120-r-digital-120mm-argb-white-air-cpu-cooler",
-      "name": "Thermalright Assassin X 120 R Digital 120mm ARGB White Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 1349,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-assassin-x-120-r-digital-120mm-argb-white-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Assassin-X-120-R-Digital-120mm-ARGB-White-Air-CPU-Cooler-1.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -8733,21 +6588,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "thermalright-burst-assassin-120-se-120mm-argb-black-air-cpu-cooler",
-      "name": "Thermalright Burst Assassin 120 SE 120mm ARGB Black Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 1620,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-burst-assassin-120-se-120mm-argb-black-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Burst-Assassin-120-SE-120mm-ARGB-Black-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "thermalright-core-vision-360mm-argb-black-aio-liquid-cpu-cooler",
       "name": "Thermalright Core Vision 360mm ARGB Black AIO Liquid CPU Cooler",
       "category": "cooling",
@@ -8771,36 +6611,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/thermalright-core-vision-360mm-argb-white-aio-liquid-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Core-Vision-360mm-ARGB-White-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-elite-vision-360mm-argb-black-aio-liquid-cpu-cooler",
-      "name": "Thermalright Elite Vision 360mm ARGB Black AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 8278,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-elite-vision-360mm-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Elite-Vision-360mm-ARGB-Black-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-elite-vision-360mm-argb-white-aio-liquid-cpu-cooler",
-      "name": "Thermalright Elite Vision 360mm ARGB White AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 7799,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-elite-vision-360mm-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Elite-Vision-360mm-ARGB-White-AIO-Liquid-CPU-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -8838,51 +6648,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "thermalright-frozen-prism-360mm-argb-black-aio-liquid-cpu-cooler",
-      "name": "Thermalright Frozen Prism 360mm ARGB Black AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 4500,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-frozen-prism-360mm-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Frozen-Prism-360mm-ARGB-Black-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-frozen-prism-360mm-argb-white-aio-liquid-cpu-cooler",
-      "name": "Thermalright Frozen Prism 360mm ARGB White AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 4725,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-frozen-prism-360mm-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Frozen-Prism-360mm-ARGB-White-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-frozen-warframe-pro-360mm-argb-black-aio-liquid-cpu-cooler",
-      "name": "Thermalright Frozen Warframe Pro 360mm ARGB Black AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 6199,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-frozen-warframe-pro-360mm-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Frozen-Warframe-Pro-360mm-ARGB-Black-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "thermalright-hyper-vision-ub-360mm-argb-black-aio-liquid-cpu-cooler",
       "name": "Thermalright Hyper Vision UB 360mm ARGB Black AIO Liquid CPU Cooler",
       "category": "cooling",
@@ -8906,36 +6671,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/thermalright-hyper-vision-ub-360mm-argb-white-aio-liquid-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Hyper-Vision-UB-360mm-ARGB-White-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-levita-vision-360-360mm-6-67-inch-lcd-argb-black-aio-liquid-cpu-cooler",
-      "name": "Thermalright Levita Vision 360 360mm 6.67 Inch LCD ARGB Black AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 13299,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-levita-vision-360-360mm-6-67-inch-lcd-argb-black-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Thermalright-Levita-Vision-360-360mm-6.67-Inch-LCD-ARGB-Black-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-levita-vision-360-360mm-6-67-inch-lcd-argb-white-aio-liquid-cpu-cooler",
-      "name": "Thermalright Levita Vision 360 360mm 6.67 Inch LCD ARGB White AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 13299,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-levita-vision-360-360mm-6-67-inch-lcd-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Thermalright-Levita-Vision-360-360mm-6.67-Inch-LCD-ARGB-White-AIO-Liquid-CPU-Cooler.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -9003,51 +6738,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "thermalright-peerless-assassin-120mm-se-argb-black-air-cpu-cooler",
-      "name": "Thermalright Peerless Assassin 120mm SE ARGB Black Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 2200,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-peerless-assassin-120mm-se-argb-black-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Peerless-Assassin-120mm-SE-ARGB-Black-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-peerless-assassin-140mm-digital-black-air-cpu-cooler",
-      "name": "Thermalright Peerless Assassin 140mm Digital Black Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 4253,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-peerless-assassin-140mm-digital-black-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Peerless-Assassin-140mm-Digital-Black-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-peerless-assassin-140mm-digital-white-air-cpu-cooler",
-      "name": "Thermalright Peerless Assassin 140mm Digital White Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 4099,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-peerless-assassin-140mm-digital-white-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Peerless-Assassin-140mm-Digital-White-Air-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "thermalright-phantom-spirit-120-se-argb-dual-tower-cpu-air-cooler",
       "name": "Thermalright Phantom Spirit 120 SE ARGB Dual Tower Cpu Air Cooler",
       "category": "cooling",
@@ -9086,21 +6776,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/thermalright-stream-vision-360mm-argb-white-aio-liquid-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-Stream-Vision-360mm-ARGB-White-AIO-Liquid-CPU-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "thermalright-tf7-2g-12-8w-m-k-high-performance-thermal-paste",
-      "name": "Thermalright TF7 2g 12.8W/m-k High Performance Thermal Paste",
-      "category": "cooling",
-      "priceEgp": 225,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/thermalright-tf7-2g-12-8w-m-k-high-performance-thermal-paste/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Thermalright-TF7-2g-12.8W_m-k-High-Performance-Thermal-Paste-1.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -9843,66 +7518,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "xigmatek-connect-pro-360-arctic-argb-7-inch-magnetic-lcd-aio-liquid-cpu-cooler",
-      "name": "Xigmatek Connect Pro 360 Arctic Argb 7 Inch Magnetic LCD Aio Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 5800,
-      "originalPriceEgp": 6199,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-connect-pro-360-arctic-argb-7-inch-magnetic-lcd-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Xigmatek-Connect-Pro-360-Arctic-Argb-7-Inch-Magnetic-LCD-Aio-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xigmatek-connect-pro-360-argb-7-inch-magnetic-lcd-aio-liquid-cpu-cooler",
-      "name": "Xigmatek Connect Pro 360 Argb 7 Inch Magnetic LCD Aio Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 5750,
-      "originalPriceEgp": 6486,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-connect-pro-360-argb-7-inch-magnetic-lcd-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Xigmatek-Connect-Pro-360-Argb-7-Inch-Magnetic-LCD-Aio-Liquid-Cpu-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xigmatek-connect-ultra-360-arctic-argb-magnetic-curved-oled-6-8-inch-full-hd-plus-amoled-flexible-screen-aio-liquid-cpu-cooler",
-      "name": "Xigmatek Connect Ultra 360 Arctic Argb Magnetic Curved OLED 6.8 Inch Full HD Plus AMOLED Flexible Screen Aio Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 9600,
-      "originalPriceEgp": 10499,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-connect-ultra-360-arctic-argb-magnetic-curved-oled-6-8-inch-full-hd-plus-amoled-flexible-screen-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Xigmatek-Connect-Ultra-360-Arctic-Argb-Magnetic-Curved-OLED-6.8-Inch-Full-HD-Plus-AMOLED-Flexible-Screen-Aio-Liquid-Cpu-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xigmatek-connect-ultra-360-argb-magnetic-curved-oled-6-8-inch-full-hd-plus-amoled-flexible-screen-aio-liquid-cpu-cooler",
-      "name": "Xigmatek Connect Ultra 360 Argb Magnetic Curved OLED 6.8 Inch Full HD Plus AMOLED Flexible Screen Aio Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 9500,
-      "originalPriceEgp": 10485,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-connect-ultra-360-argb-magnetic-curved-oled-6-8-inch-full-hd-plus-amoled-flexible-screen-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Xigmatek-Connect-Ultra-360-Argb-Magnetic-Curved-OLED-6.8-Inch-Full-HD-Plus-AMOLED-Flexible-Screen-Aio-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "xigmatek-epix-ii-air-cpu-cooler",
       "name": "Xigmatek Epix II Air Cpu Cooler",
       "category": "cooling",
@@ -10158,51 +7773,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "xigmatek-lk-pro-240mm-digital-argb-2-7-smart-digital-lcd-aio-liquid-cpu-cooler",
-      "name": "Xigmatek LK Pro 240mm Digital Argb 2.7 Smart Digital LCD Aio Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 2799,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-lk-pro-240mm-digital-argb-2-7-smart-digital-lcd-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/12/Xigmatek-LK-Pro-240mm-Digital-Argb-2.7-Smart-Digital-LCD-Aio-Liquid-Cpu-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xigmatek-lk-pro-360-digital-arctic-2-7-inch-lcd-320w-2500-rpm-argb-white-aio-liquid-cpu-cooler",
-      "name": "Xigmatek LK Pro 360 Digital Arctic 2.7 Inch LCD 320W 2500 RPM ARGB White AIO Liquid CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 3699,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-lk-pro-360-digital-arctic-2-7-inch-lcd-320w-2500-rpm-argb-white-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-LK-Pro-360-Digital-Arctic-2.7-Inch-LCD-320W-2500-RPM-ARGB-White-AIO-Liquid-CPU-Cooler-5.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xigmatek-lk-pro-360mm-digital-argb-2-7-smart-digital-lcd-aio-liquid-cpu-cooler",
-      "name": "Xigmatek LK Pro 360mm Digital Argb 2.7 Smart Digital LCD Aio Liquid Cpu Cooler",
-      "category": "cooling",
-      "priceEgp": 3599,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-lk-pro-360mm-digital-argb-2-7-smart-digital-lcd-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/12/Xigmatek-LK-Pro-360mm-Digital-Argb-2.7-Smart-Digital-LCD-Aio-Liquid-Cpu-Cooler.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "xigmatek-neon-aqua-240-argb-aio-liquid-cpu-cooler",
       "name": "Xigmatek Neon Aqua 240 Argb Pump Aio Liquid Cpu Cooler",
       "category": "cooling",
@@ -10315,7 +7885,7 @@
       "originalPriceEgp": 4750,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-levante-ii-360mm-aio-liquid-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/05/Xpg-Levante-II-360mm-AIO-Liquid-Cpu-Cooler.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/05/Xpg-Levante-II-360mm-AIO-Liquid-Cpu-Cooler-5.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -10375,22 +7945,7 @@
       "originalPriceEgp": 1750,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-maestro-plus-42sa-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/08/Xpg-Maestro-Plus-42SA-Air-CPU-Cooler-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xpg-maestro-plus-62da-dual-tower-digital-air-cpu-cooler",
-      "name": "Xpg Maestro Plus 62DA Dual Tower Digital Air CPU Cooler",
-      "category": "cooling",
-      "priceEgp": 2299,
-      "originalPriceEgp": 2650,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xpg-maestro-plus-62da-dual-tower-digital-air-cpu-cooler/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/Xpg-Maestro-Plus-62DA-Dual-Tower-Digital-Air-CPU-Cooler.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/08/Xpg-Maestro-Plus-42SA-Air-CPU-Cooler-2.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -10675,7 +8230,7 @@
       "category": "cooling",
       "priceEgp": 3299,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 7500,
+      "originalPriceEgp": 2750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/antec-skeleton-360-argb-all-in-one-liquid-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/TQ6I826nbLqzoBsGuWgcvC3Z3YV4xWdFB5JpgPCKDFZilOjB78R5Js3DnnDx-250x250.jpg.webp",
@@ -14737,9 +12292,9 @@
       "externalId": "8065",
       "name": "Jungle Leopard TK1 360P ARGB AIO Liquid CPU Cooler Black — 250W TDP, 360mm Radiator, ARGB PWM Fans",
       "category": "cooling",
-      "priceEgp": 2499,
+      "priceEgp": 2750,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 2750,
+      "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/jungle-leopard-tk1-360p-argb-aio-black-360mm-radiator?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Jungle-Leopard/BORCg7OeCPJgfyDTYU02gTJUqk4iVTNLYI-250x250.jpg.webp",
@@ -16083,7 +13638,7 @@
       "category": "cooling",
       "priceEgp": 2299,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 7500,
+      "originalPriceEgp": 2750,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/thermalright-peerless-assassin-120-se-argb-dual-tower?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/Zh4OeG1xiYFJyO5AtF4t2PYqMx-250x250.png.webp",
